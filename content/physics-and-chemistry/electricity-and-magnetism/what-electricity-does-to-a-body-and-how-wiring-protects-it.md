@@ -1,0 +1,49 @@
+# What Electricity Does to a Body, and How Wiring Protects It
+
+A crow lands on a high-voltage line carrying tens of thousands of volts, settles its feathers, and looks around. Nothing happens to it. A few kilometers away, a person changing a light fixture without switching off the circuit touches a wire carrying a little over a hundred volts and is thrown back, shaken, with a burn on one finger. The difference is not luck or toughness. It comes down to a few principles about how current moves through the world and through living tissue, and once those principles are clear, almost every safety feature in a modern building makes sense.
+
+## It Is the Current That Matters
+
+The common shorthand says voltage kills, but the harm is done by current passing through the body. Voltage matters because it is what drives that current, and how much current flows depends on the voltage divided by the resistance of the path. The same voltage can be harmless in one situation and lethal in another, depending on that resistance and on where the current goes.
+
+Most of the body's resistance is in the skin. Dry, calloused skin offers considerable resistance; wet, broken, or thin skin offers far less. Inside, the body is a bag of salty fluid and conducts fairly well. This is why water so dramatically raises the danger of electrical accidents. A person standing in a bathtub, or touching a faulty appliance with wet hands, has lowered the resistance of the path by a large factor, and the current that flows at ordinary household voltage can rise from a tingle to something life-threatening.
+
+As current increases, its effects follow a rough progression. At around a milliamp, a person feels a faint tingle. At several milliamps, the sensation becomes painful. Somewhere around ten milliamps, give or take depending on the person and the circumstances, alternating current at mains frequency causes the muscles of the hand and forearm to contract involuntarily and stay contracted. Since the muscles that close the hand are stronger than those that open it, a person gripping a live conductor may be unable to let go. Above that, at currents of a few tens of milliamps passing through the chest, the most serious danger appears: the heart's rhythm can be disrupted.
+
+## The Heart and the Path
+
+The heart beats in response to a carefully timed wave of electrical activity that sweeps across its muscle, coordinating each contraction. An external current passing through the chest can scramble that timing. The most dangerous result is ventricular fibrillation, in which the main pumping chambers quiver chaotically instead of contracting together, and blood stops circulating effectively. Without prompt treatment, usually a controlled shock from a defibrillator to reset the rhythm, it is fatal within minutes.
+
+Alternating current at the fifty or sixty cycles per second used in power systems is, unfortunately, particularly effective at triggering fibrillation, because its timing interacts badly with the heart's own electrical cycle. The path matters as well. Current that enters one hand and leaves through the other, or enters a hand and leaves through the feet, passes through the chest. Current that enters and leaves the same hand, while it can cause burns, is much less likely to reach the heart. Electricians working on live equipment have long been taught to keep one hand in a pocket or behind their back for this reason.
+
+At higher voltages, burns become a major concern. Current flowing through tissue heats it, and at the entry and exit points, where current is concentrated in a small area, the heating can be severe. Internal burns along the current's path can be extensive even when the visible injury looks minor. High-voltage accidents can also involve arcs, in which the air itself conducts and releases intense heat and light, causing burns without direct contact.
+
+## The Crow and the Static Spark
+
+Back to the crow. It perches on a single conductor with both feet. Both feet are at almost exactly the same voltage, since the short stretch of wire between them has negligible resistance. With no voltage difference across its body, no meaningful current flows through it. The bird simply rises and falls in potential along with the wire, which is harmless. Trouble comes only if a bird with a wide wingspan touches two conductors at once, or a conductor and a grounded part of the pole, and large birds are killed this way often enough that utilities fit insulating covers and spacing designed to protect them.
+
+The same logic explains why linemen can work on energized high-voltage lines from a helicopter or an insulated platform. They are first bonded to the line, brought to its potential, and then they touch it freely, because no current flows through them as long as they do not also touch anything at a different potential.
+
+The static shock from a doorknob involves thousands of volts, more than a household outlet, yet it is harmless. The reason is that very little charge is involved and the discharge is over within a tiny fraction of a second. The current is high for an instant, but the total energy is minute, far too little to disrupt the heart. A dangerous electrical source is one that can sustain a significant current, which a carpet-charged body cannot.
+
+## Grounding
+
+The wiring in a building is designed around the expectation that, sooner or later, something will fail. A wire inside an appliance might chafe through its insulation and touch the metal casing. If the casing were isolated, it would then sit at the full supply voltage, waiting for someone to touch it while also touching something grounded, a water tap or a damp floor.
+
+The protective earth conductor, the third pin on many plugs, prevents this. It connects metal casings of appliances back to the building's electrical panel and from there to the ground, typically through a rod driven into the soil or a connection to the building's metal water pipes or foundation reinforcement. If a live wire touches a grounded casing, current flows through the earth conductor instead of building up a dangerous voltage. Because that path has very low resistance, the current is large, and it trips the circuit breaker or blows the fuse, disconnecting the supply. The appliance stops working, which is exactly the point.
+
+Some appliances, such as many hair dryers and power tools, have only two pins and no earth connection. These are double insulated: their designs include two independent layers of insulation between live parts and anything the user can touch, often with an all-plastic casing, so that a single failure cannot make the exterior live. They usually carry a symbol of one square drawn inside another.
+
+## The Device That Watches the Imbalance
+
+Circuit breakers protect wiring from overheating, but they respond only to currents many times larger than what can kill a person. A breaker sized for a kitchen circuit will happily allow enough current through a human body to stop a heart, because that current is still well below its tripping point. Something more sensitive is needed to protect people.
+
+That something is the ground fault circuit interrupter, as it is known in North America, or the residual current device, as it is called in much of the rest of the world. Its principle is elegant. In a healthy circuit, every bit of current that flows out along the live conductor returns along the neutral. The two currents are equal and opposite. The device passes both conductors through a small ring-shaped magnetic core. As long as the currents match, their magnetic effects cancel, and the core sees nothing.
+
+If some current leaks away by another route, through a person to ground, say, the outgoing and returning currents no longer match. The imbalance, even a few thousandths of an ampere, produces a net magnetic field in the core, which induces a voltage in a sensing coil, which triggers a mechanism that opens the circuit within a small fraction of a second. North American devices for personal protection trip at around five milliamps; those common in Europe and elsewhere at around thirty. Either is fast and sensitive enough to prevent most fatal shocks. Building codes in many countries require these devices in bathrooms, kitchens, outdoor outlets, and other places where water and electricity meet, and in some countries on nearly every circuit in a new home. The test button on the device creates a small deliberate imbalance, and pressing it occasionally confirms the mechanism still works.
+
+## Practical Habits
+
+Several common pieces of advice follow directly from this physics. Switch off the circuit at the panel before working on a fixture, and check with a tester that it is dead, since switches sometimes interrupt only one conductor and labels in old panels are not always accurate. Keep electrical devices away from bathwater, and do not rely on a switched-off appliance being safe if it is plugged in and has fallen into water. Replace damaged cords rather than taping them. Do not remove the earth pin from a plug to fit an old socket.
+
+Near a fallen power line, the danger extends beyond touching the wire. Current flowing into the ground from a downed line spreads outward through the soil, and the voltage in the ground falls off with distance from the contact point. A person standing nearby with feet apart may have a significant voltage difference between them, enough to drive current up one leg and down the other. Emergency guidance therefore advises staying well clear, and if one must move away from a fallen line, shuffling with feet close together and keeping contact with the ground, so that the two feet are never at very different potentials. It is the crow's lesson applied to the ground underfoot: current only flows where there is a difference to drive it, and the safest place to be is one where every part of you is at the same voltage.

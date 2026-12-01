@@ -1,0 +1,49 @@
+# Göbekli Tepe and the Builders Before the Farm
+
+The hill had been looked at before. In the 1960s a joint survey by the universities of Istanbul and Chicago walked over a rounded mound on a limestone ridge northeast of the city of Şanlıurfa, in southeastern Turkey, and recorded broken slabs of limestone and a great deal of worked flint on its surface. The slabs were interpreted as grave markers, possibly from a medieval cemetery, and the flint as evidence of earlier activity of no special note. The site went into the records and stayed there for three decades. Local farmers ploughed around the larger stones, and occasionally into them.
+
+In 1994 the German archaeologist Klaus Schmidt, who had been reviewing older survey reports for sites worth investigating, visited the mound and recognized the slabs for what they were: the tops of huge T-shaped limestone pillars, buried almost to their heads. He knew pillars of that kind from Nevalı Çori, a Neolithic site nearby that had been excavated before it disappeared beneath the waters of a dam reservoir. If Göbekli Tepe held them too, it was not medieval. It was prehistoric, and by a very long way.
+
+## What Came Out of the Ground
+
+Excavation began in 1995 under Schmidt's direction, with the German Archaeological Institute and the museum in Şanlıurfa, and continued every season until his sudden death in 2014. What it revealed was a series of large circular and oval enclosures, each ringed by stone walls and benches into which T-shaped pillars were set at intervals, facing inward toward a pair of even larger pillars standing at the center. The central pillars in the main enclosures stand five meters tall or more and weigh many tonnes. They were quarried from the limestone bedrock of the plateau itself, where unfinished pillars still lie, including one considerably larger than any erected.
+
+Radiocarbon dates from the oldest layer place the construction of these big enclosures in the tenth millennium BCE, in the period archaeologists in the region call the Pre-Pottery Neolithic A. That is roughly eleven and a half thousand years ago. It is around six thousand years older than the first phase of Stonehenge and older than the earliest known pottery in the Near East, older than writing by more than six millennia, and, crucially, from a time before domesticated plants and animals were established in the region.
+
+A later layer contains smaller rectangular rooms with smaller pillars, dating to the following centuries. Over time the building tradition shrank, and then the site was abandoned.
+
+## Pillars With Arms
+
+The pillars are not plain. Many are carved in relief with animals: foxes, boars, snakes, aurochs, wild asses, cranes, vultures, scorpions, spiders. The selection is notable for its menace. These are mostly predators, scavengers, and venomous creatures, not the gazelle and wild cereals that formed the bulk of what people at the site ate. Snakes pour down the faces of some pillars in rows. A fox leaps out from the side of another, carved so deeply that it almost stands free. Some animals are carved in three dimensions on the pillars' edges, with heads projecting.
+
+The two central pillars of the best-preserved enclosure have something else. On their narrow sides are carved arms, bent at the elbow, with long fingers that meet at the front, above a belt carved with symbols and from which hangs a loincloth made, apparently, of fox pelts. The T-shape, in other words, is a stylized human body: the horizontal top is a head seen in profile, the vertical shaft a torso. These are monumental figures, anthropomorphic but faceless. Who or what they represent, whether ancestors, deities, or some category of being for which there is no modern word, is unknown. Schmidt thought they might be among the earliest representations of gods.
+
+There is also freestanding sculpture: a large human head, carvings of boars, a totem-pole-like figure with stacked bodies and animals found at the site in later work. Nothing about the art looks hesitant or experimental.
+
+The debris around the enclosures says a good deal about the people who carved them. Animal bones from the fill are dominated by gazelle, hunted in large numbers, probably during seasonal migrations, along with wild cattle, wild boar, and red deer. Plant remains include wild einkorn and barley, pistachios, and almonds. Many thousands of flint tools, blades, and arrowheads were found, made from local flint, alongside obsidian imported from far to the north. The carvers worked with stone tools alone, pecking and grinding the relief out of the pillar faces, and the depth and sharpness of some carvings suggest long practice by people who did this as a skilled craft.
+
+## Schmidt's Interpretation
+
+Schmidt developed a bold reading of the site, and it shaped public understanding for a generation. He argued that Göbekli Tepe was a sanctuary on a hilltop, a place of ritual and gathering for hunter-gatherer groups across a wide region, but not a place where people lived. In his view, people came together periodically to build, feast, and worship, and the demands of feeding large work parties may have encouraged more intensive harvesting of wild cereals, which in turn helped drive the domestication of plants. Genetic studies of einkorn wheat had pointed to the Karacadağ mountains, not far away, as one of its places of domestication. Schmidt liked to put the point sharply: first came the temple, then the city. Religion and monument-building might have been a cause of farming, rather than something farming made possible.
+
+He also argued that the enclosures had been deliberately backfilled at the end of their use, buried under rubble and debris, which would explain their excellent preservation.
+
+The idea that people without agriculture could build monumental architecture, and that they did so before villages and fields rather than after, was genuinely surprising. It overturned the long-standing assumption that complex society and monument building required the surplus that farming provides. Göbekli Tepe became one of the most famous archaeological sites in the world, and it attracted a cloud of fringe theories about lost civilizations and comet impacts that its excavators spent considerable effort rebutting.
+
+## Revisions
+
+Work after Schmidt's death, led by a new team, has revised several parts of his picture, as excavation and analysis of a large site is bound to do.
+
+The most significant change concerns habitation. Further excavation and re-examination of the deposits found features that look domestic: rainwater collection cisterns cut into the bedrock, many grinding stones and querns, evidence of large-scale processing of cereals, and structures that may have been houses. The current view among the excavators is that people did live at Göbekli Tepe, at least for substantial periods, and that it was a settlement with monumental buildings rather than an isolated sanctuary visited only for ceremonies. That does not reduce its significance, but it changes the image of a sacred hilltop surrounded by empty country.
+
+The backfilling has also been questioned. Detailed study of the fill suggests that at least some of it may have accumulated through slope slides and debris washing down from higher parts of the mound, combined with repairs and modifications to the enclosures over time, rather than in one deliberate act of burial. The enclosures may also not all have been in use at the same time; the building sequence seems to have been more complicated than a single planned complex.
+
+And Göbekli Tepe no longer stands alone. Surveys and excavations in the surrounding region have identified a number of other sites with T-shaped pillars and similar imagery, together now often grouped under the name Taş Tepeler, "stone hills". Karahan Tepe, some distance to the east, has yielded a chamber carved into bedrock with a row of phallic pillars and a human head projecting from the wall, and appears to be comparably early. The picture emerging is of a regional culture, a network of communities sharing a symbolic world, building monumental structures across the uplands of what is now southeastern Turkey during the transition to farming.
+
+## Why It Still Matters
+
+Even with those revisions, Göbekli Tepe changed how archaeologists think about the origins of the Neolithic. The people who built it were, in economic terms, hunters and gatherers, though very prosperous ones, harvesting the dense wild cereal stands and herds of the region. They were capable of organizing labor on a large scale: quarrying, shaping, moving, and raising stones weighing many tonnes, carving them with skill, and maintaining a shared iconography over centuries. Whatever social arrangement made that possible, it did not depend on farming.
+
+The relationship between such monuments and the beginning of cultivation is still debated. One possibility is that the gatherings and feasts associated with these sites did encourage intensified harvesting and storage of grain, accelerating the processes that led to domestication. Another is that the monuments and the move toward farming were both products of the same underlying shifts in population, settlement, and social life after the end of the Ice Age. A third is that the link is coincidental. What no longer seems tenable is a story in which economic change came first and everything symbolic, religious, or architectural followed.
+
+There is a further, more human point. The carvings of Göbekli Tepe show people who saw themselves surrounded by dangerous animals and who placed great stone figures at the center of their gatherings. They cared about the kind of place they were building and returned to it over generations. In an important sense, it is not surprising that such people built monuments. What is surprising is how long it took archaeologists to look under the plough-scarred slabs and see them.

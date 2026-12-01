@@ -1,0 +1,51 @@
+# How a Small Republic Got Rich: The Dutch Golden Age
+
+Look closely at a Dutch interior painted in the middle of the seventeenth century and you will often find the whole economy of the country tucked into the corners. A Turkish carpet thrown over a table. A map of the provinces hanging on the back wall. A blue-and-white bowl that was either Chinese porcelain or a Delft imitation of it. A half-peeled lemon, imported from the Mediterranean, its rind curling over the edge of a silver plate. A woman reading a letter that, in all likelihood, arrived by one of the regular postal or barge services that knit the Dutch towns together. These paintings were made to be sold on an open market to middling buyers, which was itself unusual, and what they show is a society that had become, for a few generations, the richest per head in Europe.
+
+How that happened is one of the great puzzles of early modern history. The northern Netherlands were small, low-lying, short on timber, metals, and good farmland, and from the 1560s onward they were fighting a long war of independence against Spain, the most powerful monarchy of the age. They should not have prospered. That they did tells us a good deal about how wealth was made before industrialization.
+
+## Starting With Fish and Grain
+
+The foundations were laid well before the Golden Age proper, in two humble trades. The first was herring. Dutch fishermen developed the herring buss, a vessel that could stay out in the North Sea for weeks, with crews who gutted, salted, and packed the fish in barrels on board. This allowed them to follow the shoals and land a product that kept for months and could be exported across Europe. The herring fishery was tightly regulated for quality, and Dutch barrels commanded a premium.
+
+The second was the Baltic grain trade, which the Dutch themselves called the "mother trade." Grain from Poland and the Baltic lands flowed through Danzig and other ports, and Dutch shippers carried it west and south, to the Low Countries and on to Iberia and the Mediterranean when harvests failed there. Holland itself could import cheap grain rather than grow it, which freed Dutch farmers to specialize in more valuable products: dairy, livestock, industrial crops such as flax and madder, and later tulips and other horticulture. Agricultural specialization fed commercial specialization, and vice versa.
+
+Carrying all this bulk cargo cheaply required a particular kind of ship. Around the end of the sixteenth century, shipbuilders in Hoorn developed the fluyt, a vessel with a long hull, a broad flat bottom, and a large hold relative to its size. It carried little or no armament and needed a smaller crew than older designs. The fluyt was slow and vulnerable in wartime, but on peaceful routes it could move goods more cheaply than any competitor, and Dutch freight rates undercut rivals across northern Europe.
+
+## Wind, Peat, and Water
+
+The Dutch Republic had a distinctive energy economy. Its towns burned peat, dug from vast bogs and moved by an extensive network of canals. Peat was a low-grade fuel, but there was a great deal of it, and it powered breweries, brickworks, bakeries, salt refineries, and dye works at a time when wood was growing expensive elsewhere.
+
+The other source of power was the wind. Windmills drained the polders — land reclaimed from lakes and the sea — and by the early seventeenth century they were being adapted to industrial uses. The region around the Zaan river, north of Amsterdam, became a remarkable cluster of wind-driven mills that sawed timber, pressed oil from seeds, ground pigments, hulled grain, and made paper. Wind-powered sawmills in particular made Dutch shipbuilding faster and cheaper, which in turn reinforced the advantage of Dutch shipping.
+
+Water itself was an economic asset. The country's dense web of rivers and canals made internal transport cheap. Regular passenger barges, the *trekschuiten*, pulled by horses along towpaths, connected the major towns on published timetables, so that a merchant could travel from Amsterdam to Haarlem or Leiden with a predictability that was rare anywhere else in Europe.
+
+## Amsterdam and the Machinery of Money
+
+After Spanish troops recaptured Antwerp in 1585 and the Dutch blockaded the river Scheldt, much of Antwerp's merchant community, with its capital, skills, and connections, moved north. Amsterdam was the principal beneficiary. Within a few decades it had become the warehouse of Europe, where goods from the Baltic, the Mediterranean, Asia, and the Americas were stored, sorted, priced, and redistributed.
+
+Three institutions founded in the early seventeenth century supported this role. The Dutch East India Company, chartered in 1602, gathered capital from many investors into a permanent joint stock whose shares could be bought and sold. The Amsterdam Exchange Bank, founded in 1609, accepted deposits of coin of every kind — and the coinage circulating in Europe was a chaos of currencies, many of them clipped or debased — and credited depositors with a reliable bank money in which bills of exchange could be settled. And the Amsterdam bourse, a purpose-built exchange building completed in the early 1610s, gave merchants a place to meet at fixed hours to trade commodities, bills, and shares.
+
+The result was a city where capital was abundant and interest rates were low. The Dutch provinces could borrow from their own citizens at rates that other governments envied, and that ability to raise money cheaply was one of the reasons a small republic could sustain a long war against Spain and, later, against France and England. Price information was published in printed price currents, so merchants across Europe could see what goods were fetching in Amsterdam. Information, like grain and herring, was a Dutch export.
+
+## A Republic of Towns
+
+The political structure of the Republic was unusual and often frustrating to those who had to work within it. The seven provinces were bound by the Union of Utrecht of 1579, but each retained much of its own sovereignty, and within each province the towns held great weight. The States General in The Hague required broad agreement for major decisions. Holland, the richest province, paid the largest share of common expenses and therefore had the loudest voice. Alongside these bodies stood the stadtholder, an office traditionally held by princes of the House of Orange, who commanded the army and held considerable prestige, but whose powers were never clearly defined.
+
+This arrangement produced constant tension between the merchant oligarchs who governed the towns of Holland and the Orange princes, a tension that sometimes turned violent. But it also produced a political culture of bargaining and relative openness. Censorship existed but was fragmented and inconsistently applied, which made the Republic a center of European printing, including books that could not be published elsewhere. Religious policy was officially Calvinist, yet Catholics, Lutherans, Mennonites, and Jews were tolerated to a degree, usually worshipping in private or unobtrusive buildings. The Portuguese Jewish community of Amsterdam, which built a grand synagogue in the 1670s, was one of the most prosperous in Europe.
+
+That tolerance had limits, and it was driven at least as much by pragmatism as by principle. Merchants needed skilled immigrants and foreign trading partners; persecution was bad for business. But the practical result was a society with an unusual variety of belief and publication, which drew in figures such as René Descartes, who spent much of his working life there, and produced Baruch Spinoza, whose radical philosophy his own synagogue condemned.
+
+## Painting for the Market
+
+The paintings mentioned at the start are perhaps the most visible legacy of the period. What made Dutch art distinctive was less any single genius — though Rembrandt, Frans Hals, Jan Steen, and Johannes Vermeer would be enough for any country — than the sheer size of the market. In other parts of Europe, art was largely commissioned by churches, courts, and aristocrats. In the Dutch Republic, Calvinist churches had little use for religious imagery, and the court was modest, so painters produced instead for a broad public of merchants, artisans, and shopkeepers. Visitors remarked on how many paintings hung even in fairly ordinary homes.
+
+That market encouraged specialization. Painters became known for particular genres — seascapes, still lifes, tavern scenes, church interiors, winter landscapes, cattle in meadows — and turned them out in quantity. Prices for most works were modest. Many artists struggled, and some ran other businesses on the side; Vermeer was also an art dealer, and Steen kept a tavern. Rembrandt, the most celebrated of them all, went bankrupt in the 1650s.
+
+## Why It Ended
+
+The Golden Age did not collapse so much as level off. The year 1672, which the Dutch remember as the *Rampjaar* or "disaster year," saw the Republic invaded by France and attacked by England and two German bishoprics at once. The country survived, partly by opening dikes to flood the approaches to Holland, but the effort was enormously costly, and the wars against Louis XIV that followed over the next four decades left the Republic burdened with debt.
+
+Meanwhile, rivals had learned. England and France adopted protectionist policies designed specifically to cut Dutch shippers out of their trade. Other countries developed their own banks, exchanges, and fleets. Dutch wages, high by European standards, made Dutch manufactures expensive. The Republic in the eighteenth century remained wealthy, and Amsterdam remained a major financial center, but it was no longer the indispensable hub it had been.
+
+What lasted was a model. The Dutch had shown that a state could become rich and powerful not by conquering land but by trading, financing, and shipping more efficiently than anyone else, and that a government responsive to commercial interests could borrow on terms that monarchies could not match. When William of Orange crossed to England in 1688 and took the throne, he brought Dutch ideas about public finance with him. In that sense, part of the Golden Age simply moved across the North Sea.

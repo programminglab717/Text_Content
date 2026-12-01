@@ -1,0 +1,45 @@
+# Smalltalk and the Computer That Could Be Changed While Running
+
+Picture a researcher at Xerox's Palo Alto Research Center in the late 1970s, sitting in front of an Alto. The screen is unusual for its time: tall, in portrait orientation, displaying not lines of green text but a white page with overlapping windows, proportional fonts, and small pictures. With a three-button mouse, the researcher selects a piece of text in one window, then opens a menu and asks the system to show the code that implements the window itself. The code appears. The researcher changes a line, accepts the change, and the window on the screen immediately begins behaving differently. There was no build step, no restart, no separation between the environment the programmer worked in and the program being written. Everything visible on that screen was made of Smalltalk, and all of it was open to change.
+
+That experience, ordinary in some respects to programmers today and astonishing in others, was the product of one of the most influential research groups in the history of computing.
+
+## A Language for Children
+
+Smalltalk grew out of the Learning Research Group at PARC, led by Alan Kay. Kay had a vision he called the Dynabook: a portable, personal computer about the size of a notebook that children could use to create, explore, and learn. In an era of shared mainframes and terminals, the idea was wildly ahead of the hardware. But Kay believed the software for such a device needed to be invented in advance, and that it should be simple enough for a child to program yet powerful enough to build the whole system.
+
+The first version, Smalltalk-72, was developed largely by Dan Ingalls from Kay's ideas, and it was tested with children who used it to write programs that drew pictures and animations. Adele Goldberg joined the group and played a central role in its educational work and later in documenting and disseminating the language. Successive versions, Smalltalk-74 and Smalltalk-76, refined the design. By Smalltalk-80, the language had settled into the form that Xerox eventually released beyond the lab, accompanied by a series of books describing both the language and the implementation of its virtual machine in enough detail that other companies could build their own.
+
+## Everything Is an Object
+
+Smalltalk's central rule was uniformity. Every value in the system was an object, and the only way to make anything happen was to send a message to an object. Numbers were objects. Characters and strings were objects. Classes, the templates that describe objects, were objects too, instances of other classes called metaclasses. Even the blocks of code that programmers wrote were objects that could be stored and passed around and later told to run.
+
+This uniformity reached into places where other languages have special syntax. Smalltalk has no built-in if statement. Instead, the values true and false are objects of two different classes, and conditional behavior is achieved by sending them a message with two blocks of code as arguments. True responds by running the first block; false responds by running the second. Loops work similarly, by sending messages to numbers or to blocks. The language's actual syntax is tiny, fitting comfortably on a postcard, and almost all of its behavior is defined in its class library, written in Smalltalk and modifiable by any user.
+
+Messages in Smalltalk have a distinctive look. A message with arguments interleaves keywords and values, so that a call to copy part of a collection reads almost like a sentence, naming each argument as it supplies it. This keyword style was later carried into Objective-C, the language Apple used for decades to write applications, and from there into the naming conventions of Apple's software interfaces.
+
+## The Image
+
+The deepest departure from ordinary programming practice was the image. Most languages treat a program as a set of text files that are compiled or interpreted to produce a running process, which disappears when it exits. Smalltalk instead treated the entire system, including every object, every class, every open window, and the development tools themselves, as a single persistent world held in memory. Saving your work meant saving a snapshot of that whole world to disk. Starting Smalltalk meant reloading the snapshot and continuing exactly where you left off.
+
+Within the image, there was no hard line between the system and the programmer's code. The class browser, which let programmers navigate the library by category, class, and method, was itself a Smalltalk program that could be modified. The debugger was a Smalltalk program. When an error occurred, the system did not crash; it opened a debugger showing the live stack of method calls at the moment of failure. A programmer could inspect the objects involved, edit the faulty method right there, and resume execution from the point of the problem. This style of working, in which programs are grown and repaired while alive, remains unusual and is often cited by those who experienced it as a capability later environments never fully recovered.
+
+The image model had disadvantages. Because the program and its environment were intertwined, it could be hard to extract a clean, minimal application from a development image, or to share code with programmers who used different images. Version control systems built around text files fit poorly. These friction points contributed to Smalltalk's limited adoption outside specialized niches.
+
+## Influence Beyond Measure
+
+Smalltalk was never a mass-market language, but its ideas spread through nearly every corner of software. The overlapping-window graphical interface developed at PARC, with its mouse-driven menus and icons, was built in Smalltalk and other PARC systems, and a visit by Steve Jobs and colleagues from Apple to PARC around 1979 is a famous episode in the story of how those ideas reached the Lisa and the Macintosh. The extent of that visit's influence is sometimes exaggerated in retellings, but the lineage from PARC's work to the personal computer interfaces that followed is not in doubt.
+
+The model-view-controller pattern, which separates an application's data from the way it is displayed and the way user input is handled, was first described by Trygve Reenskaug while visiting PARC and implemented in Smalltalk. Variations of it organize countless web and desktop frameworks today.
+
+Smalltalk programmers also pioneered practices that became pillars of modern software development. Kent Beck wrote a small unit testing framework for Smalltalk that was later ported to Java, and the resulting family of testing tools, with names ending in "Unit," spread to almost every language. The first automated refactoring tool, which could rename a method or extract a piece of code into a new method across an entire program safely, was built for Smalltalk, made easier by the fact that the whole program was available as live objects. Several founders of the agile development movement and the design patterns community did their formative work in Smalltalk.
+
+At the implementation level, techniques for making dynamic languages fast, such as caching method lookups at call sites, were developed for Smalltalk and its research successor, Self, and later found their way into the virtual machines behind Java and JavaScript. The very idea that a language could run on a portable virtual machine with a well-specified bytecode, so that the same image could move between different hardware, was demonstrated convincingly by Smalltalk-80.
+
+## Later Lives
+
+After Xerox released Smalltalk-80, several companies sold commercial implementations, and for a period in the late 1980s and early 1990s Smalltalk enjoyed real use in finance and other industries that needed to build complex applications quickly. The arrival of Java, which promised many of Smalltalk's benefits, including garbage collection, a virtual machine, and object orientation, with a familiar C-like syntax and the backing of a major corporation, drew away much of that commercial interest.
+
+The language lived on in open-source form. Squeak, created in the 1990s by a team that included Kay and Ingalls, revived the original educational vision and was written largely in Smalltalk itself, with a clever approach in which the virtual machine was written in a subset of Smalltalk that could be translated into C. Squeak in turn gave rise to Scratch's early versions, the visual programming environment used by enormous numbers of children, which brought Kay's goal of programming for young people back into the world in a new form. Pharo, a later fork, focuses on modern professional development while preserving the live, image-based way of working.
+
+What stays with people who have used Smalltalk is less any particular feature than a feeling about what a computer should be: not a fixed appliance running sealed programs, but a medium that its user can open up, inspect, and reshape at any level, while it continues to run.

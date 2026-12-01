@@ -40,6 +40,14 @@ Every bike-share system, docked or dockless, faces the problem in the opening sc
 
 Operators respond with rebalancing, which mostly means moving bikes by truck or trailer from full places to empty ones. It is one of the largest operating costs of any bike-share system, and it requires constant judgment about where bikes will be needed in the next hour. Operators use historical data to predict demand and plan routes for rebalancing crews. Some systems also offer riders incentives, such as ride credits, for taking bikes from overfull stations to empty ones, effectively paying users to do part of the rebalancing themselves. Others deploy staff at major stations during rush hours to valet park extra bikes beyond the dock capacity.
 
+## Bike-Share and the Street Around It
+
+A bike-share system does not operate in isolation from the streets its bikes ride on. In cities with little cycling infrastructure, bike-share launches have sometimes served as a kind of advance guard, putting visible numbers of cyclists on the road and building political support for protected lanes that followed. In others, the system struggled precisely because riders, especially occasional ones unfamiliar with urban cycling, did not feel safe sharing space with fast car traffic. Ridership tends to track the quality of the network of safe routes, not just the number of stations.
+
+Safety itself has turned out to be less of a problem than many feared. Bike-share bikes are heavy, slow, and upright, which keeps speeds modest and riders visible, and the people who use them tend to ride cautiously. Helmet use is low, since few people carry a helmet on the chance they might rent a bike, and helmet laws in a few places have been blamed for depressing bike-share use. Cities have generally concluded that the health benefits of more people cycling outweigh the risks, and that the better path to safety lies in street design rather than gear.
+
+Bike-share data, finally, has become a resource in its own right. Every trip in a docked or app-based system records an origin, a destination, and a time, and many operators publish anonymized trip data. Planners use it to see where people want to ride, which corridors deserve better lanes, and where gaps in the network deter trips.
+
 ## Who Pays
 
 Bike-share rarely covers its full costs from user fees. Systems are funded through combinations of user revenue, sponsorships and naming rights, advertising on stations, municipal subsidies, and sometimes contracts in which an advertising company provides bikes in exchange for billboard rights, an arrangement behind several early systems in France. The right balance depends on what a city wants bike-share to be: a public transit service worth subsidizing for its benefits to mobility and health, or a private mobility business expected to stand on its own.

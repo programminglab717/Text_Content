@@ -1,0 +1,49 @@
+# From Destructor to Energy From Waste
+
+In Copenhagen there is a waste incinerator with a ski slope on its roof. The building, called Amager Bakke, rises out of an industrial district beside the harbor as a sloping block clad in aluminum planters, and in place of the usual grim chimney it offers an artificial piste, a hiking trail and a climbing wall. Inside, the city's rubbish is burned to produce electricity and hot water for district heating. It is hard to imagine a more deliberate statement that burning garbage is a respectable, even pleasant, civic activity. A century and a half earlier, the people who built the first municipal incinerators in Britain would have been astonished by the claim, and so would the generations who later fought to close them.
+
+The history of waste incineration is a story of a technology that has been embraced, condemned and rebuilt several times over, each time in response to a different idea of what the problem actually was.
+
+## The Victorian Destructor
+
+By the middle of the nineteenth century, the rapidly growing industrial towns of Britain were drowning in refuse. Much of it was ash and cinders from household coal fires, mixed with food waste, animal dung from the streets and every kind of discarded material. It was carted away to heaps on the edge of town, dumped in rivers or sold to contractors who picked through it for anything of value. As the sanitary movement linked filth with disease, and as towns ran out of places to put the heaps, local authorities looked for something better.
+
+The answer, beginning in the 1870s, was the destructor: a bank of brick-lined furnace cells into which refuse was shoveled by hand. The idea was that the combustible fraction of the waste would burn and reduce the whole to a fraction of its volume, leaving a residue of clinker that could be used for road-making, mortar or paving slabs. Engineers soon noticed that the furnaces generated considerable heat, and before the end of the century some towns were using destructor heat to raise steam for pumping sewage or generating electricity. A few combined their destructor with a municipal power station, presenting the arrangement as a model of civic efficiency in which the town's rubbish lit its streets.
+
+Destructors were not well loved by their neighbors. Waste fed in manually, at low temperature, with little control over air supply, burned unevenly and produced great quantities of smoke, grit and smell. Half-burned paper floated out of chimneys. Where refuse was wet, as it often was in winter, combustion faltered. Destructors spread through Britain and were copied in continental Europe and North America, but enthusiasm faded in many places. Landfilling, which in the early twentieth century was developing into the controlled tipping method of layering and covering refuse, was simpler and usually cheaper.
+
+## The Age of Small Fires
+
+For much of the twentieth century, incineration happened at every scale. Cities ran large central incinerators. Apartment buildings in some American cities had their own incinerators in the basement, fed by chutes on every floor, and suburban households burned their trash in backyard barrels. Hospitals burned their waste on site. Industry burned its own residues. Few of these fires had any meaningful pollution control beyond a tall chimney, and collectively they contributed noticeably to urban smoke and soot.
+
+The air quality legislation of the decades after the Second World War changed this. As cities and nations imposed limits on smoke and particulate emissions, many older incinerators could not comply, and the cost of retrofitting them was high. Apartment incinerators were phased out, backyard burning was banned in many places, and a large number of municipal plants closed. In regions with plenty of land, the sanitary landfill became the default.
+
+## The Dioxin Shock
+
+Elsewhere, especially in densely populated countries with little room for landfills, incineration continued and was modernized. Plants grew larger, mechanical grates replaced hand stoking, and boilers recovered energy more efficiently. Then, in the late 1970s, researchers detected polychlorinated dibenzo-p-dioxins and related furans in the fly ash and emissions of municipal incinerators. Dioxins were already notorious as toxic contaminants associated with industrial accidents and herbicide production. The discovery that they were also produced by burning ordinary household waste, apparently from chlorine-containing materials and the chemistry of cooling flue gas, transformed incineration into one of the most bitterly contested technologies in environmental politics.
+
+Opposition to incinerators became a central cause for grassroots environmental groups through the 1980s and 1990s. Proposed plants were fought plant by plant, and many were defeated. In response, regulators in Europe, North America and Japan imposed sharply stricter emission limits, and the industry was forced to reinvent its technology.
+
+The engineering response attacked the problem in two ways. The first was combustion control. Dioxins and their precursors are destroyed at high temperature with enough oxygen and time, so modern regulations require that combustion gases be held above a set minimum temperature for a minimum residence time; the European standard for municipal waste is at least 850 degrees Celsius for at least two seconds. Auxiliary burners kick in automatically if the temperature falls. The second was the realization that dioxins can re-form as flue gas cools through a particular temperature range in the presence of fly ash, a process called de novo synthesis. Boiler designs were adjusted to cool gas quickly through that range and to minimize ash deposits, and activated carbon injection was added downstream to adsorb whatever remained.
+
+The results were dramatic. Emissions of dioxins from modern incinerators fell to a tiny fraction of their former levels, and in many countries backyard burning of household waste is now considered a far larger dioxin source than all the regulated municipal plants combined.
+
+## Inside a Modern Plant
+
+A modern energy-from-waste plant follows a recognizable sequence. Collection trucks tip into a deep concrete bunker inside an enclosed hall kept under slight negative pressure, so that odors are drawn into the combustion air rather than escaping. A crane operator in a glassed cabin above the bunker uses a huge grab to mix the waste, which varies wildly from truck to truck, and to feed it into hoppers.
+
+From the hopper, waste is pushed onto a moving grate, an inclined bed of bars that reciprocate or roll to tumble the burning material slowly downward. Air is blown up through the grate from below and injected above it. Waste dries at the top of the grate, ignites in the middle and burns out toward the bottom, taking roughly an hour to travel the full length. What falls off the end is bottom ash: a grey, gravelly residue of glass, ceramics, stones, metal and mineral matter.
+
+The hot gases pass through a boiler, where water-filled tubes absorb heat and produce steam. That steam drives a turbine for electricity, and in cold climates the remaining heat is often sold to a district heating network, which makes much better use of the energy than electricity alone. Scandinavian cities in particular have built their heating systems around incinerators for this reason.
+
+After the boiler comes the flue gas cleaning train, which can be as large as the furnace itself. Typically, ammonia or urea is sprayed into the furnace to reduce nitrogen oxides, lime and activated carbon are injected into the gas to neutralize acid gases such as hydrogen chloride and to adsorb mercury and dioxins, and a fabric filter catches the resulting dust. Some plants add wet scrubbers or catalytic reactors. Emissions are monitored continuously at the stack.
+
+## What Remains
+
+Incineration reduces the volume of waste enormously, but it does not make it vanish. Bottom ash, which makes up a substantial fraction of the original weight, is cooled, aged for a period to stabilize it chemically and screened. Magnets and eddy current separators recover iron, steel, aluminum and other metals, which can be a meaningful source of income. The mineral remainder is used in many countries as aggregate in road construction. The fly ash and spent reagents from the gas cleaning system are another matter: they concentrate heavy metals, salts and residual dioxins, are classed as hazardous waste, and must be stabilized and sent to special landfills or underground storage, sometimes in old salt mines.
+
+## The Argument That Continues
+
+Modern incinerators are cleaner than their critics in the 1980s could have imagined, and in places like Denmark, Sweden, the Netherlands, Switzerland and Japan they are a normal part of the urban landscape. The argument about them has shifted rather than ended. Critics now focus on carbon: burning plastics derived from fossil fuels releases fossil carbon dioxide, and an incinerator built to run for decades needs a steady supply of combustible waste, which can create an incentive that competes with waste reduction and recycling. Supporters reply that the residual waste left after recycling has to go somewhere, that landfill produces methane, and that recovering energy is better than burying it. Some newer plants are now experimenting with carbon capture on their stacks, which, because a large share of the waste is biological in origin, could in principle make them net removers of carbon dioxide.
+
+The ski slope in Copenhagen does not settle any of this. But it does mark how far the technology has traveled from the smoking brick cells of the Victorian destructor, and how differently a city can feel about the place where its garbage goes to burn.

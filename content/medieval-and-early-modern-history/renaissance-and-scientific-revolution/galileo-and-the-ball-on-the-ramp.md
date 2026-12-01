@@ -1,0 +1,53 @@
+# Galileo and the Ball on the Ramp
+
+Drop a stone and it is on the ground before you can say anything useful about it. That simple fact frustrated anyone who wanted to study falling bodies in the age before stopwatches. A fall from the height of a house is over in a second or so, and the motion during that second is a blur. If you want to know whether a falling body moves steadily or speeds up, and if it speeds up, according to what rule, you need some way of slowing the whole thing down.
+
+Galileo Galilei's solution was a ramp. By rolling bronze balls down a long, gently sloping groove and timing them, he turned a fall of a fraction of a second into a motion lasting several seconds that he could measure in pieces. Out of that unglamorous apparatus came the first correct mathematical law of motion in physics, and a way of doing natural philosophy that married measurement to geometry.
+
+## What Aristotle Said, and Why It Seemed Right
+
+The theory Galileo set out to replace was not stupid. In the physics taught in universities, following Aristotle, heavy bodies fall because they naturally tend toward the center of the universe, which is also the center of the Earth. Their speed depends on their weight and on the resistance of the medium they fall through. A heavier body pushes harder against the air and so falls faster. A body falling through water goes more slowly than one falling through air, and in a perfect vacuum, where there would be no resistance at all, speed would become infinite, which was one reason Aristotle concluded that a vacuum could not exist.
+
+Everyday experience broadly agrees. A feather drifts while a stone plummets. A sheet of paper falls more slowly than the same sheet crumpled into a ball. The role of air resistance in all this is genuinely hard to see without a deliberate effort to separate it out.
+
+Medieval scholars had already chipped away at Aristotle's account. Thinkers at Oxford and Paris in the fourteenth century worked out the mathematics of uniformly accelerated motion in the abstract, including a rule for the distance covered when speed increases steadily, and some proposed that a moving body carries an internal impetus that keeps it moving. But nobody had convincingly shown that real falling bodies obey a particular mathematical rule, or demonstrated it by measurement.
+
+## Pisa, the Tower and the Thought Experiment
+
+As a young professor at Pisa around 1590, Galileo wrote a treatise on motion that he never published. It shows him already attacking Aristotle, though still within an older framework in which speed depended on the difference between the density of a body and the density of the medium.
+
+The famous story of the Leaning Tower comes from Vincenzo Viviani, who was Galileo's assistant in his old age and wrote a biography after his death. According to Viviani, Galileo dropped bodies of different weights from the tower before an audience of professors and students to show they fell together. Galileo himself never describes doing this, and historians are divided about whether it happened in anything like the form Viviani tells. Others before Galileo, notably the Flemish engineer Simon Stevin, did perform and publish drop experiments with unequal weights.
+
+Galileo's most elegant argument on the point did not need a tower at all. Suppose, as Aristotle claimed, heavier bodies fall faster. Now tie a heavy stone and a light stone together. The light stone, falling more slowly, should hold back the heavy one, so the pair should fall more slowly than the heavy stone alone. But the pair together weighs more than the heavy stone, so it should fall faster. Both conclusions follow from the same assumption, so the assumption must be wrong. In the absence of air resistance, bodies of different weight should fall at the same rate. This kind of reasoning, in which an imagined situation exposes a contradiction, became one of Galileo's signature tools.
+
+## The Groove in the Board
+
+It is one thing to argue that heavy and light bodies fall together. It is another to say how they fall. Galileo became convinced that falling is a uniformly accelerated motion, in which speed grows in proportion to the time elapsed. From that it follows mathematically that the distance covered grows as the square of the time. In the first unit of time a body covers some distance. By the end of two units it has covered four times that distance; by the end of three, nine times. Put another way, the distances covered in successive equal intervals go up as the odd numbers: one, three, five, seven.
+
+To test this he needed to slow the fall, and he reasoned that a ball rolling down an incline is simply falling in a diluted form. The steeper the ramp, the closer the motion comes to free fall; the gentler the slope, the slower the motion, but the pattern of acceleration should be the same. He described the apparatus in his last great book, the Two New Sciences of 1638. A wooden beam several meters long had a straight, smooth channel cut into it and lined with polished parchment, and a hard, smooth, round bronze ball was rolled down it. One end of the beam was raised a little.
+
+Timing was the real difficulty. Galileo described using a large vessel of water with a thin pipe in its base. As the ball rolled, water flowed out into a small glass, and the water collected was weighed on a sensitive balance. The weights gave the relative times. He reported that, after repeating the trial many times, the distances were always as the squares of the times, whatever the inclination of the ramp, with discrepancies too small to matter.
+
+Some later scholars doubted that he could have achieved such agreement and suspected the experiments were idealized descriptions rather than reports. Modern reconstructions using the same kind of equipment have shown that results of the precision he claimed are achievable. Study of his surviving working papers has also shown that he did carry out careful experiments with inclines and recorded the numbers. One historian has suggested that he may also have timed the roll using the steady beat of a musician's sense of rhythm, placing small frets across the groove and adjusting them until the ball clicked over them at equal intervals. Whether or not he did that, the method is a reminder that a trained ear can detect small irregularities in timing very well.
+
+## Projectiles and the Parabola
+
+The ramp also let Galileo think about what happens after a ball leaves the end of a table. Here he made perhaps his most consequential conceptual move. He treated the motion of a projectile as two independent motions combined. Horizontally, if nothing resists it, the ball keeps going at a steady speed. Vertically, it falls with uniformly accelerated motion, exactly as it would if dropped. Neither motion interferes with the other.
+
+Combine a steady horizontal motion with a vertical displacement that grows as the square of time and the path traced out is a parabola. Galileo proved this geometrically and drew up tables showing how far a projectile would travel at different angles of elevation, finding that, in the ideal case, the greatest range comes at forty-five degrees, and that angles equally above and below forty-five give equal ranges. Gunners had long had rough rules about such things. Galileo gave them a theory, even if real cannonballs, heavily affected by air, do not follow it closely.
+
+The independence of motions was a radical idea. It implied that a body can carry a horizontal motion indefinitely without anything continuously pushing it. Galileo was close to the principle of inertia here, though his version was not quite Newton's. He tended to think of the natural persistent motion of a body as motion along a level surface, which on a large scale means motion around the Earth, rather than motion in a straight line through space. It was Descartes and then Newton who stated inertia as straight-line motion.
+
+## The Ship and the Moving Earth
+
+Galileo's work on motion was never separate from his Copernicanism. One of the strongest objections to a moving Earth was physical. If the Earth spun, a stone dropped from a tower should land some distance behind the tower's base, because the tower would move eastward during the fall. Birds and clouds should be left behind. No such effects are seen, so the Earth must be still.
+
+Galileo's answer, developed most fully in his Dialogue Concerning the Two Chief World Systems of 1632, used the image of a ship. Shut yourself below decks in a large ship with some flies, butterflies and a bowl of fish. Watch how everything behaves while the ship is at anchor, then again while it moves steadily on calm water. You will notice no difference at all. Drops will fall straight into a vessel beneath them; the fish will swim to every side with equal ease. A stone dropped from the mast of a smoothly moving ship lands at its foot, because it shares the ship's motion. In the same way, a stone dropped from a tower shares the Earth's motion, and its fall reveals nothing about whether the Earth is turning.
+
+This is the core of what physicists now call Galilean relativity: uniform motion cannot be detected by experiments carried out entirely within the moving system. It removed the main physical objection to Copernicus. It did not prove that the Earth moves, and Galileo's own attempted proof, an argument from the tides, was mistaken. But it showed that the evidence of the senses could not settle the question either way.
+
+## A Book Written in Mathematics
+
+Two New Sciences, written after his trial while Galileo was confined to his villa at Arcetri, gathered his lifetime of work on motion, along with a second new science on the strength of materials. It is written as a conversation among three characters over several days. The section on motion includes long passages in formal Latin presented as a treatise by an unnamed academic author, with the characters stopping to discuss it, so the book is half dialogue and half geometry text.
+
+What it established was less a single result than a method. Choose a phenomenon simple enough to idealize. Strip away complications such as air resistance by argument rather than by ignoring them. State a mathematical law. Derive its consequences geometrically. Design an experiment that brings those consequences within reach of measurement, and check them. A rolling ball in a parchment-lined groove is a modest thing. It was enough to show that motion on Earth, long thought to be the realm of messy qualities and tendencies, could be described with the same exactness as the heavens.

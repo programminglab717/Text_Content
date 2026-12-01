@@ -26,6 +26,12 @@ The fourth is regulation and local politics. Municipalities differ in how readil
 
 Balancing these, operators often arrive at the same answer independently, which is why warehouses cluster. Clustering also has its own advantages: shared access to trucking companies, labor markets, and service providers, and the ability of firms to subcontract to one another in busy seasons.
 
+## Reading the Box
+
+The buildings themselves follow a recognizable grammar. The most important dimension is clear height, the usable vertical space beneath the roof structure, because it determines how many levels of racking can be stacked. Older warehouses might have offered a modest clear height; newer ones routinely offer much more, letting operators store more goods on the same footprint and install mezzanines for picking or packing. Column spacing is widened to give forklifts and racking layouts flexibility. Floors are built thick, flat, and level to tight tolerances, because tall racking and narrow-aisle lift trucks behave badly on uneven slabs.
+
+The arrangement of the loading doors tells you how the building is meant to work. A building with doors along one side only handles goods in and out through the same face, suited to storage-heavy operations. A cross-dock building has doors along both long sides, with goods flowing straight through from inbound trailers on one side to outbound on the other, suited to operations that sort and ship quickly rather than hold inventory. The size of the truck court, the paved area where trailers maneuver and wait, signals how much traffic the operator expects. These are generic buildings, designed by developers to be leased to whoever needs them, and their standardized features are what make them easy to finance and easy to re-let.
+
 ## Inland Ports and Freight Villages
 
 Some clusters are deliberate. An inland port is a logistics zone far from the coast, typically built around a rail terminal where containers arriving by train from a seaport are transferred to trucks for regional distribution. The rail link lets the seaport move containers off its crowded docks quickly, and it lets the inland site serve a wide territory. Customs clearance may happen at the inland site rather than at the coast. Several such facilities have grown into major logistics centers in their own right, surrounded by distribution buildings that would never have located there without the rail connection.

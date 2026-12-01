@@ -42,6 +42,14 @@ From 3 to 30 gigahertz, the super high frequency band, wavelengths shrink to cen
 
 Above 30 gigahertz lies the extremely high frequency band, often called millimeter wave. These frequencies offer very wide channels, which means very high data rates, but they travel poorly through walls, foliage, and even people, and atmospheric gases absorb them at certain frequencies. Around 60 gigahertz, oxygen absorbs radio energy strongly, which limits range so severely that the band is useful for short links that do not interfere with neighbors. Recent mobile network generations use some millimeter-wave spectrum for dense, short-range capacity in crowded places.
 
+## Living Next Door
+
+No transmitter stays perfectly inside its assigned slice. Real equipment leaks a little energy into adjacent frequencies, and real receivers are not perfectly deaf to signals just outside the channel they are tuned to. Much of the work of spectrum management is therefore about neighbors rather than about the bands themselves. Regulators set limits on out-of-band emissions, and they sometimes leave small unused gaps, called guard bands, between services that would otherwise trouble each other.
+
+The most awkward conflicts arise when a high-power service is placed next to a sensitive one. A strong terrestrial transmitter beside a band used to receive faint signals from space can overwhelm receivers that were designed decades ago, when the neighboring frequencies were quiet. Disputes of this kind, over whether old receivers should be upgraded or new transmitters restricted, have occupied regulators and industries for years at a time. Neither side is simply wrong; the question is who should bear the cost of coexistence.
+
+Newer approaches try to share spectrum more dynamically. Instead of assigning a band permanently to one user, a database or sensing system can let secondary users transmit when and where the primary user is not active, such as in television channels that are vacant in a particular town or radar frequencies that are unused away from the coast. These schemes squeeze more use out of the same frequencies, at the price of more complex rules and equipment.
+
 ## Who Decides
 
 The international framework for all this comes from the International Telecommunication Union, a United Nations agency whose Radio Regulations divide the spectrum among services. The world is split into three regions with somewhat different allocations, and member countries meet every few years at a World Radiocommunication Conference to revise the rules, often after years of preparatory negotiation over a few contested bands. Within that framework, national regulators decide who gets to use specific frequencies inside their borders.
