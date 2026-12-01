@@ -1,0 +1,53 @@
+# The Many Roads of Buddhism Across Asia
+
+In the middle of the sixth century, according to the early Japanese chronicle known as the *Nihon Shoki*, the king of Baekje, a kingdom in southwestern Korea, sent a gift to the Japanese court: a gilt bronze image of the Buddha, some banners and canopies, and a number of scriptures, together with a letter praising the new teaching as the most excellent of all doctrines. The Japanese ruler asked his ministers what to do. The powerful Soga clan argued that since all the neighboring countries honored the Buddha, Japan should too. The Mononobe and Nakatomi clans, guardians of the native rituals, warned that the local gods would be angered. The image was entrusted to the Soga chief for private worship. When an epidemic broke out soon afterward, his opponents blamed the foreign god, and the image was thrown into a canal.
+
+The story may be embellished, but it captures something true about how Buddhism moved through Asia. It did not spread by conquest, and it rarely spread by simple preaching to crowds. It traveled along trade routes and diplomatic channels, carried by monks, merchants and envoys, adopted first by rulers and aristocrats who saw in it spiritual power, political legitimacy and access to a whole world of learning, and then argued over, adapted and absorbed into local traditions. Between roughly 500 and 1800, that process reshaped the religious map of the continent, even as Buddhism nearly vanished from the land where it began.
+
+## Korea and Japan: Buddhism as Civilization
+
+By the sixth century Buddhism had been established in China for several hundred years and was spreading to the Korean kingdoms. In Korea, as later in Japan, it arrived as part of a package. Along with images and scriptures came Chinese writing, architecture, temple building techniques, painting, medicine, calendrical science and the forms of a centralized state. Adopting Buddhism meant joining a cosmopolitan civilization centered on the Chinese court.
+
+In Japan the Soga eventually won their struggle with the Mononobe, and Buddhism became a pillar of the state. The regent known as Prince Shotoku, active in the early seventh century, was remembered as its great patron, credited with founding temples and writing commentaries on sutras. In the eighth century, Emperor Shomu ordered the construction of an official temple in every province and of a great temple at Nara, the Todaiji, housing a colossal bronze Buddha. The casting of that statue drew on the resources of the whole realm, and its dedication ceremony in 752 was attended by monks from China and India.
+
+Japanese Buddhism did not remain a copy of the Chinese original. Over the following centuries it produced its own schools, including those of Saicho and Kukai, who studied in Tang China and founded the Tendai and Shingon traditions, and later the popular Pure Land movements and the Zen schools brought from Song China. Buddhist temples became landowners, centers of learning and, at times, armed political powers. Buddhist ideas merged with the worship of local kami, the native gods, in a combination that lasted until the nineteenth century, when the Meiji government forcibly separated them.
+
+## The Pilgrims Who Went West
+
+Buddhism moved in both directions along the routes that linked China to India. While Korean and Japanese monks traveled to China, Chinese monks traveled to India in search of better texts, authentic teaching and the sacred sites associated with the Buddha's life.
+
+The most famous was Xuanzang, who left the Tang capital in 629 without official permission, crossed the deserts and mountains of Central Asia, and spent years in India, much of it at Nalanda, the great monastic university in Bihar, where thousands of monks studied philosophy, logic, grammar and medicine. He returned to China in 645 with hundreds of texts and spent the rest of his life translating them under imperial patronage. His account of the countries he passed through is still one of the most important sources for the history of Central Asia and India in the seventh century, and his journey became the basis, centuries later, of the novel *Journey to the West*, in which he travels with a magical monkey.
+
+Others went by sea. The monk Yijing sailed to India in the 670s by way of the Sumatran kingdom of Srivijaya and recorded his observations of Buddhist monastic practice in India and Southeast Asia. Dozens of other Chinese and Korean pilgrims made similar journeys, and many of them never returned.
+
+## Tibet: A Late Conversion That Took Hold
+
+Tibet came to Buddhism relatively late. The Tibetan empire, which rose to power in the seventh century and for a time rivaled the Tang in Central Asia, was exposed to Buddhism from both China and India. Tradition credits the empire's founder, Songtsen Gampo, with marriages to a Chinese and a Nepalese princess who each brought Buddhist images to Lhasa.
+
+The decisive moment came under King Trisong Detsen in the later eighth century, who invited Indian teachers, including the scholar Shantarakshita and the tantric master later revered as Padmasambhava, and founded the first monastery at Samye. Tradition records a great debate held there between Indian and Chinese teachers on the nature of enlightenment, which the Indian side is said to have won, setting Tibetan Buddhism on a course closely tied to Indian scholastic and tantric traditions.
+
+After the collapse of the Tibetan empire in the ninth century, Buddhism went through a period of decline and then a powerful revival from the late tenth century onward, as Tibetan translators traveled to India and Indian teachers came to Tibet. Monastic orders formed, great monasteries became centers of political as well as religious authority, and Tibet developed the institution of recognized reincarnate teachers. By the time Indian Buddhism disappeared, Tibet held one of the largest and most complete bodies of Indian Buddhist literature anywhere, much of it preserved in translations whose Sanskrit originals were lost.
+
+## The Disappearance in India
+
+In India itself, Buddhism had been declining for centuries before the final blows fell. It depended heavily on large monasteries supported by royal patronage, and as royal patrons shifted toward Hindu traditions and Hindu devotional movements absorbed many of Buddhism's ideas and practices, the lay base thinned. By the later first millennium, Buddhism's strongholds were in the northeast, in Bihar and Bengal, under the patronage of the Pala kings.
+
+Around the end of the twelfth century, Turkic armies advancing through the Gangetic plain sacked the great monastic centers, including Nalanda and Vikramashila. Monks were killed or fled to Nepal and Tibet, libraries were burned, and with the monasteries gone, organized Buddhism in most of India effectively came to an end. It survived in the Himalayan regions and on the margins, and it would not return as a significant presence in the Indian heartland until the twentieth century.
+
+## Southeast Asia and the Rise of Theravada
+
+In Southeast Asia, Buddhism had arrived early, often alongside Hindu traditions, through the trade networks linking India with the mainland and the islands. Srivijaya in Sumatra, the Sailendra kings of Java who built Borobudur, and the Khmer kings of Angkor all patronized Mahayana Buddhism at various times, sometimes alongside the worship of Shiva and Vishnu.
+
+From the eleventh century onward, a different form of Buddhism gained ground across the mainland. Theravada Buddhism, which traced its scriptures to the Pali canon preserved in Sri Lanka, spread through close contact between Sri Lankan monasteries and the rulers of Burma and later Thailand, Laos and Cambodia. King Anawrahta of Pagan in Burma, in the eleventh century, became a great patron of Theravada, and the plain of Pagan filled with thousands of temples and stupas. In the following centuries the Thai kingdoms of Sukhothai and Ayutthaya, and eventually the Khmer, adopted Theravada as their dominant tradition. Monks traveled to Sri Lanka for ordination, and Sri Lankan monks came to the mainland, binding the region into a shared Theravada world that persists today.
+
+## Mongols, Lamas and the Title of Dalai Lama
+
+The Mongol conquests opened another chapter. Kublai Khan, ruling China as the first Yuan emperor, made the Tibetan lama Phagpa of the Sakya school his imperial preceptor and gave him authority over Buddhist affairs and over Tibet. Phagpa also designed a new script for writing Mongolian and other languages of the empire, which was used officially for a time and then abandoned. Tibetan Buddhism gained prestige at the Mongol court, though it did not yet take deep root among ordinary Mongols.
+
+That came in the late sixteenth century. In 1578 the Mongol ruler Altan Khan met the head of the Gelug school of Tibetan Buddhism, Sonam Gyatso, and gave him the title Dalai Lama, "ocean lama." Sonam Gyatso was counted as the third holder, his two predecessors being recognized retroactively. The alliance brought Mongols into the Gelug fold, and in the seventeenth century Mongol military support helped the fifth Dalai Lama become ruler of Tibet. From then on, Tibetan Buddhism was central to Mongol identity, a fact that the Qing emperors, who presented themselves as patrons of the faith, would exploit in governing both peoples.
+
+## Retreat and Persistence
+
+Elsewhere in East Asia, Buddhism's political fortunes waned while its roots in ordinary life deepened. In Korea, the Joseon dynasty, founded in 1392 on Neo-Confucian principles, steadily reduced the wealth and privileges of Buddhist monasteries, closing many and pushing monks out of the cities into the mountains, where many temples still stand. In China, Buddhism lost the intellectual leadership it had enjoyed under the Tang but remained everywhere in popular religion, funerary ritual and pilgrimage. In Japan, the Tokugawa shoguns, determined to eradicate Christianity, required every household to register with a Buddhist temple, a measure that made temples a branch of state administration while giving them a guaranteed role in the lives of every family.
+
+By 1800, the faith that had begun in the Ganges valley two thousand years earlier was practically absent from India and present almost everywhere else in Asia: in the monasteries of Lhasa and Ulaanbaatar, the stupas of Pagan, the mountain temples of Korea, the family graves of Japan. The bronze image that may or may not have been thrown into a Japanese canal was only one small piece of a migration that took a dozen centuries and remade the religious life of half a continent.
