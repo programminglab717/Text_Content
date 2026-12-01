@@ -40,6 +40,12 @@ A more surprising explanation has emerged from studies measuring total energy ex
 
 This finding, and others like it, have led to the idea of constrained energy expenditure. Rather than adding the energy spent in activity on top of a fixed baseline, the body may partly compensate by reducing spending elsewhere, on processes such as inflammation, stress responses, or reproductive hormones, keeping total expenditure within a limited range. The details remain under study, and the effect does not mean exercise burns nothing. But it helps explain why adding a few workouts a week often produces less weight loss than expected, and it suggests some of exercise's health benefits may come precisely from that reallocation of energy away from processes that do harm in excess.
 
+## The Measurement Problem on Both Sides
+
+There is another reason the arithmetic so often fails in real life: neither side of the equation is easy to measure outside a laboratory. The same isotope technique that revealed the Hadza's energy budget has repeatedly shown that people underestimate how much they eat, often by a wide margin, and that the gap tends to be larger in people trying to lose weight. This is not usually dishonesty. Portions are hard to judge by eye, cooking oils and snacks eaten in passing go unrecorded, and the act of keeping a food diary changes what people eat during the days they keep it.
+
+Expenditure is no easier. Calorie counts displayed on exercise machines and fitness watches are estimates built on population averages, and they can be off considerably for any given person. Published equations for resting metabolic rate are accurate on average across groups but can miss an individual by a meaningful amount. Someone combining an underestimate of intake with an overestimate of expenditure can believe they are running a substantial deficit while actually holding steady. The arithmetic was never the problem; the inputs were.
+
 ## What Changes in Practice
 
 None of this overturns energy balance. It complicates it in useful ways. Weight is determined by intake and expenditure over time, but both are regulated, and the regulatory systems are biased toward defending existing fat stores more vigorously than toward preventing their accumulation. That asymmetry, presumably well suited to environments of scarcity, is poorly suited to environments where calorie-dense food is cheap and constantly available.
