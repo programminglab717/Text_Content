@@ -42,6 +42,12 @@ The poetry slam spread rapidly to other cities. The Nuyorican Poets Café in New
 
 Slam has been criticized for rewarding a narrow style of performance and for prizing immediate impact over depth. Its defenders argue that it has brought large, young, and diverse audiences to poetry, and that the best slam poets are as serious about craft as any page poet. The debate echoes older arguments about whether poems are made for the ear or the eye.
 
+## The Poet's Own Voice
+
+The spread of recording technology raised a question that earlier eras had never needed to ask: whose voice does a poem belong to? Once poets could be recorded, their own readings acquired a kind of authority. Listeners could hear where the poet paused, which words were stressed, how fast the lines moved. Some poets turned out to be superb readers of their own work. Others read flatly, almost reluctantly, as if suspicious of performance altogether, and their recordings can disappoint admirers who had heard the poems more vividly in their own heads.
+
+Actors, meanwhile, often read poems with a dramatic coloring that poets themselves avoid. An actor may treat a lyric as a speech, filling it with character and emotion, while a poet may read in a more neutral chant that lets the sound patterns come forward. Neither approach is simply correct. But the contrast shows that a poem on the page is underdetermined: it leaves open a range of possible performances, and every reading, including the author's, chooses among them.
+
 ## What Performance Does
 
 Hearing a poem performed changes it in several ways. The voice imposes a single interpretation on lines that on the page might be ambiguous. A pause can isolate a word; a change in pace can shift the meaning of a line. The performer's body, face, and presence add a layer the text alone does not contain. The audience's response feeds back into the performance, so that the same poem read on two nights may feel quite different.

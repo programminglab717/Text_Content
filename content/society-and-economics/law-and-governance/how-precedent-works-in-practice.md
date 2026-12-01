@@ -1,0 +1,49 @@
+# How Precedent Works in Practice
+
+In 1928, a woman named May Donoghue sat in a café in Paisley, near Glasgow, while a friend bought her a bottle of ginger beer. The bottle was made of dark opaque glass. After she had drunk some of it, the rest was poured into her glass, and, according to her account, the decomposed remains of a snail slid out. She fell ill. Because she had not bought the drink herself, she had no contract with the café owner, so she sued the manufacturer instead, claiming that it owed her a duty to take reasonable care that its product was safe. The case reached the House of Lords, which decided in 1932 that such a duty could exist. Whether there had ever actually been a snail in the bottle was never established in court; the case settled after the legal question was resolved.
+
+Donoghue v. Stevenson became one of the most famous cases in the common law world, cited in courts from Canada to Australia to India. Lord Atkin's speech in the case set out the idea that a person must take reasonable care to avoid acts or omissions that could foreseeably injure their "neighbour," meaning people so closely and directly affected by the act that the actor ought reasonably to have them in mind. From a single bottle of ginger beer grew much of the modern law of negligence. The case is a good place to begin understanding how precedent works, because it shows both the power of a single decision and the way that power depends on how later courts read it.
+
+## Binding and Persuasive
+
+The doctrine of precedent, often called stare decisis, from a Latin phrase meaning to stand by things decided, holds that courts should follow the legal principles established in earlier decisions. In its strongest form, it means that lower courts are bound by the decisions of higher courts in the same hierarchy. A trial judge in England must follow the Court of Appeal and the Supreme Court. A federal district court in the United States must follow the court of appeals for its circuit and the United States Supreme Court.
+
+Precedents that are binding must be followed even if the later judge disagrees with them. Other decisions are merely persuasive: decisions of courts in other jurisdictions, decisions of lower or parallel courts, or remarks made by judges that were not essential to the outcome. A court may draw on persuasive authorities, sometimes heavily, but is free to reject them. Common law courts frequently cite each other across national borders. An Australian court considering a novel question of negligence might look at decisions from England, Canada, New Zealand, and the United States, weighing their reasoning without being bound by any of them.
+
+Whether a court is bound by its own previous decisions varies. For much of the twentieth century, the House of Lords considered itself bound by its own earlier rulings, which meant that mistakes could only be corrected by Parliament. In 1966, it announced in a practice statement that it would depart from its previous decisions when it appeared right to do so, while emphasizing that it would use this power sparingly. The United States Supreme Court has always been willing to overrule its own precedents, though it treats doing so as a serious step requiring special justification.
+
+## Finding the Rule in the Case
+
+A judicial decision is not a statute. It does not set out its rule in neatly numbered sections. It tells a story, resolves a particular dispute, and offers reasons. Determining what in a decision is actually binding requires interpretation.
+
+The traditional distinction is between the ratio decidendi, the reason for the decision, and obiter dicta, things said in passing. The ratio is the principle of law necessary to reach the result on the material facts of the case. It is what later courts are bound to follow. Obiter dicta include everything else: observations on hypothetical situations, discussion of issues the court did not need to decide, or broader reflections on the law. Dicta can be highly persuasive, especially from respected judges in senior courts, but they are not binding.
+
+Identifying the ratio is not mechanical. In Donoghue v. Stevenson, one could read the ratio narrowly: a manufacturer of food or drink in a sealed container, which the consumer cannot inspect, owes the consumer a duty of care. Or one could read it broadly, as establishing a general principle that people owe a duty of care to their neighbors in Lord Atkin's sense. Later courts chose the broader reading over time, extending the principle to many other situations. But they could have chosen differently, and the choice was theirs, not the original court's.
+
+This is a crucial feature of precedent. The meaning of a decision is established partly by the court that makes it and partly by the courts that apply it later. A precedent is a resource that later judges work with, not a fixed command they simply execute.
+
+## Distinguishing and Overruling
+
+When a judge faces a precedent that seems to point toward an undesirable result, there are several options short of defying it. The most common is distinguishing: identifying a material difference between the facts of the earlier case and the current one that justifies a different outcome. If a precedent held that a manufacturer owes a duty to a consumer who could not inspect the product, a later court might distinguish a case in which the consumer had an opportunity to inspect and chose not to.
+
+Distinguishing is legitimate and essential, since no two cases are identical and the law needs to respond to relevant differences. But it can also be used to evade precedents a court dislikes by seizing on trivial distinctions. Over time, a precedent that is repeatedly distinguished may be confined to its facts, technically still good law but practically limited to situations almost exactly like the original.
+
+When distinguishing is not possible, a court with the authority to do so may overrule a precedent, declaring that it was wrongly decided and should no longer be followed. Overruling raises difficult questions. Stability and predictability are among the chief virtues of precedent; people and businesses arrange their affairs in reliance on the law as courts have stated it. Overruling disrupts that reliance. On the other hand, adhering to a decision that is clearly wrong perpetuates injustice or incoherence.
+
+Courts have developed various considerations for deciding when to overrule: whether the precedent has proven unworkable, whether its reasoning has been undermined by later decisions, whether the factual assumptions on which it rested have changed, and how much reliance it has generated. These factors leave considerable room for judgment, and decisions to overrule often prove controversial. In the United States, some of the Supreme Court's most famous decisions have overruled earlier ones. Brown v. Board of Education in 1954 rejected the separate-but-equal doctrine of Plessy v. Ferguson. Others have generated sharp division over whether the Court was right to depart from precedent, with critics and supporters disagreeing about both the merits and the proper weight of stare decisis.
+
+## Precedent Outside the Common Law
+
+Civil law systems are often said not to recognize binding precedent. In formal theory, judges in France or Germany are bound only by legislation, and an earlier decision is not a source of law. This is true as far as it goes, but practice tells a more complicated story.
+
+In civil law countries, consistent lines of decisions by the highest courts carry great weight. Lawyers cite them, lower courts usually follow them, and commentators analyze them closely. French lawyers speak of jurisprudence constante, a settled course of decisions, which in practice functions much like precedent. Germany's Federal Constitutional Court has decisions that are binding on other state organs by statute. Spain treats repeated doctrine of its Supreme Court as complementing the legal order. The difference from the common law lies less in whether earlier decisions matter than in how they matter: civil law courts tend to follow lines of decisions rather than single cases, and they tend to treat precedents as authoritative interpretations of legislation rather than as independent sources of law.
+
+International courts present yet another variation. The statute of the International Court of Justice provides that its decisions bind only the parties to a particular case, yet the court regularly cites its own earlier decisions and strives for consistency. The European Court of Human Rights describes its approach as following its own precedents in the interests of legal certainty, while treating the Convention as a living instrument to be interpreted in light of present-day conditions.
+
+## Why Bother
+
+The case for precedent rests on several values. Treating like cases alike is a basic element of fairness. Following settled rules makes the law predictable, which allows people to plan. It conserves judicial effort, since courts need not reconsider every question from the beginning. And it constrains judges, since a judge bound by precedent cannot simply impose personal preferences.
+
+The costs are equally real. Precedent can entrench mistakes. It can make the law slow to adapt to social change. And the constraint it imposes is partly illusory, since the techniques of reading, distinguishing, and overruling give judges considerable flexibility.
+
+Perhaps the best way to understand precedent is as a conversation across time. Each court speaks to the ones that come after it, offering reasons and rules. Each later court listens, interprets, extends, narrows, or occasionally rejects what it hears. May Donoghue never learned for certain whether there had been a snail in her ginger beer. But the conversation her case began is still going on.

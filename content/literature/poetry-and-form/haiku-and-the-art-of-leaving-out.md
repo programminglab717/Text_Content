@@ -32,6 +32,12 @@ Buson was a painter as well as a poet, and his haiku are often vividly visual, f
 
 Issa, born in the 1760s, had a hard life marked by poverty, family conflict, and the deaths of several of his children in infancy. His poems are full of small creatures, snails, sparrows, flies, frogs, fleas, treated with sympathy and humor. He wrote thousands of haiku, and many of them speak to animals or on their behalf: one asks the reader not to swat a fly that is wringing its hands and feet, another urges a skinny frog not to lose its fight, because Issa is there. His tenderness toward the overlooked and the weak, set against a life of real grief, gives his work a warmth quite unlike the other two.
 
+## The Comic Twin
+
+Haiku has a sibling that shares its seventeen-unit shape but almost none of its temperament. *Senryū* takes its name from Karai Senryū, an eighteenth-century editor and judge of verse competitions whose selections became enormously popular in Edo, the city that would become Tokyo. Where haiku looks outward to the seasons and the natural world, senryū looks at people: their vanities, marriages, jobs, and small hypocrisies. It needs no season word and no cutting word, and it is allowed, even expected, to be funny. A senryū might observe a henpecked husband, a doctor who prospers when his patients do not, or a mother-in-law's sharp eye.
+
+The distinction matters because many short poems written in English and labeled haiku are, by Japanese standards, senryū: wry observations about human behavior rather than moments of attention to nature. Neither form is lesser. Senryū has remained a lively popular genre in Japan, with newspaper columns and competitions, and its existence is a reminder that the same compressed shape can carry very different kinds of attention.
+
 ## Haiku in Other Languages
 
 Western poets discovered haiku in translation in the late nineteenth and early twentieth centuries, and the discovery coincided with the Imagist push toward compression and concrete detail. The fit seemed natural: here was a tradition that had been doing for centuries what the Imagists were trying to do in English. But much was lost or misunderstood in the crossing. Early translations often padded the poems with rhyme or explanation, and the role of the season word was largely invisible to Western readers who did not know the almanac behind it.
