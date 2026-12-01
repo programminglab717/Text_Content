@@ -1,0 +1,51 @@
+# What a Fertilizer Bag Is Telling You
+
+On the front of almost every bag of garden fertilizer sit three numbers separated by dashes: 10-10-10, perhaps, or 20-5-10, or 0-20-0. They are so familiar that most gardeners stop seeing them, but they are a compressed piece of chemistry with a long history behind it. The three numbers stand for nitrogen, phosphorus, and potassium, the three nutrients that plants need in large quantities and that soils most often run short of. Reading them properly, and understanding what lies behind each one, says a great deal about how modern agriculture works and why it causes some of the problems it does.
+
+## The Law of the Minimum
+
+The modern idea of fertilizer took shape in the nineteenth century, when chemists began analyzing plants and soils and asking what, exactly, a crop removes from a field. The German agronomist Carl Sprengel and the chemist Justus von Liebig both promoted a principle now known as the law of the minimum: a plant's growth is limited not by the total supply of nutrients but by whichever essential nutrient is scarcest relative to need. A field with abundant nitrogen and potassium but too little phosphorus will produce a crop limited by phosphorus, and adding more nitrogen will do nothing. The image often used is a barrel built of staves of different heights. It can hold water only up to the shortest stave.
+
+This framing turned fertilization from folk practice into something closer to arithmetic. Instead of simply spreading manure because it worked, farmers could ask which element was limiting and supply that one. Plants require more than a dozen mineral elements in all, but three are needed in such large amounts and are so commonly deficient that they became the headline figures on every bag.
+
+## The First Number: Nitrogen
+
+Nitrogen is the element plants use to build proteins, nucleic acids, and chlorophyll. A nitrogen-starved plant is pale and yellowish, starting with its older leaves, and grows slowly. Because the atmosphere's nitrogen is locked in an unreactive form, plants depend on nitrogen that has been fixed into ammonium or nitrate, either by soil bacteria, by the decay of organic matter, or by fertilizer.
+
+Nearly all synthetic nitrogen fertilizer begins as ammonia made by the Haber-Bosch process. From there it is sold in several forms. Anhydrous ammonia, a gas stored under pressure as a liquid, is injected directly into soil on large farms. Urea, a solid made by reacting ammonia with carbon dioxide, is the most widely traded nitrogen fertilizer in the world. Ammonium nitrate, ammonium sulfate, and various liquid solutions round out the list. The first number on the bag is simply the percentage of the product's weight that is nitrogen.
+
+Each form behaves differently in the soil. Ammonium ions carry a positive charge and cling to negatively charged clay particles and organic matter, so they stay put. Soil bacteria, however, convert ammonium into nitrate fairly quickly in warm, moist conditions, and nitrate is negatively charged and highly soluble. It moves with water. Heavy rain or excessive irrigation can wash nitrate below the roots and into groundwater, or carry it off the field in drainage. Urea left on the surface of warm soil can break down and lose a good share of its nitrogen to the air as ammonia gas unless it is worked into the ground or watered in. In waterlogged soils, other bacteria convert nitrate back into gases, including nitrous oxide, a long-lived greenhouse gas. A large part of modern nitrogen management is about putting the right form down at the right time so that more of it ends up in the crop and less in rivers and the atmosphere.
+
+## The Second Number: Phosphorus
+
+Phosphorus is essential for the molecules that store and transfer energy in cells, for DNA and RNA, and for the membranes that wrap every cell. Phosphorus deficiency is often subtle, stunting growth and sometimes giving leaves a purplish tinge. Unlike nitrogen, phosphorus has no atmospheric reservoir. Every atom of it in agriculture comes from rock.
+
+The story of phosphate fertilizer begins with bones. Farmers in the early nineteenth century spread ground bones on fields with some effect, but the phosphorus in bone is tied up in calcium phosphate minerals that dissolve very slowly. In England, John Bennet Lawes patented a method in the early 1840s of treating phosphate-bearing material with sulfuric acid, which converted it into a much more soluble form. He called the product superphosphate and built a factory to make it. With the proceeds he founded an experimental farm at Rothamsted in Hertfordshire, where long-term field trials comparing different fertilizer treatments began in that era and, remarkably, some continue today.
+
+Bones soon gave way to mined phosphate rock, ancient marine sediments rich in calcium phosphate. Treating that rock with acid remains the basis of the industry, and phosphoric acid made this way is combined with ammonia to produce the ammonium phosphates now widely used. The world's known reserves of high-quality phosphate rock are concentrated in a small number of countries, with Morocco and the territory of Western Sahara holding by far the largest share, which makes phosphorus a quietly geopolitical commodity.
+
+There is a curious convention in how the second number is reported. In the United States and many other places, phosphorus is listed not as elemental phosphorus but as the equivalent amount of phosphorus pentoxide, a compound that is not actually present in the bag. The convention dates back to early analytical chemistry, when results were customarily expressed as oxides. Since phosphorus makes up less than half the weight of phosphorus pentoxide, a bag labeled with 20 percent available phosphate contains rather less than 20 percent phosphorus. The same oddity affects the third number.
+
+Phosphorus also behaves differently in soil from nitrogen. It binds tightly to iron, aluminum, and calcium compounds, often becoming unavailable to plants within weeks of application, especially in very acidic or very alkaline soils. That stickiness means phosphorus rarely leaches downward, but it rides along with eroded soil particles into streams and lakes. In fresh water phosphorus is frequently the limiting nutrient for algae, so even small inputs can trigger blooms.
+
+## The Third Number: Potassium
+
+Potassium does not become part of any major structural molecule in plants. Instead it moves freely as a dissolved ion, regulating the opening and closing of the pores on leaves, maintaining water pressure in cells, and activating many enzymes. Plants short of potassium often show scorched, browning leaf edges and weak stems.
+
+The word potash, still used for potassium fertilizers, comes from the old practice of leaching wood ashes and evaporating the solution in iron pots, leaving a crust rich in potassium carbonate. The chemical element potassium was later named for it. That cottage industry, which once cleared enormous stretches of forest, was replaced in the nineteenth and twentieth centuries by mining of ancient evaporite deposits, the salt beds left behind when inland seas dried out. Germany's deposits dominated the early trade, and today Canada, particularly the province of Saskatchewan, along with Russia and Belarus, supplies much of the world's potash. The most common product is potassium chloride, sometimes called muriate of potash. Like phosphorus, potassium is reported on labels as an oxide equivalent, in this case potassium oxide.
+
+## Beyond the Big Three
+
+Plants also need calcium, magnesium, and sulfur in moderate amounts, and a list of micronutrients including iron, manganese, zinc, copper, boron, molybdenum, and a few others in tiny amounts. Many soils supply these adequately, but some do not. Alkaline soils, for instance, can hold plenty of iron in forms plants cannot absorb, producing yellow leaves with green veins, a condition gardeners know as chlorosis. Sulfur deficiencies have become more common in some regions in recent decades, partly because cleaner air means less sulfur falls from the sky.
+
+Fertilizer labels list these secondary and trace nutrients separately when they are present. Specialized products, from lawn formulations heavy in nitrogen to bloom boosters heavy in phosphorus, adjust the ratio of the big three for particular purposes, though the effectiveness of some of those marketing claims depends greatly on what the soil already holds.
+
+## Organic, Synthetic, and Slow
+
+Manure, compost, bone meal, and other organic materials also supply nutrients, typically in lower concentrations and in forms that must be broken down by soil organisms before plants can use them. That slow release can be an advantage, reducing losses to leaching, and organic matter improves soil structure and water retention in ways a bag of salts cannot. Plants themselves, however, absorb nitrogen as nitrate or ammonium regardless of where it came from; a molecule from compost and one from a factory are indistinguishable to a root.
+
+Fertilizer makers have also developed controlled-release products, such as granules coated in polymer or sulfur that dissolve gradually, and additives that slow the bacterial conversion of ammonium to nitrate or the breakdown of urea. All of these aim at the same target: matching the supply of nutrients to the moments when the crop actually needs them.
+
+That target matters because the efficiency of fertilizer use in many agricultural systems is modest. A substantial fraction of applied nitrogen, often a large share, never reaches the harvested crop. It ends up in groundwater, where high nitrate levels are a concern for drinking water, or in rivers carrying it to the coast. The seasonal oxygen-depleted zone that forms in the Gulf of Mexico at the mouth of the Mississippi is fed largely by nutrients from the farms of the Midwest. Similar zones exist in the Baltic, off the coast of China, and elsewhere.
+
+So the three numbers are not only a recipe for plant growth. They are a ledger of elements pulled from the air, dug from ancient seabeds, and mined from dried-up seas, spread across fields, and then followed, as best anyone can, to see where they go next.

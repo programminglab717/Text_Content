@@ -1,0 +1,47 @@
+# The Turtle Shell Puzzle in Retrospect
+
+Turn a box turtle over and look at its underside. The lower shell, the plastron, is hinged across the middle, and when the animal is alarmed it pulls in its head and legs and draws both halves of the plastron up tight against the upper shell, sealing itself inside like a closed purse. It is a clever trick, but the more fundamental oddity is invisible from outside. Inside the shell, the turtle's shoulder blades lie within its ribcage. In every other vertebrate with shoulders, from frogs to giraffes, the shoulder girdle sits outside the ribs. A turtle has, in effect, turned part of its skeleton inside out.
+
+For a long time, that arrangement was one of the more frustrating puzzles in vertebrate anatomy. The shell seemed to have appeared all at once, fully formed, with no obvious intermediate steps. The oldest known turtles already had complete shells. Where the turtle came from, and how its body got rearranged, remained unclear for well over a century. Looking back over how the puzzle was largely solved, it is striking how much of the answer came from just the last couple of decades, and how different it turned out to be from what most people expected.
+
+## What the Shell Is Made Of
+
+The upper shell, the carapace, is not armor laid over a normal skeleton. It is built largely from the skeleton itself. The ribs and the spines of the back vertebrae are broadened into flat plates of bone and fused with additional bone formed in the skin. The lower shell, the plastron, includes bones derived from the collarbones and from the gastralia, the belly ribs found in many reptiles, along with more bone formed in the skin. The bony shell is then covered by scutes, plates of keratin like those in fingernails, whose seams do not line up with the seams of the bones beneath, which strengthens the whole structure.
+
+Developmental biologists studying turtle embryos discovered how the ribs end up where they do. Early in development, a thickening called the carapacial ridge forms along each side of the embryo's back. In most animals, the ribs grow downward and around the body to form a cage. In turtle embryos, the carapacial ridge seems to redirect the ribs, so that they grow outward horizontally instead, into the region where the carapace will form. The shoulder girdle, which develops in roughly its usual position, ends up beneath the ribs rather than outside them because the ribs have grown out over it. The inside-out skeleton turns out to be not a dramatic relocation of the shoulder but a change in the direction the ribs grow.
+
+That change has consequences. Most reptiles, like mammals, breathe partly by moving their ribs to expand and contract the chest. A turtle's ribs are locked into its shell and cannot move. Turtles breathe instead by using muscles in the openings of the shell, near the legs, which act on the body cavity like a pump to draw air into the lungs and push it out. Some aquatic turtles supplement this by absorbing oxygen from water through the lining of the throat or the cloaca, which lets them remain submerged for long periods.
+
+## The Long Wait for Intermediates
+
+For much of the twentieth century, the oldest known turtles were from the Late Triassic, more than two hundred million years ago, and they were unmistakably turtles. One of the best known, Proganochelys from Germany, had a complete shell, a beak, and spikes on its neck and tail. It looked like a fully realized turtle, and it gave little clue about how the shell had come to be.
+
+In the absence of intermediates, there were competing ideas. One proposed that the shell had formed from bony plates in the skin, like those of crocodiles or armored dinosaurs, which merged with each other and with the ribs beneath. Another, favored by embryology, held that the shell grew from the ribs and vertebrae themselves, with the skin bones added later. The question of where turtles sat on the reptile family tree was equally unsettled. Their skulls are solid, with no openings behind the eye sockets, which led to the traditional view that turtles were survivors of a very ancient reptile lineage that predated the split between the lizard and bird lineages. But molecular studies, comparing genes across reptiles, consistently placed turtles inside the group with diapsid skulls, the group with two openings behind the eye, closest to the lineage that includes crocodiles and birds. If the molecular data were right, turtles had evolved their solid skulls by closing up openings their ancestors had.
+
+## A Half-Shelled Turtle
+
+In 2008, scientists in China described a fossil from the Late Triassic, slightly older than Proganochelys, that they named Odontochelys semitestacea, meaning roughly "toothed turtle with half a shell." The name was accurate. Odontochelys had teeth in its jaws, unlike modern turtles, which have beaks. It had a complete plastron on its underside. But it had no proper carapace on its back, only broadened ribs and widened vertebral spines. It was found in sediments deposited near the coast, and the researchers suggested it might have lived in water, where a protected belly would be useful against attacks from below.
+
+Odontochelys provided powerful support for the idea that the carapace developed from ribs and vertebrae rather than from skin plates, since it had the broadened ribs without any skin bones over them. It also showed that the shell did not appear all at once. The plastron and carapace had developed in steps.
+
+## Going Further Back
+
+Other fossils soon filled in earlier stages. Eunotosaurus, a small reptile from the Middle Permian of South Africa, much older than Odontochelys, had been known for a long time but was not widely accepted as a turtle relative. Restudy showed that it had nine pairs of broad, flattened ribs, forming a kind of barrel-shaped trunk, and some features of its vertebrae and ribs matched those of turtle embryos. Further analysis of its skull found evidence of openings behind the eye of the diapsid type, which fit with the molecular evidence that turtles were diapsids that later sealed their skulls.
+
+Then, in 2015, researchers described Pappochelys, from the Middle Triassic of Germany, an animal between Eunotosaurus and Odontochelys in both age and form. It had broadened ribs and a set of paired, thickened belly ribs that looked as though they could fuse into a plastron. Its skull, too, had diapsid-type openings.
+
+With these fossils in a row, a sequence emerged. Ribs broadened first. Belly ribs thickened and began to fuse into a plastron. The carapace closed over as ribs and vertebral spines expanded and fused, joined by skin bones. Teeth were lost and replaced by a beak. The whole transformation took tens of millions of years.
+
+## Built for Digging?
+
+One of the most surprising results of this work concerned the purpose of the earliest stages. A shell seems obviously protective, and so it was natural to assume that the broadening of the ribs had begun as a form of armor. But broadening the ribs has costs. Ribs that cannot move well make breathing harder and slow an animal down, and early broadened ribs would have provided only partial protection.
+
+A study of Eunotosaurus published in 2016 argued that the broad ribs and powerful forelimbs of that animal were adaptations for digging, not defense. A stiff, wide trunk would give a stable base for scratching and burrowing with the front legs. Eunotosaurus, the study suggested, was a burrower, and the first steps toward the turtle shell were taken by animals that dug into the ground, for whom broad ribs were useful for reasons that had nothing to do with protection. Only later did a fully closed shell become armor.
+
+This idea is not universally accepted, and the aquatic interpretation of Odontochelys suggests that different stages may have been shaped by different lifestyles. But it shows how strongly the obvious function of a structure can mislead. A complete turtle shell is undoubtedly protective. Its beginnings may have been something else entirely.
+
+## Variations on the Shell
+
+Once the shell was complete, turtles experimented with it. Two major groups of living turtles differ in how they retract their heads: most species, including box turtles and tortoises, pull the neck straight back in a vertical S-shaped bend, while the side-necked turtles of the Southern Hemisphere fold the neck sideways and tuck the head under the edge of the shell. Tortoises on land have high-domed, heavy shells that are difficult for predators to crack or swallow. Many aquatic turtles have flatter, more streamlined shells. Softshell turtles have lost their scutes and have a leathery skin over a reduced bony shell, making them lighter and more agile in water. The leatherback sea turtle, the largest living turtle, has a carapace made largely of small bones embedded in thick, oily skin rather than solid plates, a structure better suited to long-distance swimming and deep diving.
+
+Looking back, the shell went from one of the hardest structures in vertebrate evolution to explain to one of the better documented. A handful of fossils, combined with a close look at how turtle embryos grow, revealed a stepwise transformation that began, in all likelihood, in a small animal with wide ribs scraping at the ground with its front feet. The box turtle snapping its plastron shut is the end product of that long process, an animal whose ribs grew the wrong way and ended up enclosing it completely.

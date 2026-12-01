@@ -1,0 +1,45 @@
+# Static Electricity, From Amber to the Copier
+
+On a dry winter day you shuffle across a carpet, reach for a metal doorknob, and a small blue spark jumps from your fingertip with a snap you can both feel and hear. You have just been charged to a potential of thousands of volts, enough to break down a few millimeters of air, and discharged again in a fraction of a microsecond. It stings for a moment and then you forget about it. But that spark is the oldest electrical phenomenon known to humans, the thread that led from rubbed amber in the ancient world to the theory of electromagnetism, and, oddly, one that physicists still do not fully understand.
+
+## The Word From the Greek for Amber
+
+Ancient Greek writers noted that amber, the fossilized resin prized for jewelry, would attract bits of straw, feathers, and dust when rubbed with cloth or fur. The observation is traditionally credited to Thales of Miletus around the sixth century BCE, though the attribution comes from much later sources and should be taken loosely. The Greek word for amber was elektron, and it is the root of every electrical word we use.
+
+For roughly two thousand years, static attraction remained a curiosity, often lumped together with the very different attraction of lodestone for iron. The decisive separation came in 1600, when the English physician William Gilbert published a long treatise on magnetism. Gilbert distinguished carefully between magnetic attraction, which acted only on iron and its relatives, and the attraction produced by rubbed amber, which acted on almost anything light enough to move. He built a pivoted needle that could detect weak attractions, and found that many substances besides amber, including glass, sulfur, sealing wax, and various gemstones, would attract when rubbed. He coined the Latin adjective electricus to describe them, meaning amber-like. Within a few decades the noun electricity had entered English.
+
+## Machines, Conductors, and Two Kinds of Charge
+
+Through the seventeenth and eighteenth centuries, natural philosophers built machines to produce static charge on a larger scale. Otto von Guericke in Germany made a rotating globe of sulfur that could be rubbed by hand while it turned, and later machines used spinning glass globes or cylinders rubbed against leather pads. These generators produced sparks long enough to be dramatic, and electrical demonstrations became a fashionable entertainment, with performers charging volunteers until their hair stood on end or drawing sparks from their noses.
+
+Real understanding began with the discovery that electrical virtue could move. In the 1720s and 1730s, the English experimenter Stephen Gray found that the effect could be carried along a thread or wire from a rubbed glass tube to a distant object, while silk threads used to support the line did not carry it away. He had separated materials into what we now call conductors and insulators. Gray sent charge along lines of considerable length, and in one celebrated demonstration he suspended a boy by silk cords, charged him, and showed that light objects would leap to his hands and face.
+
+Around the same time, the French chemist Charles François de Cisternay du Fay noticed that charged objects did not always attract one another. A gold leaf touched by charged glass was repelled by the glass but attracted by charged resin. Du Fay concluded that there were two kinds of electricity, which he called vitreous and resinous after the materials that produced them. Like kinds repelled; unlike kinds attracted.
+
+The Leyden jar, developed independently in the mid-1740s in Germany and the Netherlands, made it possible to store charge in quantity. It was a glass jar coated inside and out with metal foil, essentially the first capacitor, and its discharge could knock a person down. Demonstrators sent shocks through long lines of people holding hands, all of whom jumped at once.
+
+## Franklin's Single Fluid
+
+In Philadelphia, Benjamin Franklin and his collaborators took up electrical experiments in the 1740s and proposed a simpler scheme than du Fay's. Franklin suggested that there was a single electrical fluid, present in all matter. Rubbing did not create it but moved it from one body to another, so that one was left with an excess, which he called positive, and the other with a deficit, negative. The total amount was conserved. This was the first clear statement of what we now call conservation of charge, and the plus-and-minus labels have been used ever since.
+
+Franklin guessed, with no way of knowing, that rubbed glass gained the fluid. As it later turned out, the mobile charges in most situations are electrons, which carry what we call negative charge, so rubbed glass actually loses electrons. The resulting sign convention, in which current flows from positive to negative while electrons move the other way, has been confusing students for over a century.
+
+Franklin also proposed that lightning was an electrical discharge on a huge scale, and suggested experiments to test it. The famous kite experiment, in which he is said to have drawn sparks from a key tied to a kite string during a storm, is surrounded by uncertainty about the details, but an experiment along his lines was carried out successfully in France in 1752 with a tall iron rod. Franklin's practical result, the lightning rod, was one of the first technologies to come out of electrical research.
+
+## The Physics of Rubbing
+
+The modern name for charging by contact and separation is triboelectricity, from a Greek word for rubbing. When two different materials touch, electrons, and sometimes ions or even bits of material, can transfer from one surface to the other. Pull the surfaces apart, and the charge that moved is stranded on the wrong side, because on insulators it cannot flow back. Rubbing helps because it increases the number of intimate contacts and brings fresh surface into play, not because friction itself produces charge.
+
+Experimenters have long arranged materials into triboelectric series, lists ordered by which material tends to become positive when touched to another. Human skin, glass, and nylon tend toward the positive end; rubber, many plastics, and Teflon toward the negative. Rub a balloon on your hair and the balloon, near the negative end, takes electrons from the hair. Each strand, left positively charged, repels its neighbors, and your hair rises into a halo.
+
+Yet the series is notoriously inconsistent. Results depend on humidity, surface contamination, how hard the materials are pressed, and even on the history of the particular samples. Two pieces of the same material rubbed together can exchange charge, which a simple electron-affinity model cannot explain. Researchers have found that contact can transfer ions and nanoscale fragments of material as well as electrons, and that surfaces develop mosaic patterns of positive and negative regions. Despite its antiquity, triboelectric charging remains an area of active and unresolved research, and there is no theory that predicts the outcome of an arbitrary contact from first principles.
+
+Humidity matters so much because water films on surfaces are slightly conductive and let charge leak away. That is why static shocks are a winter problem in heated buildings, where indoor air is dry, and why they are uncommon on humid summer days.
+
+## Taming the Spark
+
+Static charge has become both a tool and a hazard. Photocopiers and laser printers work on electrostatic principles developed by Chester Carlson in the 1930s, which he called electrophotography and later became known as xerography. A drum coated with a photoconductive material is given a uniform charge; light reflected from the original page, or drawn by a laser, discharges the drum wherever the page is white. Charged toner powder sticks only to the regions that remain charged, is transferred to paper, and is fused with heat. Electrostatic precipitators clean smoke from power-plant chimneys by charging the particles and collecting them on oppositely charged plates. Electrostatic spray painting gives droplets a charge so they wrap around and cling to the object being painted.
+
+On the hazard side, sparks can ignite flammable vapors and dusts, which is why fuel tankers are bonded and grounded before transferring fuel, why grain elevators and flour mills take dust explosions seriously, and why operating theaters once had strict rules against static-generating fabrics when flammable anesthetic gases were in use. In electronics, a discharge too small to feel can destroy the microscopic transistors on a chip, so technicians wear grounding straps and parts travel in conductive bags.
+
+The spark at the doorknob, then, is a small piece of a large story. It is the same separation of charge that lit Franklin's key, that made Gilbert's needle twitch, and that the Greeks saw tugging bits of straw toward polished amber. We have learned to build civilization on electricity flowing through wires. The simpler business of what happens when two surfaces touch and come apart is still, in its details, an open question.

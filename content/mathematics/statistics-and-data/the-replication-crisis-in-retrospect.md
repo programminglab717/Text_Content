@@ -24,6 +24,14 @@ Other large projects followed. Some, known as Many Labs, ran the same set of exp
 
 Particular findings became emblematic. Ego depletion, the idea that self-control draws on a limited resource that gets used up, had been supported by a large literature of small studies; a coordinated multi-site replication found an effect close to zero. Some striking social priming results, in which brief exposure to words or concepts supposedly changed later behavior in substantial ways, proved difficult or impossible to reproduce. Power posing, the claim that adopting an expansive stance for a minute or two changed hormone levels and risk-taking, became a public example of a finding whose biological effects did not hold up, even as debate continued about narrower claims.
 
+## What Counts as a Successful Replication
+
+The big projects also forced a question that had rarely been asked carefully: what does it mean for a replication to succeed? The simplest criterion, whether the new study also produced a significant result in the same direction, turns out to be crude. A replication can fail to reach significance because it was itself underpowered, even if the original effect is real. A replication can reach significance while finding an effect only a fraction the size of the original, which hardly vindicates the original claim about how large or important the effect was.
+
+So researchers began using several criteria at once. Does the replication's confidence interval include the original estimate? Does the original's interval include the replication estimate? When the two are combined in a small meta-analysis, is the pooled effect distinguishable from zero? How large is the replication effect relative to the original? Different criteria give different success rates for the same set of studies, and some of the public argument about how bad the crisis was came down to which criterion one preferred.
+
+There was also the question of fidelity. When a replication fails, defenders of the original finding often point to differences in procedure, population, or context: a different country, a different era, slightly different materials, an experimenter without the original lab's tacit skill. Sometimes these objections are legitimate, since some effects really do depend on context. But an effect that appears only under conditions so specific that nobody can say in advance what they are is not a very useful scientific finding. The Many Labs designs were partly an answer to this, measuring how much effects varied across sites rather than arguing about it.
+
 ## What Went Wrong
 
 Looking back, the causes were less about any single villain than about a system with misaligned incentives.

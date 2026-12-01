@@ -1,0 +1,49 @@
+# How Whales Walked Back Into the Sea
+
+In 1845 a showman named Albert Koch put a skeleton on display in New York that stretched more than thirty meters across the exhibition hall. He called it *Hydrarchos*, the king of the waters, and billed it as the remains of a great sea serpent. Crowds paid to see it. Anatomists who examined it were less impressed. Koch had assembled it from the bones of several individuals of an animal that had already been named a decade earlier, and he had arranged them into a serpentine form that none of the animals had possessed in life. The bones came from Alabama, where they turned up so commonly in some fields that farmers had used vertebrae as andirons and fence supports.
+
+The animal was *Basilosaurus*, and its name, meaning king lizard, was itself a mistake. The American naturalist Richard Harlan, who described it in the 1830s, thought it was a marine reptile. When Richard Owen examined its teeth in London, he recognized that they had double roots, a mammalian feature, and suggested renaming it to reflect that. The original name stuck under the rules of zoological naming, but the identification was corrected. *Basilosaurus* was a whale, one of the earliest well-known fossil whales, and it would later turn out to hold a surprising secret about where whales came from.
+
+## A Mammal in the Wrong Place
+
+That whales are mammals has been recognized since antiquity; Aristotle noted that they breathe air and nurse their young. They have hair, at least as fetuses, and warm blood, and their skeletons contain the same bones as the skeletons of land mammals, modified almost beyond recognition. The flipper of a whale contains an upper arm bone, two forearm bones, wrist bones, and finger bones. Deep within the body wall, many whales have small, floating bones that are remnants of a pelvis, sometimes with a vestigial thigh bone attached.
+
+All of this points to land-dwelling ancestors, and Charles Darwin speculated about the problem in the first edition of *On the Origin of Species*. He mentioned an account of a bear swimming with its mouth open to catch insects and suggested that natural selection could, in principle, produce a whale-like creature from such a starting point. The example was widely ridiculed, and he softened it in later editions. Darwin was not suggesting that whales descended from bears, only that a transition from land to water was conceivable. But for more than a century afterward, the fossils needed to show how it happened were nearly absent. The earliest known whales were already fully aquatic, and nobody knew what kind of land mammal they had come from.
+
+## The Pakistan Finds
+
+The breakthrough came from rocks around fifty million years old in Pakistan and northwestern India, laid down along the shores of the Tethys Sea, an ancient ocean that once separated India from Asia before the two collided.
+
+In the early 1980s, the paleontologist Philip Gingerich and colleagues described a skull from Pakistan that they named *Pakicetus*. It was clearly related to whales, sharing distinctive features of the skull and ear, but it came from sediments laid down in shallow streams rather than the open sea. When more of its skeleton was found and described by Hans Thewissen and colleagues around 2001, the surprise deepened. *Pakicetus* was a slender, long-legged, wolf-sized animal with a long tail. Its skeleton was that of a land mammal. What marked it as a whale was its ear: the bone surrounding the middle ear was thickened into a dense, heavy shell called the involucrum, a feature otherwise found only in whales.
+
+A few years earlier, in 1994, Thewissen's team had described another animal from Pakistan, *Ambulocetus natans*, the walking and swimming whale. About the size of a large sea lion, it had powerful hind legs with large feet, a long snout, and eyes set high on the head, suggesting a crocodile-like ambush predator lurking in shallow coastal waters. It could probably move on land, though awkwardly, and likely swam by undulating its body and paddling with its hind feet.
+
+Over the following years, a sequence of related forms emerged from the same region and from younger rocks elsewhere. The remingtonocetids had long, narrow snouts and short limbs. The protocetids were more aquatic still, with reduced hind limbs, though many could still support their weight on land. One protocetid, *Maiacetus*, was found as an adult female with a fetus preserved inside her body, positioned to be born head first, as land mammals generally are, rather than tail first as modern whales are. That detail suggests she still gave birth on land.
+
+Chemistry added another line of evidence. The oxygen in an animal's tooth enamel carries a signature of the water it drank, and fresh water and seawater differ in the proportions of oxygen isotopes they contain. Analyses of teeth from the early whales showed that some of the oldest forms, including *Pakicetus*, were drinking fresh water, while later ones were taking in seawater. Some intermediate forms appear to have lived in estuaries or moved between the two. The move into the oceans, in other words, was not only a change in anatomy but a change in physiology, requiring kidneys able to cope with a salt load that would harm most land mammals.
+
+What is striking in hindsight is how quickly it all happened. The span from wading, long-legged animals like *Pakicetus* to fully marine whales that could no longer leave the water was something on the order of ten million years. That is brief by the standards of large-scale evolutionary change, and it makes the early whales one of the best documented major transitions in the vertebrate fossil record.
+
+## The Ankle Bone
+
+All of this made the general outline clear, but the question of which land mammals whales were related to remained. For much of the twentieth century, the favored candidates were a group of extinct hoofed carnivores called mesonychids, whose teeth resembled those of early whales.
+
+Molecular evidence pointed elsewhere. In the 1990s, comparisons of DNA and proteins from living animals increasingly suggested that whales were not merely related to the even-toed hoofed mammals, the artiodactyls, which include pigs, camels, deer, cattle, and hippos, but nested inside that group, with hippos as their closest living relatives. Many paleontologists were skeptical, because the fossils did not seem to support it.
+
+The fossils caught up in 2001. Two teams, one led by Gingerich and one by Thewissen, published early whale skeletons that included ankle bones. One of these bones, the astragalus, has a very distinctive shape in artiodactyls, with a double pulley-like surface on both its upper and lower sides. The early whales had it. The anatomical and molecular evidence now agreed: whales are artiodactyls, as closely related to hippos as hippos are to pigs, or more so.
+
+In 2007 Thewissen and colleagues added a further piece. *Indohyus*, a small, deer-like animal from India belonging to an extinct group called raoellids, had the thickened ear bone of whales and limb bones with dense walls, a feature associated with wading in water to reduce buoyancy. *Indohyus* was not a whale, but it appears to have been a close relative of the whale lineage, a small land animal that may have fled into water to escape predators, much as the African mouse deer does today.
+
+## Legs That Remained
+
+By about forty million years ago, whales were fully marine. *Basilosaurus* and its smaller relative *Dorudon* swam the oceans with long bodies, tail flukes, and flippers. And yet they still had legs. In 1990 Gingerich and colleagues described hind limbs of *Basilosaurus* from a desert valley in Egypt: tiny, complete legs with a thigh bone, knee, shin, ankle, and toes, perhaps sixty centimeters long on an animal some fifteen meters in length. They were far too small for walking or swimming. One suggestion is that they served as guides or clasps during mating.
+
+The Egyptian site, Wadi Al-Hitan, the Valley of Whales, is now protected as a World Heritage Site. Its sandstone, once the floor of a shallow sea, is strewn with the skeletons of these whales, some of them weathering out of the desert surface so that their vertebrae lie in long lines on the sand.
+
+## From Hunters to Filter Feeders
+
+The final major chapter was the split between the two groups of living whales. The toothed whales, including dolphins, porpoises, and sperm whales, evolved echolocation, building specialized structures in their heads to produce and focus sound. The baleen whales, including humpbacks, right whales, and the blue whale, lost their teeth and developed plates of baleen that filter small animals from huge mouthfuls of water.
+
+The transition to baleen was not abrupt. Several fossil whales from the Oligocene, around thirty million years ago, belong to the baleen lineage but still had teeth. Some, like the small Australian *Janjucetus*, seem to have been predators that caught individual prey. Others had widely spaced teeth that may have served as sieves. The evolution of true baleen, which is made of keratin like hair and fingernails, apparently came after a period in which early members of the lineage relied on suction or on their teeth. The giants are a late development; the very largest baleen whales seem to have evolved only in the last few million years, perhaps in response to changes in how food was concentrated in the oceans.
+
+Occasionally, a modern whale or dolphin is found with small external hind limbs protruding from its body, an atavism, the reawakening of a developmental pathway that has been dormant for tens of millions of years. Such cases are rare, but they are a reminder that the instructions for building legs are still there, suppressed rather than deleted, inherited from a wolf-sized animal that once waded into a stream in what is now Pakistan.

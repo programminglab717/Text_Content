@@ -24,8 +24,6 @@ The revival began in the American West in the 1960s. The Yale paleontologist Joh
 
 Ostrom then turned his attention back to Archaeopteryx. Studying the known specimens, he was struck by how closely its skeleton resembled small theropods like Deinonychus. In fact, one specimen sitting in a Dutch museum had long been labeled as a pterosaur; Ostrom recognized it as Archaeopteryx. Through the 1970s, he published a series of detailed comparisons arguing that the similarities between Archaeopteryx and theropods were too numerous and specific to be explained by convergence. The hand, with three long fingers and a half-moon-shaped wrist bone allowing the hand to fold sideways, was one key feature. The same folding motion, he suggested, became the wing-folding motion of birds. The arrangement of hip bones, ankle joints, and many details of the skull pointed the same way.
 
-## The Tree Itself
-
 Ostrom's case was strengthened by a change in how biologists built family trees. A method called cladistics, which groups organisms strictly on shared derived features and treats each group as including all descendants of a common ancestor, spread through systematic biology in the 1970s and 1980s. In the mid-1980s, an analysis by Jacques Gauthier applied this method to birds and dinosaurs and found that birds fell squarely within the theropods, as the closest relatives of small, sickle-clawed dinosaurs like Deinonychus.
 
 Under cladistic rules, this has a clear implication. If birds descended from theropod dinosaurs, then birds are theropod dinosaurs, in the same way that bats, having descended from early mammals, are mammals. The group Dinosauria is not extinct. It includes ten thousand or so living species of birds.
