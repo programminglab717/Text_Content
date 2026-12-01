@@ -18,9 +18,9 @@ Not finished when stopped (resume by topping these up to 16 files):
   modern-history/age-of-revolutions (10), modern-history/empires-and-colonialism (7),
   modern-history/everyday-life-in-the-modern-era (2), literature/drama-and-playwrights (2),
   literature/nonfiction-and-essay (1), arts-and-performance/dance (1)
-- not started: QUEUE2 #104-122 except dance — fashion-and-costume, photography,
-  religious traditions, logic-and-epistemology, neuroscience, and #108-122
-  (business through pets).
+- not started (0 files): photography, fashion-and-costume, religious traditions,
+  logic-and-epistemology, neuroscience (QUEUE2 #102, #104-107), and QUEUE2
+  #108-122 (business-and-management through pets-and-domestic-animals).
 
 Known duplicate topic: Zheng He's treasure fleets appears in both
 age-of-exploration/ and asia-500-to-1800/.
