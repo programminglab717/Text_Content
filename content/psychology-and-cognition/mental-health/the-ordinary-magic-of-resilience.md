@@ -32,6 +32,14 @@ Research on adults facing acute adversity, such as bereavement, serious injury, 
 
 This does not mean that adversity is harmless or that people who struggle are deficient. A significant minority develop lasting problems, and the likelihood increases with the severity, duration, and repetition of adversity, and with the absence of support. Prolonged, inescapable adversity in childhood, such as chronic abuse, neglect, or severe deprivation, can have lasting effects on stress systems and development. But it does mean that human beings, on the whole, are more robust than many theories once assumed.
 
+## Does Hardship Toughen?
+
+A popular saying holds that what does not kill you makes you stronger. The research gives it partial and qualified support. Michael Rutter wrote about what he called steeling effects: the observation that successfully coping with manageable stress, at a level a person can handle with the resources available, can leave them better prepared for later challenges, rather in the way that a vaccine prepares the immune system. Some studies of adults have found that people with a history of some adversity report better wellbeing than both those who have faced a great deal and those who have faced almost none, suggesting that a moderate amount of difficulty, successfully navigated, may build capacity.
+
+The crucial qualifications are "manageable" and "successfully." Overwhelming, prolonged, or inescapable adversity does not typically toughen people; it tends to wear them down, and in children it can disrupt development. What seems to matter is not hardship itself but the experience of getting through it, often with help, and learning that one can. This is part of why protecting children completely from every difficulty is not necessarily kind, while exposing them to severe adversity certainly is not.
+
+Resilience also operates at the level of whole communities. After disasters, neighborhoods with strong social ties, trusted local institutions, and people who know and check on one another tend to recover more quickly than those where residents are isolated. Collective resilience depends on the same ordinary systems as individual resilience, scaled up.
+
 ## The Trouble With the Word
 
 As resilience has become popular, it has also attracted criticism, much of it fair.
