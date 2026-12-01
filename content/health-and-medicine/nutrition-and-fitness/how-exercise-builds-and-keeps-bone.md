@@ -28,6 +28,12 @@ The contrast cases are instructive. Elite swimmers and cyclists, despite extraor
 
 Spaceflight provides the most dramatic illustration of disuse. Astronauts in microgravity lose bone mineral density from weight-bearing sites such as the hips and spine at a rate far faster than age-related loss on Earth, despite exercising daily on specially designed equipment. Prolonged bed rest produces similar if less severe effects. The skeleton, deprived of the forces it normally experiences, concludes that it no longer needs so much material and begins to dismantle the surplus.
 
+## When Adaptation Lags Behind Demand
+
+The same remodeling process that strengthens bone can, for a while, make it weaker. When a person sharply increases their training, as a new military recruit does in basic training or a runner does when building toward a first marathon, the bone experiences a surge of repetitive strain and an accumulation of microscopic damage. The remodeling response begins with resorption: osteoclasts excavate the damaged regions before osteoblasts can refill them. For a period of weeks, the bone contains more temporary cavities than usual and is slightly less able to resist load, precisely when the load is highest.
+
+If the strain continues to outpace repair, microdamage can link up into a stress fracture, a small crack that develops not from a single trauma but from accumulated fatigue. Stress fractures commonly occur in the shin, the metatarsal bones of the foot, and the heel, and they are a well-known hazard of rapid increases in running volume. The remedy is mostly a matter of pacing: increasing training gradually, building in rest, and giving the remodeling cycle time to finish what it starts. Bone adapts reliably, but more slowly than muscle or the cardiovascular system, which is part of what makes it vulnerable when an eager athlete's heart and lungs are ready for more than the skeleton can yet bear.
+
 ## Building the Bank in Youth
 
 Bone mass increases throughout childhood and adolescence, with an especially rapid gain around the growth spurt, and reaches its peak sometime in early adulthood. Peak bone mass is one of the strongest predictors of fracture risk later in life, because everyone loses bone with age, and those who start higher reach the threshold of fragility later.

@@ -12,6 +12,8 @@ This formulation is rough, but it captures something real. Rumors flourish in cr
 
 The sociologist Tamotsu Shibutani offered a complementary view in the 1960s, describing rumor as "improvised news." When people face an ambiguous situation and normal channels of information fail, they pool their resources collectively to construct an explanation. Rumor, in this view, is not a pathology but a social process of sense-making. Groups talk through possibilities, test them against what they know, and arrive at a working account. Sometimes that account is accurate. Often it is not, but it serves the immediate need to understand and act.
 
+Wartime authorities took the problem seriously enough to try countering it directly. In the United States during the Second World War, a number of newspapers ran regular columns, often called rumor clinics, that collected rumors circulating among readers and answered them with whatever facts could be established. Allport was involved in the effort in Boston. Whether such columns did more good than harm was debated even at the time, since printing a rumor in order to refute it also spread the rumor to people who had not heard it. That dilemma, between correcting a falsehood and amplifying it, still confronts anyone who tries to debunk a story today.
+
 ## How Stories Change in Transit
 
 Allport and Postman also ran experiments in serial reproduction, building on earlier work by the British psychologist Frederic Bartlett. A participant would look at a picture or hear a story, describe it to a second person, who described it to a third, and so on down a chain. The researchers then compared the final version with the original.

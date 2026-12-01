@@ -32,6 +32,8 @@ News organizations handle this differently. Many will not name a person accused 
 
 The yearbook photograph raises a related issue. A photo makes a person instantly recognizable in a way a name does not. Even if the paper decides to name the teacher, it may decide against using an image until the facts are clearer.
 
+The permanence of online archives has made this question sharper than it used to be. A printed story about an accusation faded into bound volumes and microfilm, and few people would ever find it. A digital story appears near the top of search results for the person's name, indefinitely. Many newsrooms now receive regular requests to remove or anonymize old stories, often from people who were arrested and never convicted, or who were named in connection with minor offenses long ago. Some organizations have developed policies for these requests, updating stories with later outcomes, removing names in certain circumstances, or reviewing old crime coverage systematically. Others resist on the grounds that altering the record is itself a breach of trust. Either way, the decision about whether to name the teacher today is also a decision about what will be attached to that name years from now.
+
 Minimizing harm also applies to the child. The student involved should almost certainly not be identified, directly or through details that would let classmates or neighbors work out who they are. Journalism ethics codes generally call for special care with minors, victims of crime and people in vulnerable situations.
 
 ## Independence and Conflicts
