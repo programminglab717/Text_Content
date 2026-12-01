@@ -48,8 +48,6 @@ Once you know what to look for, hash functions turn up nearly everywhere. Digita
 
 Merkle trees extend the idea in a particularly elegant way. Hash many pieces of data, then hash the hashes in pairs, then hash those results in pairs, and so on until a single root hash remains. That root commits to every piece underneath it. To prove that one particular piece belongs to the set, you only need to supply the handful of sibling hashes along the path to the root, rather than the entire collection. Certificate transparency logs, which publicly record issued web certificates so that misissuance can be spotted, rely on exactly this structure.
 
-Passwords are the case where people most often misuse hashes. A plain fast hash of a password is not adequate storage, because the very speed that makes hash functions pleasant elsewhere lets an attacker test enormous numbers of guesses against a stolen list. Password storage calls for deliberately slow, salted functions built for that purpose, which is a separate subject with its own history of mistakes.
-
 ## The Shape of the Promise
 
 What a cryptographic hash function offers, in the end, is a way to replace trust in a large thing with trust in a small thing. You cannot easily compare two gigabyte files across an ocean, but you can compare sixty-four characters read aloud over the phone. You cannot keep every version of a software project in a vault, but you can keep the hash of the latest commit, and it pins down everything before it.

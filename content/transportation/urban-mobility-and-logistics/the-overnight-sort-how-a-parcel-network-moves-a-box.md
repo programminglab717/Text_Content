@@ -42,6 +42,12 @@ That sequencing is the bridge between the network and the street. Routing softwa
 
 The van leaves the station in the morning, and the parcel takes its final scan at the door, sometimes accompanied by a photograph or a signature. The record closes.
 
+## The Quiet Importance of the Address
+
+None of this machinery works without a good address, and addresses are messier than they look. A postal code narrows a destination to a delivery area, but the street name, house number, and any apartment or suite designation must also be read, interpreted, and matched to a point on a map. Carriers maintain large address databases that resolve misspellings, abbreviations, and outdated street names to known delivery points, and they geocode each point so routing software knows exactly where the van should stop. Rural routes, new housing developments, large apartment complexes, and campuses with many buildings under one street number are recurring sources of trouble.
+
+In places where formal street addressing is incomplete, delivery depends on landmarks, phone calls, and local knowledge held by drivers. Some carriers and governments have experimented with grid-based location codes that assign a short identifier to every small square of land, sidestepping the need for named streets entirely. Wherever the address comes from, it is the last piece of information that the network must translate into a physical place, and when that translation fails, a parcel that crossed a continent overnight can stall within sight of its destination.
+
 ## When Things Go Wrong
 
 Parcel networks are designed around averages and stressed by extremes. Weather can close a hub airport or a mountain highway, stranding loads. Holiday peaks can overwhelm sorting capacity, and carriers respond by adding temporary facilities, extending sort windows, and sometimes asking large shippers to limit volumes. A damaged label can send a parcel to the wrong destination, where it must be identified by hand and rerouted. A box that comes apart on the sorter scatters its contents in a place where finding which parcel they came from takes real detective work.

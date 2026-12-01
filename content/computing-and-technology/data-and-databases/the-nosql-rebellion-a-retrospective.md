@@ -24,6 +24,14 @@ The genuine achievements were substantial. Systems like Cassandra made it routin
 
 Document databases changed the experience of building applications. A developer could store an object and retrieve it without designing tables, writing migration scripts, or mapping nested structures onto flat rows. For prototypes and fast-moving products, that reduction in friction was real, and it explained much of MongoDB's popularity among developers who had never encountered a scaling problem in their lives.
 
+## Designing Backward From the Query
+
+One of the less obvious consequences of the NoSQL era was a reversal in how people designed data. In the relational tradition, a designer modeled the entities of a domain first, customers, orders, products, and the relationships between them, and trusted that whatever questions arose later could be answered with joins. The wide-column and key-value stores made that approach impractical. Because they could efficiently fetch data only by its key, or by a range of keys within a single partition, the shape of every table had to anticipate the queries that would be run against it.
+
+Cassandra practitioners described this as query-first modeling. If an application needed to show a user's messages in reverse chronological order, the designer created a table partitioned by user and sorted by time descending, so the answer was a single contiguous read. If the same application also needed to show all messages in a conversation, that called for a second table holding the same messages, partitioned by conversation instead. Writing a message meant writing it twice. Storage was cheap; coordinated reads across many machines were not.
+
+This discipline produced systems that were remarkably fast and predictable for the access patterns they were built around, and stubbornly resistant to new ones. A product manager's request for a new view of the data could mean a new table, a backfill job over billions of rows, and a period during which the two copies might disagree. Teams that adopted these databases learned, sometimes painfully, that the flexibility they had given up was not an abstract virtue but a practical capacity to answer the questions nobody had thought of yet.
+
 The movement also forced a public reckoning with trade-offs that had been hidden inside database engines. Discussions of consistency models, replication strategies, and partition tolerance moved from academic papers into conference talks and blog posts read by working programmers. Engineers learned to ask what their database actually guaranteed when a network cable was cut, which is a question every distributed system eventually answers whether or not anyone asked.
 
 ## What Was Lost, and Rediscovered
