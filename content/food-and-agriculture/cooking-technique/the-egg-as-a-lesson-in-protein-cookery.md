@@ -30,6 +30,16 @@ Beaten egg whites demonstrate a different property of protein: its ability to tr
 
 Several things support or undermine an egg-white foam. Even a trace of fat, from a speck of yolk or a greasy bowl, interferes with the proteins and makes stable foam much harder to achieve. Copper bowls have long been prized for whipping whites because copper ions bond with ovotransferrin and stabilize the foam; cream of tartar, an acid, achieves a similar stabilizing effect in other bowls. Sugar added gradually makes a meringue glossier and more stable, though it slows the whipping. Overbeating causes the proteins to bond too tightly, producing a dry, grainy foam that collapses and weeps.
 
+## Four Ways to Cook One Egg
+
+The standard egg preparations make the principles concrete, because each one controls heat in a different way. A poached egg is cooked in water held below a boil, so that the white sets around the yolk without being torn apart by turbulence. Very fresh eggs poach best, since their thick white holds together instead of feathering out into wispy strands; some cooks drain the egg briefly in a fine sieve first, letting the thin outer white run off so only the cohesive thick white remains.
+
+A fried egg is cooked by conduction from a pan and, depending on the fat and the heat, can be anything from tender and pale to crisp-edged and browned. Low heat and a lid, or basting the top with hot fat, set the white over the yolk without toughening the bottom. High heat and plenty of oil, as in many Spanish and Southeast Asian kitchens, puff and blister the white into a lacy, crunchy frill while the yolk stays runny.
+
+A French omelette shows the effect of agitation. Beaten eggs go into a hot, buttered pan and are stirred and shaken vigorously as they begin to set, which breaks the forming curds into small pieces and keeps them tender. The omelette is rolled while its center is still soft and barely set, producing a smooth, pale exterior with almost no browning. A folded American-style omelette or a Japanese rolled tamagoyaki takes the opposite approach in different ways, letting larger sheets of egg set before folding or rolling them into layers.
+
+Boiled eggs, finally, are cooked from the outside in by water, and the familiar progression from soft to hard is simply the yolk reaching successively higher temperatures as time passes. A few minutes leaves the yolk liquid; a little longer gives a jammy center; longer still sets it firm.
+
 ## The Egg's Other Talents
 
 Eggs play many other roles in cooking. Yolks are powerful emulsifiers, holding together mayonnaise, hollandaise, and countless dressings and sauces. Whole eggs bind ingredients in meatballs, croquettes, and fillings, setting into a network that holds everything in place. They thicken custards, pastry creams, and curds as they coagulate. They glaze pastry, giving it a glossy, golden surface when brushed on before baking, as the proteins and sugars brown. They leaven when beaten, and they enrich doughs with fat, color, and tenderness.
