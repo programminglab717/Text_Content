@@ -1,0 +1,47 @@
+# How Radio Found Its Audience
+
+On election night in November 1920, a small group of engineers in a shed on top of a Westinghouse factory building in East Pittsburgh read out the returns in the presidential race between Warren Harding and James Cox. They had a telephone line to a newspaper that fed them the numbers, and between bulletins they played phonograph records. The people listening were mostly amateurs with homemade receivers and a scattering of others who had bought sets Westinghouse was eager to sell. The station, KDKA, is often credited with the first commercial broadcast in the United States. Whether or not it deserves that exact title, the night captured something new: a single voice speaking to an unknown number of strangers, none of whom could answer back.
+
+That last point is the odd thing about broadcasting, and it took years for anyone to see it as a virtue. Radio had not been invented to do this. For its first two decades, it was supposed to be a better telegraph.
+
+## A Telegraph Without Wires
+
+Guglielmo Marconi's achievement in the late 1890s and early 1900s was to turn known physics into a practical system for sending Morse code through the air. Heinrich Hertz had demonstrated electromagnetic waves in the laboratory in the 1880s; Marconi, along with others working in parallel, built transmitters and receivers that could signal across miles and eventually across the Atlantic. The obvious market was ships, which until then had been completely cut off once they left sight of land. Wireless telegraphy became standard on large vessels, and its value was dramatized by maritime disasters in which distress calls brought rescuers.
+
+In this world, the fact that anyone with a receiver could hear a transmission was a defect. Messages were meant for a specific recipient. Eavesdropping was a problem, and so was interference: as more stations came on the air, their signals jammed one another. The early regulation of radio was largely about assigning frequencies and requiring licenses so that ships and coastal stations could communicate without chaos.
+
+Transmitting voice and music rather than dots and dashes required continuous waves that could be shaped to carry sound, and several inventors worked on the problem in the first decade of the century. Reginald Fessenden is often said to have broadcast speech and music to ships off the Massachusetts coast around Christmas 1906, though the details of that event rest on later recollection. Lee de Forest's vacuum tube, refined by others into a reliable amplifier and oscillator, eventually made voice transmission practical. During the First World War, governments took over radio for military use and poured money into improving it. When the war ended, a large number of people had been trained in radio technology and a large stock of equipment existed.
+
+## The Amateurs and the Boom
+
+Through the 1910s, hobbyists built their own sets, listened to whatever they could pull out of the air, and transmitted to one another. They formed clubs, published magazines and treated the spectrum as a frontier. Some of them began playing records or reading news over the air on regular schedules for whoever happened to be listening. These informal broadcasts showed that there was an audience for sound with no particular addressee.
+
+After KDKA, the idea caught on with startling speed. In the early 1920s hundreds of stations went on the air in the United States, run by department stores, newspapers, universities, churches, electrical manufacturers and private individuals. Sales of receivers soared. The motive for most station owners was indirect: a department store ran a station to promote its name, a manufacturer to sell more sets, a newspaper to draw attention to its pages. Nobody had yet worked out how a station could pay for itself.
+
+The airwaves quickly became crowded. Stations broadcast on overlapping frequencies, changed their power at will and interfered with each other badly enough that listeners in many areas struggled to hear anything clearly. The federal government's authority under existing law turned out to be weak. The confusion led eventually to the Radio Act of 1927 and then the Communications Act of 1934, which established federal licensing of stations under a standard of serving the "public interest, convenience, and necessity."
+
+## Who Pays?
+
+The question of funding was answered in different ways in different countries, and those answers shaped broadcasting for the rest of the century.
+
+In the United States, the telephone company AT&T experimented in 1922 with what it called toll broadcasting, selling airtime on its New York station to anyone who wanted to say something, just as it sold time on a telephone line. A real estate company bought one of the first slots. From that beginning grew the system of advertiser-supported radio. By the late 1920s, two national networks had formed, NBC under the Radio Corporation of America and then CBS, linking stations across the country by telephone lines so that the same program could be heard coast to coast. Advertisers and their agencies frequently produced entire programs, attaching their brand names to them. Daytime serial dramas aimed at women at home were sponsored so often by soap manufacturers that they acquired the name soap operas.
+
+In Britain, the path was different. A consortium of manufacturers formed the British Broadcasting Company in 1922, and it was reorganized as a public corporation in 1927. It was funded not by advertising but by a license fee paid by everyone who owned a receiver. Its first director-general, John Reith, held a strong and somewhat austere view that broadcasting should inform, educate and entertain, in roughly that order of priority, and that it should raise public taste rather than simply cater to it. Many other countries adopted some version of a public service model, sometimes alongside commercial stations and sometimes instead of them. Some placed broadcasting directly under state control.
+
+## A Voice in Every Room
+
+What made radio powerful was not only its reach but its intimacy. A newspaper spoke in print. Radio spoke in a human voice, in the listener's own home, often to a family gathered together. Politicians grasped this quickly. Franklin Roosevelt's fireside chats, beginning in 1933, used a calm, conversational tone to explain banking reforms and later the course of the war to an audience who felt they were being addressed personally. His style contrasted sharply with the oratory of the public platform, which was built for crowds and sounded strange coming from a small speaker in a living room.
+
+Others used the same intimacy for darker purposes. In Germany, the Nazi government promoted a cheap receiver, the Volksempfänger or people's receiver, to put radio into as many homes as possible, and it controlled what those receivers could easily pick up. Radio became a core instrument of state propaganda there and in the Soviet Union, where loudspeakers in public places and wired radio points in apartments delivered official broadcasts. During the Second World War, broadcasting across borders became a weapon in its own right, with governments transmitting news and propaganda into enemy and occupied territory and listeners risking punishment to tune in.
+
+Radio also created new forms of shared culture. Comedy and variety shows, sports commentary, dance-band music and dramatic serials gave people in distant places the same jokes and catchphrases at the same moment. In the United States, regional differences in music began to blur as national networks broadcast the same performers everywhere, while local stations carried country, gospel and blues to audiences who had rarely heard them before.
+
+## The Second Life of Radio
+
+When television arrived after the Second World War, it took over radio's prime-time entertainment programs, its stars and much of its advertising money. Many people expected radio to wither. Instead it changed shape. The transistor, invented in 1947 and in mass-produced radios by the mid-1950s, made receivers small, cheap and portable. Radio moved out of the living room and into cars, kitchens, beaches and teenagers' bedrooms.
+
+Stations shifted from network programming to recorded music presented by disc jockeys, and formats emerged that played a limited rotation of popular songs. Young listeners with their own portable sets became a distinct market, and radio was central to the spread of rock and roll and later popular music generally. Talk radio, all-news formats and sports broadcasting found their own niches.
+
+Across much of Asia, Africa and Latin America, the cheap battery-powered transistor radio arguably mattered even more than it did in wealthy countries, because it reached places without electricity, telephone lines or reliable newspapers. For decades, radio was the main source of news for a large share of the world's population, and in many places it still is. International broadcasters beamed shortwave services across continents, and local community stations served audiences in languages that no other medium addressed.
+
+The engineers on the Westinghouse roof had a good night in 1920, but they could not have known what they were starting. They thought they were selling receivers. In the end they had helped invent a new kind of relationship, one voice to an invisible multitude, and the rest of the century spent a great deal of energy working out what that relationship was good for and who should control it.

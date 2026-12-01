@@ -1,0 +1,55 @@
+# The Liver: A Profile of the Body's Chemical Plant
+
+In the Greek myth, Prometheus was chained to a rock for stealing fire, and each day an eagle came to eat his liver, which grew back each night so the punishment could continue. Whether the storytellers knew anything about hepatic regeneration is impossible to say, but they picked the right organ. Remove a large portion of a healthy liver, and the remainder will grow back toward its original mass over a period of weeks. Surgeons rely on this when they take part of a living donor's liver for transplant, expecting both the donor's remnant and the recipient's graft to enlarge until each is about the right size for its body.
+
+That talent for regrowth is only one of the liver's peculiarities. It is the largest solid organ in the body, a dark red wedge filling the upper right part of the abdomen beneath the diaphragm, weighing in an adult about as much as a bag of sugar. It has no moving parts to speak of and produces no visible output except bile, and for most of history its functions were obscure. Yet it is involved in almost everything the body does with chemistry: storing fuel, building proteins, dismantling drugs and toxins, disposing of nitrogen, and recycling the remains of old red blood cells.
+
+## Two Blood Supplies
+
+Most organs receive blood from an artery and drain it to a vein. The liver receives blood from two sources. The hepatic artery brings oxygen-rich blood from the aorta, but it supplies only a minority of the liver's inflow. The larger share comes through the portal vein, which collects blood that has already passed through the stomach, intestines, pancreas, and spleen. That blood is lower in oxygen, but it carries everything just absorbed from a meal: sugars, amino acids, some fats, vitamins, and whatever else was swallowed, including medicines and toxins.
+
+This arrangement places the liver as a checkpoint between the gut and the rest of the body. Almost everything absorbed from the intestine passes through it before reaching the general circulation. It is why a drug swallowed as a pill may be partly destroyed before it ever reaches the bloodstream at large, a phenomenon pharmacologists call first-pass metabolism, and why some drugs are given under the tongue, through the skin, or by injection instead. It also makes the liver the first organ to meet anything harmful that the gut lets through.
+
+## The Architecture of a Lobule
+
+Under a microscope, liver tissue is organized into repeating units, conventionally described as roughly hexagonal lobules. At the center of each sits a central vein. At several corners sit portal triads, each holding a branch of the portal vein, a branch of the hepatic artery, and a small bile duct. Between the corners and the center run plates of liver cells, the hepatocytes, usually one or two cells thick, separated by channels called sinusoids.
+
+Blood from both the portal vein and the hepatic artery mixes as it enters the sinusoids at the corners and flows slowly inward toward the central vein, washing past the hepatocytes on the way. The sinusoids are leaky by design. Their lining cells have large gaps, and there is no proper basement membrane, so plasma can reach the surface of the hepatocytes almost directly. Resident macrophages called Kupffer cells sit in the sinusoids, catching bacteria and debris that slip through from the gut.
+
+Bile travels in the opposite direction. Hepatocytes secrete it into tiny channels between neighboring cells, and these channels drain outward toward the bile ducts at the corners, merging into larger ducts that eventually leave the liver. Blood flows in from the corners toward the center; bile flows out from between the cells toward the corners. The two never mix.
+
+Because blood moves from the corners inward, hepatocytes at different positions experience different conditions. Those near the portal triads get the freshest, most oxygen-rich blood and specialize in some tasks; those near the central vein see blood that has already been worked over and are more involved in others. This zonation has a medical consequence: cells around the central vein, having the least oxygen and the heaviest load of certain drug-processing enzymes, are typically the first to die when the liver is starved of blood or poisoned by some toxins.
+
+## Fuel Management
+
+After a meal, glucose arrives in the portal blood in large amounts, and hepatocytes take up much of it and store it as glycogen, a branched polymer of glucose packed into granules in the cytoplasm. Between meals and overnight, the liver breaks the glycogen down and releases glucose into the blood, keeping the brain, which depends heavily on glucose, supplied. Muscle also stores glycogen, but it keeps its supply for its own use; the liver is the organ that shares.
+
+Glycogen stores last only so long. During a longer fast, the liver begins building new glucose from other materials, including amino acids from protein breakdown, lactate produced by muscle, and glycerol from fat. During prolonged fasting it also converts fatty acids into ketone bodies, small water-soluble molecules that the brain and other tissues can burn in place of glucose. The liver itself cannot use ketones; it makes them purely for export.
+
+These processes are orchestrated largely by insulin and glucagon from the pancreas, which reach the liver first and in high concentration because the pancreas drains into the portal vein. Insulin tells the liver to store; glucagon tells it to release. The liver also handles fat, packaging it into lipoproteins for export to other tissues and manufacturing cholesterol. When it takes in more fat than it can export or burn, fat accumulates inside the hepatocytes. Fatty liver of this kind has become very common in people who eat more than they use, and while it is often silent, in some people it progresses to inflammation and scarring.
+
+## A Factory for Proteins
+
+Many of the proteins circulating in blood plasma are made by the liver. Albumin, the most abundant, carries hormones, fatty acids, and drugs and holds water in the bloodstream by osmotic pull; when the liver fails and albumin falls, fluid leaks into tissues and the abdomen swells. Most of the clotting factors are also made in the liver, several of them requiring vitamin K for their final assembly. A failing liver therefore produces a tendency to bleed, and a blood test measuring how long plasma takes to clot is one of the standard ways of judging how well the liver is working.
+
+Protein metabolism creates a disposal problem. When amino acids are broken down for energy or converted into glucose, their nitrogen is released as ammonia, which is toxic, especially to the brain. The liver converts ammonia into urea through a cyclic series of reactions, and urea, which is far less harmful, is carried to the kidneys and excreted. In severe liver failure, ammonia and other substances that the liver normally clears accumulate, and patients can become confused, drowsy, and eventually comatose.
+
+## Taking Molecules Apart
+
+Hepatocytes contain a large family of enzymes, known collectively as cytochrome P450, that modify foreign molecules, typically by adding or exposing a chemically reactive group. A second set of enzymes then attaches bulky water-soluble tags to the modified molecule. The end product is usually less active and easier to excrete through urine or bile than the original. This two-stage processing handles a huge variety of drugs, plant compounds, and environmental chemicals.
+
+The system is not infallible. Sometimes the intermediate product of the first stage is more dangerous than the original compound. Acetaminophen, known as paracetamol in much of the world, is safe at ordinary doses because most of it is tagged and excreted directly, and the small amount converted into a reactive intermediate is promptly neutralized by glutathione, a protective molecule in the cells. In an overdose, glutathione runs out, the reactive intermediate accumulates, and hepatocytes die in large numbers. The antidote, acetylcysteine, works by helping cells replenish their glutathione, and it is most effective when given early.
+
+Because many drugs are processed by the same enzymes, they can interfere with one another. One drug may speed up production of an enzyme and cause another drug to be cleared too fast; another may block an enzyme and cause a second drug to build up to toxic levels. Grapefruit juice famously inhibits one of these enzymes in the gut wall and alters the levels of several medications, which is why some prescriptions come with a warning about it.
+
+## Bile and Bilirubin
+
+The liver produces bile continuously, and between meals much of it is stored and concentrated in the gallbladder. Bile salts, made from cholesterol, act as detergents in the small intestine, breaking fat into tiny droplets that digestive enzymes can attack and helping carry the products to the intestinal wall. Most bile salts are reabsorbed near the end of the small intestine and returned to the liver through the portal vein to be secreted again, cycling several times a day.
+
+Bile also carries waste. When old red blood cells are broken down, mainly in the spleen, the heme from their hemoglobin is converted into bilirubin, a yellow pigment. The liver takes up bilirubin, attaches it to a water-soluble tag, and secretes it in bile. Bacteria in the gut transform it further into the compounds that give stool its brown color. If bilirubin is produced faster than the liver can handle, or the liver is damaged, or the bile ducts are blocked, it accumulates in the blood and stains the skin and the whites of the eyes yellow. That is jaundice. Many newborns go through a brief, usually harmless version of it, because their livers are still bringing the tagging enzyme up to full speed while they break down the extra red cells they needed in the womb.
+
+## Scar and Regrowth
+
+The liver's ability to regenerate depends on its mature hepatocytes, which normally divide rarely but can re-enter the cell cycle when tissue is lost. After a large portion is removed, the remaining cells multiply until the organ's mass is restored, then stop. How the liver knows when it is the right size remains one of the more interesting open questions in physiology, though signals from the gut, the circulation, and the tissue itself are all involved.
+
+Regeneration works well after a single clean injury. Repeated injury over years, from alcohol, viral hepatitis, or accumulated fat, tells a different story. Each round of damage triggers repair, and repair brings scar tissue laid down by cells that normally store vitamin A in the space beside the sinusoids. Over time the scar forms bands that divide the liver into nodules, distort its architecture, and obstruct the flow of blood from the portal vein. That end state is cirrhosis. Pressure backs up in the portal system, veins in the esophagus swell and can bleed, and the liver's many functions fail one after another. The organ that can rebuild itself after losing half its mass can still be worn down, slowly, by injury that never stops.

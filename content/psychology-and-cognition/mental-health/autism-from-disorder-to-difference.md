@@ -1,0 +1,51 @@
+# Autism, From Disorder to Difference
+
+In 1943, a child psychiatrist at Johns Hopkins named Leo Kanner published a paper describing eleven children he had seen in his clinic. They shared a cluster of traits that struck him as forming a distinct condition: a profound preference for aloneness, an insistence on sameness in their surroundings and routines, unusual uses of language, and, in several, remarkable abilities in memory or other narrow areas. He called the condition early infantile autism, borrowing a word that the Swiss psychiatrist Eugen Bleuler had coined decades earlier to describe the withdrawal into an inner world he observed in schizophrenia.
+
+A year later in Vienna, the pediatrician Hans Asperger described a group of boys with some similar traits, though with fluent speech and often intense, scholarly interests. The two men worked independently, and for decades Asperger's work was little known outside the German-speaking world.
+
+The eight decades since then have seen one of the most dramatic transformations in how any human condition is understood. Autism has moved from a rare and misunderstood childhood psychosis, blamed on cold parents, to a broad spectrum of neurodevelopmental differences recognized as lifelong, common, and in many respects a natural part of human variation. That journey has involved scientific discovery, scandal, grief, activism, and a great deal of argument, much of it still unresolved.
+
+## The Era of Blame
+
+Kanner noted that many of the parents he saw seemed intellectual and emotionally reserved. Over the following years, this observation hardened, in parts of the psychiatric world, into a theory: that autism was caused by emotionally cold parenting, particularly by so-called refrigerator mothers. The idea fit the psychoanalytic thinking that dominated American psychiatry at mid-century, which tended to locate the origins of most psychological problems in early family relationships.
+
+The theory was popularized most forcefully by the psychologist Bruno Bettelheim, whose 1967 book The Empty Fortress compared the experience of autistic children to that of prisoners in concentration camps and implied that parental attitudes were responsible. It is difficult to overstate the harm this did. Generations of parents, already struggling to understand and support their children, were told that they had caused the condition by failing to love them properly. Some children were removed from their families for treatment.
+
+The tide began to turn in the 1960s. Bernard Rimland, a research psychologist whose own son was autistic, published a book in 1964 arguing that autism had a biological basis, and he helped found parent organizations that pushed for research and services. Twin studies in the following decades found that autism was strongly heritable, and the refrigerator mother theory was gradually abandoned, though its shadow lingered for a long time in how parents were treated.
+
+## The Spectrum Takes Shape
+
+A crucial figure in the next phase was the British psychiatrist Lorna Wing, herself the mother of an autistic daughter. Working with colleagues in London, Wing studied children in a community survey and found that the traits Kanner had described did not form a neat, separate category. They appeared in many combinations and degrees of intensity, shading into one another. She drew attention to Asperger's work in an influential paper in 1981 and argued for understanding autism as a spectrum.
+
+The diagnostic manuals slowly followed. Infantile autism entered the American diagnostic manual in 1980 as a separate category, no longer lumped in with childhood schizophrenia. In the 1990s, Asperger's disorder was added as a distinct diagnosis for people with autistic traits but without delays in language or intellectual development. In 2013, the newest edition folded these and related categories into a single diagnosis, autism spectrum disorder, defined by persistent differences in social communication and interaction alongside restricted or repetitive patterns of behavior, interests, or activities, which can include sensory sensitivities. Clinicians now specify the level of support a person needs, rather than assigning them to subtypes.
+
+Over the same period, the number of people diagnosed rose steeply. This alarmed many people and led to talk of an epidemic. Most researchers attribute the bulk of the increase to broader diagnostic criteria, greater awareness among parents and professionals, better access to assessment, and the diagnosis of adults and girls who would previously have been missed, rather than to a dramatic rise in the underlying number of autistic people.
+
+## A Scandal and Its Aftermath
+
+The rise in diagnoses also created fertile ground for fear about causes. In 1998, a paper published in The Lancet by a team led by Andrew Wakefield suggested a link between the measles, mumps, and rubella vaccine and autism. The paper was based on a small number of children and was later found to involve serious ethical violations and misrepresentation of data. It was retracted in 2010, and Wakefield lost his license to practice medicine in the United Kingdom.
+
+By then the damage was done. Vaccination rates fell in several countries, and outbreaks of measles followed. Large studies involving very large numbers of children in multiple countries have consistently found no link between vaccines and autism. Yet the belief persists in some circles, and it has caused autistic people and their families additional harm, by framing autism as an injury to be feared above a potentially fatal disease.
+
+Researchers now understand autism as arising largely from genetic factors, involving many genes, with some contribution from prenatal and early developmental influences such as advanced parental age and premature birth. It begins in early development, and differences in brain organization are present long before a diagnosis is typically made.
+
+## Nothing About Us Without Us
+
+The most profound shift of recent decades has come not from clinicians but from autistic people themselves. In the late twentieth century, as the internet allowed people who had often felt isolated to find one another, autistic adults began to speak publicly, write, and organize. An influential early essay by the autistic advocate Jim Sinclair, published in the early 1990s, addressed parents directly and argued that grieving for the imagined non-autistic child they had lost meant failing to see the actual child in front of them.
+
+Around the same time, the Australian sociologist Judy Singer, who is herself autistic, helped popularize the term neurodiversity: the idea that variation in human neurology is natural and valuable, in the way that biodiversity is valuable in ecosystems. The neurodiversity movement argues that autism is a different way of being rather than a broken version of normal, that many of the difficulties autistic people face come from environments built without them in mind, and that the goal of support should be to help autistic people thrive as themselves rather than to make them appear less autistic.
+
+This perspective has changed practice in many ways. It has prompted criticism of therapies aimed primarily at suppressing harmless autistic behaviors, such as hand-flapping or rocking, which autistic people often describe as self-regulating and calming. It has drawn attention to masking or camouflaging, the exhausting effort many autistic people, particularly women and girls, put into imitating neurotypical social behavior, which is associated with burnout, anxiety, and depression. And it has reframed communication difficulties as two-sided. The autistic researcher Damian Milton described what he called the double empathy problem: misunderstandings between autistic and non-autistic people arise from differences on both sides, not from a deficit on one side alone. Research has since found that autistic people often communicate quite effectively with each other.
+
+The movement has also changed language. Many autistic adults prefer identity-first phrasing such as "autistic person" over "person with autism," on the grounds that autism is not an accessory but an integral part of who they are, though preferences vary and are worth asking about.
+
+Historians have also re-examined the field's origins. Archival research in recent years has documented Asperger's involvement with the Nazi-era child welfare system in Vienna, including its referrals of disabled children to an institution where many were killed. This history contributed to a move away from using his name as a diagnostic label.
+
+## The Arguments That Remain
+
+The neurodiversity framework is not without critics, and the debates are serious. Autism is an extremely broad spectrum. Some autistic people are highly articulate professionals; others have significant intellectual disability, little or no spoken language, and need intensive support throughout their lives, sometimes because of behaviors that put themselves at risk. Some parents and clinicians argue that celebrating autism as a difference speaks most to the experience of the most independent autistic people and risks obscuring the needs of those with the highest support needs. The term "profound autism" has been proposed to identify this group more clearly, and it has itself been debated.
+
+Many people hold both truths at once: that autism is a fundamental and often valued part of a person's identity, and that autistic people can face real disability and frequently have co-occurring conditions, such as epilepsy, anxiety, sleep problems, and gastrointestinal difficulties, that warrant good medical care.
+
+What has emerged from eighty years of argument is a picture far more humane than the one Kanner's era produced. The question has shifted from "what went wrong with this child?" toward "what does this person need, and how can the world around them make room?" For families and adults wondering whether autism might explain their experiences, an assessment by an experienced clinician remains the starting point, and connection with autistic-led communities can offer something no clinic can: the experience of being understood by people who share the same kind of mind.

@@ -1,0 +1,49 @@
+# Anatomy of a Detective Story
+
+A locked room on the fourth floor of a Paris house. Inside, a mother and daughter brutally killed, the daughter's body forced up the chimney. The door is locked from within, the windows apparently fastened, and witnesses who heard the killer's voice cannot agree on what language it spoke. A Frenchman thought it Italian, an Englishman German, a Spaniard English. The police are baffled. An eccentric young man named C. Auguste Dupin, who lives in a decaying mansion and goes out only at night, reads the newspaper reports and works out the answer from his armchair.
+
+Edgar Allan Poe's "The Murders in the Rue Morgue", published in 1841, is usually credited as the first modern detective story. With two later Dupin stories, Poe established nearly every element that the genre would use for the next century: the brilliant amateur detective, the admiring and less intelligent friend who narrates, the baffled official police, the impossible crime, the clues laid before the reader and the final explanation in which the detective reconstructs what happened. The detective story is one of the few literary genres whose rules were largely set by a single writer in a few short pieces, and looking at how those rules work reveals a form of surprising elegance.
+
+## The puzzle and the promise
+
+At its heart, the classic detective story makes a promise to the reader: there is a solution, it can be reached by reasoning, and the reader has been given enough information to reach it. This makes the genre unusually like a game. A good mystery does not simply surprise; it surprises fairly, so that when the detective explains, the reader thinks back over the clues and sees that the answer was there all along.
+
+The structure is built backward. The story begins with the crime, or with the discovery of its consequences, and proceeds toward an explanation of the crime's origins. The critic Tzvetan Todorov observed that the classic detective novel actually contains two stories: the story of the crime, which happened before the book begins and is hidden, and the story of the investigation, which the reader follows and which gradually reveals the first. The pleasure lies in watching the second story uncover the first.
+
+To make this work, the writer has to manage information carefully. Clues must be present but not obvious. They may be buried in lists, mentioned in passing during a dramatic scene, or presented in a way that suggests the wrong interpretation. Meanwhile, the writer scatters false leads, known as red herrings, that point toward the wrong suspect. The skill lies in balancing these so that the solution is surprising but not arbitrary.
+
+## The great detective
+
+Arthur Conan Doyle took Poe's formula and gave it a character large enough to carry dozens of stories. Sherlock Holmes first appeared in A Study in Scarlet in 1887, but it was the short stories published in the Strand Magazine from 1891 that made him a phenomenon. Holmes, like Dupin, is eccentric, brilliant and accompanied by a friend who narrates: Dr John Watson, a former army surgeon. Holmes's method, which he calls deduction though it is often closer to inference from small details, became famous: he reads a stranger's history from the tan on his wrist, the wear on his boots and the mud on his trousers.
+
+Doyle was a doctor, and he modelled Holmes partly on Joseph Bell, one of his teachers at Edinburgh, who was known for diagnosing patients' occupations and histories from careful observation. Holmes's popularity was so great that when Doyle killed him off in 1893, sending him over the Reichenbach Falls with his nemesis Professor Moriarty, readers protested, and Doyle eventually brought him back.
+
+Wilkie Collins's The Moonstone, published in 1868, is sometimes called the first full-length English detective novel, though the claim is contested. It tells the story of a stolen diamond through a sequence of narrators, each with their own limitations and biases, and it features Sergeant Cuff, a professional police detective who loves roses. The multiple-narrator structure became another tool in the genre's kit.
+
+## The golden age puzzle
+
+Between the two world wars, the detective novel became a dominant form of popular fiction in Britain, in what is often called the golden age of detective fiction. Agatha Christie, Dorothy L. Sayers, Margery Allingham, Ngaio Marsh and many others produced novels in which a murder occurs in a closed setting, a country house, a train, an island, a village, among a limited group of suspects, each with a motive and a secret. The detective, often an amateur or a private investigator such as Christie's Belgian Hercule Poirot or Sayers's aristocratic Lord Peter Wimsey, assembles the suspects at the end and reveals the murderer.
+
+Writers of this period treated the genre explicitly as a game with rules. Members of the Detection Club, a London society of crime writers founded in 1930, swore an oath to play fair with readers. The clergyman and crime writer Ronald Knox published a set of ten rules for detective fiction, half-joking and half-serious, forbidding supernatural solutions, undiscovered poisons and secret passages beyond a single one. The American writer S. S. Van Dine published his own list. These rules reveal how seriously the puzzle was taken, and the best writers of the period often succeeded by breaking them cleverly. Christie's The Murder of Roger Ackroyd, published in 1926, provoked controversy because of the identity of its murderer, which some readers felt broke the contract of fair play and others hailed as a brilliant exploitation of the form's own conventions.
+
+## Hard-boiled streets
+
+American writers in the same period developed a very different style. In pulp magazines such as Black Mask, writers including Dashiell Hammett and later Raymond Chandler created the hard-boiled detective: a tough, cynical private investigator working in corrupt cities, encountering violence, gangsters, crooked police and treacherous women. Hammett, who had worked as a detective for the Pinkerton agency, brought a terse, objective prose and a sense of how crime and politics intertwined. His novels The Maltese Falcon and Red Harvest set the pattern.
+
+Chandler's Philip Marlowe, introduced in The Big Sleep in 1939, is a lonely, honourable man in a dishonourable Los Angeles, narrating in a first person full of wisecracks and elaborate similes. Chandler's essay "The Simple Art of Murder" attacked the English golden age mystery as artificial and praised Hammett for giving murder back to the kind of people who commit it. In hard-boiled fiction, the puzzle matters less than the atmosphere and the moral position of the detective. Solving the crime often fails to set anything right.
+
+## Variations across the world
+
+The detective story proved remarkably adaptable. The Belgian writer Georges Simenon, writing in French, created Inspector Maigret, a patient Paris police detective who solves cases less through deduction than through understanding the people involved and the pressures that drove them to crime. Simenon's novels are short, atmospheric and psychologically acute, and he wrote an astonishing number of them.
+
+In Sweden, the couple Maj Sjöwall and Per Wahlöö wrote a series of ten police procedurals in the 1960s and 1970s, featuring the detective Martin Beck, that used the crime novel to criticise the Swedish welfare state. Their work is widely seen as a forerunner of the Nordic noir that later became internationally popular through writers such as Henning Mankell and Stieg Larsson.
+
+In Japan, writers including Edogawa Rampo, whose pen name is a play on Edgar Allan Poe, developed a rich tradition of detective fiction. Japanese writers later revived the puzzle-centred style in the honkaku, or orthodox, movement and the "new orthodox" wave of the late 1980s, producing intricate locked-room and fair-play mysteries. In China, the much older tradition of the gong'an, or court case story, featured magistrates solving crimes, and the Dutch diplomat and scholar Robert van Gulik adapted it for Western readers in his Judge Dee novels.
+
+Literary writers have also borrowed and subverted the form. Jorge Luis Borges wrote detective stories that turn into metaphysical puzzles. Umberto Eco's The Name of the Rose sets a Holmesian investigation in a fourteenth-century monastery, with a Franciscan friar named William of Baskerville. Paul Auster's New York Trilogy uses the conventions of the private-eye story to explore identity and the impossibility of solving anything.
+
+## Why the form endures
+
+Explanations for the detective story's lasting popularity vary. Some critics have argued that the classic mystery is reassuring: a crime disrupts an orderly world, and the detective restores order by identifying and removing the guilty party. W. H. Auden, a devoted reader of mysteries, wrote an essay comparing the detective story to a fantasy of being restored to innocence. Others point to the pleasure of the puzzle itself, the intellectual satisfaction of solving a problem. Still others see the genre as a way of exploring social anxieties: crime fiction of each era reflects what that era fears.
+
+The detective has also become a figure for the reader. Detectives read clues, interpret signs and reconstruct hidden stories from fragments, which is what readers do with any narrative. When Dupin explains that the voice in the Rue Morgue was not human at all, and that the killer was an orangutan escaped from a sailor, the solution is absurd and also perfectly fair: every witness had heard a voice they could not identify as any language they knew, and Dupin was the only one who took that fact seriously. Paying attention to what does not fit is the detective's method, and the genre has spent nearly two centuries teaching readers to do the same.

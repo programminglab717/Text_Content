@@ -1,0 +1,47 @@
+# The Penny Press and the Business of Selling Readers
+
+In the early 1830s a New York daily newspaper typically cost six cents, which was a meaningful sum for a working man. It was usually bought by annual subscription, delivered to merchants and lawyers, and filled with shipping news, commodity prices, political speeches and long columns of small advertisements for cargoes and auctions. Then, in 1833, a young printer named Benjamin Day started a paper called the Sun and sold it on the street for a penny. It was small, chatty and full of police court stories, local crime and human oddities. Boys hawked it on corners. Within a short time it had more readers than any of the established papers in the city.
+
+Day's paper is usually treated as the start of the penny press in the United States, and the episode is often told as a story about content: the shift from political and commercial news toward crime, scandal and everyday life. That shift was real. But the more durable innovation was economic. Day had discovered, or at least demonstrated, that a newspaper did not need to make its money from readers at all. It could give the paper away at roughly the cost of the paper itself and make its living by selling the readers to someone else.
+
+## Two Customers, One Product
+
+Every commercial newspaper from the penny press onward has served two markets simultaneously. It sells copies to readers, and it sells space to advertisers. The second market depends on the first: advertisers pay for the attention of the readers, so the more readers a paper has, and the more desirable they are to advertisers, the more it can charge for space.
+
+Economists now describe this as a two-sided market, and the newspaper is a textbook example. The crucial feature is that one side can subsidize the other. A low cover price brings in more readers, which raises advertising rates, which pays for the low cover price. Once this loop is established, the paper's real product is the audience, and the news is the bait that gathers it.
+
+This arrangement had consequences that are still with us. It pushed papers toward content with the broadest possible appeal, because a bigger audience was worth more. It made them dependent on the economic health of local merchants, whose advertising budgets rose and fell with the business cycle. And it introduced a tension that every editor since has had to manage: the people who paid most of the bills were not the people the paper was nominally written for.
+
+## Machines, Boys and the Mass Readership
+
+The penny press could not have worked without cheaper production. The hand press of the eighteenth century could print only a few hundred sheets an hour. Steam-driven cylinder presses, developed in Europe in the early nineteenth century and improved in America, multiplied that output many times over. Later, rotary presses printing from curved plates onto continuous rolls of paper pushed it higher still. Paper itself became cheaper once it could be made from wood pulp instead of rags, a change that took hold during the second half of the century.
+
+Distribution changed as well. The subscription model depended on a stable list of customers and delivery to their doors. The penny papers relied on newsboys, often very young, who bought bundles of papers at a discount and resold them on the street, keeping the margin and absorbing the risk of unsold copies. This made street sales intensely competitive and rewarded front pages that could catch a passer's eye. Headlines grew larger. Sensational stories led the page.
+
+James Gordon Bennett's New York Herald, founded in 1835, pushed the model further. Bennett invested heavily in gathering news, sending reporters to cover courts, financial markets and distant events, and he was willing to print things that respectable papers would not. He also insisted on cash payment for advertisements and refreshed them frequently, a business practice that made the advertising columns livelier and more current. The Herald and its rivals showed that a mass-circulation daily could be enormously profitable, and the model spread to other American cities and, in varying forms, to Britain and continental Europe.
+
+Not everything about this era is admirable. The Sun ran a series of articles in 1835 describing life on the Moon supposedly observed through a powerful telescope, complete with winged humanoid creatures. The series was a fabrication, and it sold a great many papers. The episode, usually called the Great Moon Hoax, is a reminder that the incentive to gather an audience did not, by itself, reward accuracy.
+
+## Classifieds and the Local Monopoly
+
+Over the following century the advertising side of the business developed its own structure. Display advertisements from department stores, theaters and manufacturers filled large portions of the paper and paid handsomely. But some of the most reliable revenue came from classified ads: small, cheap notices for jobs, apartments, used cars, lost dogs and personal messages. Individually they were tiny. Collectively they were a gold mine, because they were sold at high rates relative to the space they occupied and readers sought them out deliberately.
+
+Classifieds also had a powerful network effect. A person looking for an apartment went to the paper with the most apartment listings; a landlord placed a listing in the paper that most apartment seekers read. Once one paper in a city had the dominant classified section, it was very hard for a rival to compete. This helped drive a long process of consolidation in the twentieth century. Many American cities that had supported several competing dailies ended up with one, often owned by a chain. A surviving local paper with a dominant classified section and a lock on local retail advertising could earn profit margins that most other industries would envy.
+
+Those profits paid for a great deal of journalism. Statehouse bureaus, investigative teams, foreign correspondents at large metropolitan papers, and reporters who sat through long, dull city council meetings were all funded, in effect, by car dealers and people selling sofas. The connection between the classified pages and the city hall reporter was never a matter of policy. It was simply how the money flowed.
+
+## How the Bundle Came Apart
+
+The arrangement depended on a condition nobody had thought about much: the newspaper was the most efficient way for local advertisers to reach local buyers. When that ceased to be true, the subsidy collapsed.
+
+The first blow fell on classifieds. Online listing sites offered free or very cheap postings that were searchable, could include photographs, and did not expire after a week. Job boards, real estate sites and car marketplaces each peeled off a lucrative category. The network effect that had protected newspapers now worked against them: as listings moved online, buyers followed, and the remaining listings in print lost value.
+
+Display advertising followed more slowly. Advertisers could now buy space on websites and, increasingly, target ads to individuals based on their behavior rather than buying the general audience of a newspaper. Large search and social media platforms became the dominant sellers of advertising, and they captured most of the growth. Newspapers moved online too, but digital display ads sold for a small fraction of what equivalent print ads had commanded, and the papers were now competing for advertising against companies that controlled far more user data.
+
+What was left was the other side of the market, the one Day had treated as almost incidental. Newspapers began charging readers again, through digital subscriptions and paywalls. A small number of national and international titles with large audiences have built substantial subscription businesses. Many local papers have found it much harder, because their potential subscriber base is small and the specific thing they offer, coverage of a particular town, is costly to produce and does not scale. The result in many places has been sharp cuts in newsroom staff, consolidation under owners focused on cost reduction, and in some communities the disappearance of any regular local news source.
+
+## What the Model Hid
+
+For most of the twentieth century it was possible to believe that journalism was a product people paid for. In reality, most readers paid a small fraction of its cost, and advertisers paid the rest for reasons that had nothing to do with journalism. The penny press turned news into the wrapping around an audience, and the wrapping was paid for by whoever wanted that audience's attention.
+
+Seen this way, the crisis of the newspaper industry was less about the internet making news free than about the internet offering advertisers a better way to reach people. News had been cross-subsidized for so long that its real cost was invisible. Now that the cross-subsidy is gone, communities, philanthropists and governments in various countries are experimenting with other ways of paying for it: nonprofit newsrooms supported by donations and foundations, public broadcasters, membership models, and various forms of public funding. Each solves part of the problem and raises its own questions about independence, since every source of money brings its own pressures. Benjamin Day would have recognized the dilemma. He simply solved it, for a century and a half, by finding someone else to pay.

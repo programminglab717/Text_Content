@@ -1,0 +1,43 @@
+# What a Portrait Is For
+
+In the dry sands of Roman Egypt, people were buried with their faces painted on wooden panels and bound into the wrappings over the head of the mummy. Hundreds of these portraits survive, many from the region around the Fayum oasis. They show men, women, and children with large dark eyes, carefully observed hairstyles, earrings, and the occasional shadow of a beard, painted in hot wax and pigment or in tempera. They look disconcertingly modern. Some seem to be looking straight at you with the hesitant attention of someone about to speak. They were made, it seems, during the sitters' lives and later placed on their bodies, so that the dead went into the ground wearing a likeness of their living faces.
+
+Those portraits raise a question that runs through the whole history of the genre: what is a portrait actually for? It seems obvious that a portrait is a picture of a particular person that resembles them. But resemblance turns out to be only one of the jobs a portrait does, and often not the most important one.
+
+## The Problem of Likeness
+
+Nobody alive can say how closely a Fayum portrait resembled its sitter. The same is true of almost every portrait painted before photography. We judge likeness in old portraits by consistency, by comparing different images of the same person, and by an intuitive sense of whether a face looks like it belongs to a real individual. That sense is powerful. When a portrait shows a crooked nose, a weak chin, or a wart, we tend to trust it, on the reasoning that no one would have invented such a detail for a paying client.
+
+Yet the history of portraiture is full of pressure in the other direction. Sitters wanted to look well. Families wanted dignity. Rulers wanted authority. A painter who failed to flatter might lose commissions; a painter who flattered too obviously might lose credibility. Many successful portraitists developed a habit of idealizing slightly and consistently, smoothing skin, straightening posture, adjusting proportions, while preserving the features that made a face recognizable.
+
+There is also the deeper question of which likeness is meant. A face changes from minute to minute with expression, light, mood, and age. A photograph captures an instant, and anyone who has seen a bad photograph of a friend knows that an instant can be strangely unlike the person. A painted portrait, built up over many sittings, can try instead for a composite, a face as it is known over time. Some painters have argued that this makes painting more truthful than photography. Others would say it makes painting a form of interpretation dressed up as record.
+
+## Profile, Three-Quarter, Full Face
+
+In early Renaissance Italy, portraits were often painted in strict profile, the sitter's head turned sideways against a plain or landscape background. Profile portraits echo ancient coins and medals, where rulers appeared in profile, and they have a cool, emblematic quality. They are excellent at recording the outline of a nose and chin and the elaborate hairstyles and jewels of a wealthy woman, but poor at conveying a sense of inner life. The sitter does not look at us. We look at the sitter.
+
+In the Low Countries, painters such as Jan van Eyck and Rogier van der Weyden were by the early fifteenth century painting sitters turned partway toward the viewer, in the three-quarter view, and often looking out. This view shows the volume of the head, both eyes, and the structure of the face, and it opens the possibility of eye contact. Italian painters adopted it over the second half of the century, and by the time Leonardo painted the *Mona Lisa* in the early sixteenth century, the turned body and engaged gaze had become standard. The shift from profile to three-quarter view is in a sense a shift from portrait as record of status to portrait as encounter.
+
+## Portraits as Instruments
+
+Many portraits were made to do a specific job. In the sixteenth century, when royal marriages were negotiated across long distances, painters were sent to record the appearance of prospective brides. Hans Holbein the Younger, working at the court of Henry VIII of England, was dispatched for this purpose; his full-length portrait of Christina of Denmark, a young widowed duchess Henry considered marrying, is one result. The marriage never happened, but the painting survives as an example of the portrait as diplomatic document.
+
+Royal portraits served as stand-ins for absent rulers. A monarch's image might hang in an ambassador's residence, a provincial town hall, or a colonial council chamber, receiving some of the deference owed to the person. Workshops turned out many versions of official likenesses for this purpose, often with the head painted from an established pattern rather than a fresh sitting. Anthony van Dyck's portraits of Charles I of England, showing the king on horseback or standing in hunting clothes with a casual elegance, created an image of easy aristocratic authority that the actual king, a small man with a stammer, may have needed.
+
+Portraits also recorded marriages, commemorated the dead, asserted membership in a profession or guild, and announced newly acquired wealth. Dutch merchants in the seventeenth century commissioned pairs of portraits of husband and wife, designed to hang together, and group portraits of civic bodies such as militia companies and the governors of charitable institutions. Each sitter in such a group typically paid toward the painting, which created an incentive to make every face clearly visible. Rembrandt's *Night Watch*, with its dramatic lighting and some members half hidden, departed from that expectation.
+
+## The Self as Subject
+
+A self-portrait does a different job. It can serve as advertisement, as practice, as a record of change, and as an investigation of what a painter can learn by looking hard at the one model always available. Albrecht Dürer painted himself several times, including a striking frontal self-portrait of 1500 in which he arranges his hair and pose so that he resembles conventional images of Christ, a gesture that has been read variously as piety, ambition, or a claim for the dignity of the artist.
+
+Rembrandt painted, drew, and etched himself many dozens of times across his life. In the early images he tries on costumes and expressions: a soldier, a beggar, a gentleman in a gold chain, a young man pulling faces. In the late ones he is heavy, wrinkled, often in a dark cap, his face built up out of thick crusts of paint. Taken together they form something no single portrait can be, a record of a face and a life over decades. It is tempting to read them as an autobiography, though they were also commercial objects, sold to collectors interested in the famous painter's appearance.
+
+## After Photography
+
+Photography, which became practical from the late 1830s, took over much of portraiture's practical work almost immediately. The painted miniature, a small likeness carried in a locket or kept on a desk, was largely replaced by the photographic portrait within a few decades. Commercial studios offered likenesses to ordinary people who could never have commissioned a painting.
+
+Painted portraiture did not die. It shifted toward the functions photography could not easily perform. Official portraits of presidents, judges, and university heads continued to be painted, because paint carried an aura of permanence and ceremony. Fashionable society painters flourished; John Singer Sargent became the most sought-after portraitist of his day, though his portrait of Madame Pierre Gautreau, shown at the Paris Salon in 1884 as *Madame X*, provoked a scandal over its plunging neckline and a shoulder strap he had painted slipping from her shoulder. He repainted the strap in place, and soon afterward moved his practice to London.
+
+In the twentieth century, painters increasingly used the portrait to explore psychology, form, and the act of looking itself. Lucian Freud's portraits, made over many long sittings, render flesh with a frank and unflattering attention that some sitters found uncomfortable. Other artists abandoned likeness almost entirely and still called their works portraits, arguing that a person could be represented by their possessions, their handwriting, a set of colors, or an arrangement of objects.
+
+The Fayum panels remain the strangest case. They were made to be buried, not displayed, and most were meant to be seen by no living viewer once the wrappings closed. Their purpose seems to have been less to show the person to others than to keep the person present, a face carried into whatever came next. Many portraits since have quietly done the same work, holding a face in place against time.

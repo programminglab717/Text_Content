@@ -1,0 +1,45 @@
+# Two Roads to a Changed Mind
+
+A door-to-door salesperson hands you a small free sample before saying anything about the product. A charity envelope arrives with a set of address labels you never asked for. A website announces that only three rooms remain at this price and that a dozen other people are looking at the same hotel. A toothpaste advertisement features a person in a white coat. None of these is an accident. Each is a technique, and each corresponds to something psychologists have studied about how attitudes form and change.
+
+The scientific study of persuasion began in earnest during and after the Second World War, when governments wanted to know whether propaganda and training films actually worked. It has since produced a reasonably coherent picture of how messages change minds, when they fail, and why some changes last while others evaporate. This walkthrough follows a message from the moment it reaches someone to the moment it does or does not change what they believe.
+
+## Who Says What to Whom
+
+In the 1940s and 1950s, Carl Hovland led a research program at Yale that broke persuasion into components: the source of the message, the message itself, the audience, and the channel through which it arrived. The approach was simple but productive. Researchers varied one element at a time and measured the effect on attitudes.
+
+Some findings were intuitive. Sources seen as credible, meaning both expert and trustworthy, were more persuasive than those seen as ignorant or biased. Others were surprising. Hovland's group found that when people heard a message from a low-credibility source, they were not initially persuaded, but weeks later their attitudes had sometimes shifted toward the message anyway. They had remembered the content but forgotten, or disconnected from, where it came from. This delayed effect became known as the sleeper effect. Its reliability has been debated, and later work showed it appears only under specific conditions, but it illustrated that persuasion can unfold over time in ways an immediate measurement would miss.
+
+The Yale researchers also examined whether it was better to present only one side of an argument or to acknowledge the other side. Two-sided messages tended to work better with audiences who were already aware of counterarguments or who initially disagreed, while one-sided messages could be effective for audiences already sympathetic. And they found that fear appeals had complicated effects, sometimes motivating change and sometimes provoking avoidance, depending on whether the message also gave people a clear and feasible way to reduce the threat.
+
+## The Elaboration Likelihood Model
+
+By the 1980s a large number of findings had accumulated, many of them seemingly contradictory. Sometimes strong arguments mattered and sometimes they did not. Sometimes an attractive spokesperson made a difference and sometimes not. Richard Petty and John Cacioppo proposed a framework that organized much of this confusion, which they called the elaboration likelihood model.
+
+The central idea is that people process persuasive messages along two broad routes. On the central route, they think carefully about the content, weighing the quality of the arguments, generating their own thoughts in response, and accepting or rejecting the conclusion based on that scrutiny. On the peripheral route, they do not think hard about the content and instead respond to cues that are easy to process: the attractiveness or apparent expertise of the source, the number of arguments rather than their quality, the reactions of other people, the mood the message creates.
+
+Which route someone takes depends on motivation and ability. People are motivated to think carefully when the issue is personally relevant, when they feel responsible for the outcome, or when they simply enjoy thinking. They are able to think carefully when they are not distracted, when the message is comprehensible, and when they have relevant knowledge. In a classic type of study, students were told about a proposal to introduce comprehensive exams for graduation, either at their own university soon or at some other university or at some distant date. When the proposal would affect them, strong arguments were far more persuasive than weak ones, and the prestige of the source mattered little. When it would not affect them, the quality of the arguments mattered less and the prestige of the source mattered more.
+
+The model also predicts something important about durability. Attitudes changed through the central route tend to be more persistent, more resistant to counterargument, and more predictive of behavior, because they are backed by the person's own reasoning. Attitudes changed through peripheral cues tend to be more fragile. A celebrity endorsement may nudge a purchase but is unlikely to produce a conviction that survives a strong counterargument.
+
+## The Shortcuts Compliance Professionals Use
+
+Much everyday persuasion aims less at changing deep attitudes than at getting a particular response: a purchase, a donation, a signature. Robert Cialdini spent time observing and training alongside salespeople, fundraisers, and recruiters, and in his 1984 book *Influence* he grouped the techniques he saw into six principles, each grounded in a social habit that usually serves people well.
+
+Reciprocity is the norm that we should repay what others give us. It is why free samples and unsolicited gifts work: they create a felt obligation, even when the gift was not wanted. Commitment and consistency refer to the pressure people feel to act in line with what they have already said or done. Getting someone to agree to a small request makes them more likely to agree to a larger related one later, a pattern known as the foot-in-the-door technique. Social proof is the tendency to look to what others are doing when unsure what is right, which is why testimonials, bestseller lists, and claims about what most people choose can be persuasive. Authority covers the tendency to defer to apparent experts, including people who merely look the part. Liking reflects that people are more easily persuaded by those they like, and that liking can be increased by similarity, compliments, and familiarity. Scarcity reflects that things seem more valuable when they are rare or about to become unavailable.
+
+Cialdini later added a seventh, unity, describing the persuasive pull of shared identity. Each principle works because it is usually a good heuristic. Repaying favors sustains cooperation; following the crowd is often sensible when you lack information; experts usually do know more. The techniques exploit these shortcuts by triggering them in situations where they no longer serve the person being persuaded.
+
+## When Messages Backfire
+
+Persuasion attempts can fail or reverse. When people feel that their freedom to choose is being threatened, they may react by strengthening their original position or doing the opposite of what is urged, a response psychologists call reactance. Heavy-handed messages, especially those that seem to dictate rather than inform, are prone to triggering it.
+
+People who hold strong attitudes tied to their identity often process contrary messages in a biased way, scrutinizing opposing evidence more harshly than supporting evidence. Early research suggested that correcting misinformation could sometimes entrench the false belief, a so-called backfire effect. Later, larger studies found such backfire to be rare; corrections usually do move beliefs at least somewhat in the right direction, even if they do not fully erase the influence of the original misinformation. The more common problem is not that corrections backfire but that their effects are modest and fade.
+
+## Inoculation
+
+If persuasion can be engineered, can people be protected from it? In the early 1960s William McGuire proposed an analogy with vaccination. Just as exposure to a weakened virus can prompt the body to build defenses, exposure to a weakened form of a persuasive attack, along with a refutation, might help people resist the full-strength version later. McGuire found that people whose beliefs had never been challenged were surprisingly vulnerable when they finally were, because they had never practiced defending them.
+
+Inoculation research has seen renewed interest in recent years, particularly as a way to build resistance to misinformation. Rather than debunking specific false claims after they spread, inoculation approaches try to warn people in advance about the techniques used to mislead, such as false dilemmas, emotional manipulation, or fake experts, and give them a small dose of practice spotting them. Studies have found such approaches can improve people's ability to recognize manipulative content, though how long the protection lasts and how well it transfers to real-world settings remain open questions.
+
+The salesperson's free sample still works, and so does the hotel's warning about scarce rooms. But knowing why they work changes the experience of encountering them. A shortcut you can see is easier to decline.

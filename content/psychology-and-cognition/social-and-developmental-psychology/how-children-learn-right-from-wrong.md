@@ -1,0 +1,49 @@
+# How Children Learn Right From Wrong
+
+Ask a six-year-old which is worse: a boy who broke fifteen cups by accident while coming in to dinner, or a boy who broke one cup while sneaking jam from a high shelf his mother had told him to leave alone. Many young children will say the first boy is naughtier, because he broke more cups. Ask a ten-year-old and the answer usually flips. The second boy is worse, because he was doing something he knew he should not. Jean Piaget posed stories much like this one in the 1920s and 1930s, and the shift he documented, from judging acts by their visible consequences to judging them by the intentions behind them, became one of the founding observations of the psychology of moral development.
+
+Nearly a century later, the field looks very different. Researchers now argue about whether infants have moral preferences before they can talk, whether moral judgment is driven by reasoning or by intuition, and whether children everywhere distinguish between rules that protect people and rules that merely keep order. But the question Piaget asked has not gone away. How does a creature that begins life concerned with its own comfort come to care about fairness, harm, and obligation, and to reason about them?
+
+## Marbles and Rules
+
+Piaget's interest in morality began with games. He spent time watching Swiss children play marbles and asking them about the rules. Very young children, he found, often played without much regard for rules at all, or followed them loosely while believing they did. Somewhat older children treated the rules as sacred and unchangeable, handed down by adults or by some ancient authority, and were shocked at the suggestion that they could be altered. Older children still understood that rules were agreements among players, which could be changed if everyone consented, and they were more scrupulous about following them precisely because they understood them as shared commitments.
+
+From these observations and from his stories about broken cups and lies, Piaget proposed two broad orientations. In the first, which he called heteronomous morality, rules come from authority and are fixed; wrongness is measured by outcomes and by whether one is punished. In the second, autonomous morality, rules are understood as social agreements, intentions matter, and fairness is grounded in reciprocity among equals. He argued that the transition was driven less by adult instruction than by children's experience with peers. Among equals, no one has the power simply to decree, and children must negotiate, take turns, and see things from the other side.
+
+## Kohlberg's Ladder
+
+Lawrence Kohlberg extended Piaget's approach in the late 1950s and the decades that followed. He presented boys and, later, girls and adults with moral dilemmas, the best known of which concerns a man named Heinz whose wife is dying. A druggist has a medicine that might save her but charges far more than Heinz can pay. Heinz breaks in and steals the drug. Should he have?
+
+Kohlberg cared less about whether people answered yes or no than about the reasons they gave. He sorted the reasoning into six stages grouped into three levels. At the preconventional level, right and wrong are a matter of avoiding punishment or getting what one wants, perhaps through fair exchange. At the conventional level, people reason in terms of being a good person in the eyes of others and, later, of upholding laws and social order. At the postconventional level, which Kohlberg believed relatively few adults reached, reasoning appeals to principles such as justice and human rights that can justify challenging the law itself. He held that people move through the stages in order, without skipping, and that the sequence was universal.
+
+The theory was enormously influential and generated decades of research, including longitudinal studies following the same individuals over many years and educational programs built around the discussion of dilemmas. It also drew sustained criticism.
+
+## A Different Voice
+
+The most famous challenge came from Carol Gilligan, who had worked with Kohlberg. In her 1982 book *In a Different Voice*, she argued that Kohlberg's scheme privileged one kind of moral thinking, centered on rights, rules, and abstract justice, and undervalued another, centered on care, responsibility, and the maintenance of relationships. She contended that women's moral reasoning was more often framed in this second way and therefore risked being scored as less mature. Later research did not find strong or consistent sex differences in Kohlberg scores, and Gilligan's empirical claims about gender have been disputed. But the broader point stuck: there is more than one dimension to moral life, and a theory that measures only the logic of justice will miss much of what people actually care about.
+
+Other critics noted that the stages described Western, educated, and often philosophically trained ways of talking, and that people in many societies reason in sophisticated ways about duty, community, and divinity that the scheme did not capture well. Still others observed that what people say about hypothetical dilemmas does not reliably predict what they do.
+
+## Moral Rules and Conventional Rules
+
+A quieter but important line of research came from Elliot Turiel and his colleagues, who asked whether children distinguish between different kinds of rules. Consider two school rules: do not hit other children, and do not chew gum in class. Researchers asked children whether it would be all right to hit someone if the teacher said there was no rule against it, and whether it would be all right to chew gum if the teacher allowed it. Even young children, often by the preschool years, tended to say that hitting would still be wrong, while gum chewing would be fine. They treated rules about harm and fairness as binding independent of authority, and rules about social convention as dependent on it.
+
+This finding complicates Piaget's picture of young children as rigid followers of adult authority. It suggests that from quite early on children recognize a category of wrongs grounded in the welfare of others, distinct from the arbitrary customs of a classroom or household. Later research found that the boundaries of the two categories shift across cultures, as some societies treat matters of dress or food as having moral weight, but the basic capacity to draw a distinction appears widespread.
+
+## Babies and Puppets
+
+Perhaps the most striking recent work has pushed questions of morality down into infancy. In a series of studies beginning in the 2000s, Kiley Hamlin, Karen Wynn, and Paul Bloom showed infants short puppet shows. In one, a puppet struggles to climb a hill. Another puppet helps push it up; a third pushes it down. When infants were then offered a choice between the helper and the hinderer, many reached for the helper. Similar preferences appeared in other scenarios, and some studies reported them in infants well under a year old.
+
+The findings generated great excitement and some skepticism. Replication attempts have produced mixed results, and debates continue about what exactly infants are responding to: social evaluation, perceptual features of the displays, or something in between. Even so, the work fits with a broader body of evidence that toddlers spontaneously help adults who drop things or struggle with tasks, and that young children notice and object to unequal distributions. The emerging picture is that children do not arrive as blank slates on which adults must write moral rules. They arrive with some early sensitivities to helping and harming, which social experience then elaborates, sharpens, and channels.
+
+## Reasoning and Intuition
+
+A further challenge to the reasoning-centered tradition came from the study of adults. Jonathan Haidt and others argued that moral judgment is often fast and intuitive, more like a perception than a deduction, and that the reasons people give are frequently constructed afterward to justify a verdict already reached. People presented with scenarios designed to be offensive but harmless often insist the acts are wrong while struggling to say why. On this view, the moral reasoning Kohlberg measured is real but frequently plays the role of a lawyer defending a client rather than a judge weighing evidence.
+
+If intuition does much of the work, then moral development is partly a matter of how intuitions are tuned: through emotional experiences such as guilt, empathy, and indignation, through the examples set by others, and through belonging to communities that praise some acts and condemn others. Reasoning still matters, especially when intuitions conflict or when a person encounters someone whose intuitions differ, and in conversation with others it can change minds over time.
+
+## What Parents and Peers Contribute
+
+The practical question underneath all of this is what helps children become decent people. Research on parenting has generally found that explaining the effects of a child's actions on others, sometimes called induction, is associated with stronger internalized moral standards than relying on punishment or withdrawing affection. Warm relationships make children more receptive to their parents' values. Opportunities to resolve conflicts among peers, as Piaget suspected, give children practice with reciprocity that adult rules cannot supply. And children watch what adults do at least as carefully as they listen to what adults say.
+
+Piaget's broken cups still capture something real. Young children do weigh outcomes heavily, and the shift toward attending to intentions is a genuine developmental achievement. But we now know the starting point is richer than he supposed, the destination is more various than Kohlberg's ladder implied, and the route runs through feeling and belonging as much as through logic.
