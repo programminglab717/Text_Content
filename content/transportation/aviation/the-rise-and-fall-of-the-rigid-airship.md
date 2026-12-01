@@ -22,6 +22,14 @@ The Hindenburg, which entered service in 1936, was even larger and more luxuriou
 
 Britain and the United States built large rigid airships too, with less happy results. The British R101, intended to link Britain with India and other distant parts of the empire, crashed in France on its first overseas voyage in 1930, killing most of those aboard and effectively ending the British airship program. The American navy built several large rigids, including two airborne aircraft carriers that could launch and recover small fighter planes from a trapeze beneath the hull. Both of those were lost at sea in bad weather, and an earlier navy rigid had broken apart in a storm over the American Midwest. Structural failure in bad weather was a recurring theme.
 
+## Flying a Hull Full of Gas
+
+Operating one of these ships was closer to seamanship than to piloting an airplane. In the control car slung beneath the bow, one crew member stood at a wheel controlling the rudders and kept the ship on its heading, while another, at a separate wheel on the side of the car, worked the elevators to hold altitude. The elevator position was considered the more demanding of the two, because the long hull responded slowly and a ship that began to rise or sink could build up a great deal of momentum before a correction took effect. Officers navigated by dead reckoning, by sightings of landmarks and stars, and increasingly by radio bearings, and they paid close attention to weather, seeking favorable winds and steering around storms where they could.
+
+Crews on long voyages also included riggers and mechanics who moved about inside the hull along a narrow keel walkway, inspecting gas cells, checking wires and girders, and tending the engines in their exposed outboard cars. On some ships they climbed into the structure during flight to patch a torn cover or a damaged cell. The work was cold, noisy near the engines, and carried out high above the sea with only fabric between the walkway and the open air.
+
+At the end of a voyage, the ship had to be brought to earth without a runway. Ground crews caught dropped lines and hauled the ship down, and many bases used tall mooring masts to which the nose could be secured, letting the hull swing freely with the wind like a weathervane. Some masts were mounted on rails or vehicles so that the moored ship could be towed into its hangar.
+
 ## The Weaknesses
 
 Even setting fire aside, rigid airships had serious practical problems. They were enormous, and their sheer size made them vulnerable to weather. Strong winds and turbulence imposed heavy loads on their frames, and their low speed meant they could not easily outrun storms. Handling them on the ground was a major undertaking, requiring large ground crews to haul on lines and huge hangars to shelter them. A gust while the ship was being walked into or out of its hangar could be disastrous.
