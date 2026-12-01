@@ -1,4 +1,4 @@
-# Five Ways to Begin a World
+# Six Ways to Begin a World
 
 A muskrat dives into an endless sea. Others have tried before it, the loon, the otter, the beaver, and each has come back up exhausted and empty-pawed. The muskrat is gone a long time. When it finally floats to the surface, it is nearly dead, but clutched in its paw is a little mud from the bottom of the water. The mud is placed on the back of a great turtle, and it grows and spreads until it becomes the land on which people now live.
 
