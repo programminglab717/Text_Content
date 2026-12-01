@@ -18,6 +18,8 @@ Any tracking mount must be polar aligned, its rotation axis pointed at the celes
 
 With a telescope and longer focal lengths, tracking precision becomes critical, because small errors are magnified. Gears are never perfect, and periodic irregularities in their teeth make the image wander. Serious deep-sky imagers use autoguiding: a second small camera watches a guide star and, every few seconds, sends tiny corrections to the mount to keep that star fixed. The mount, more than the telescope, is often the most important purchase for anyone moving into long-exposure imaging.
 
+Focus is another quiet source of failure. Autofocus is useless on stars, and the infinity mark on a lens is rarely exact. A common aid is a Bahtinov mask, a slotted cover placed over the front of the lens or telescope that turns a bright star into a pattern of diffraction spikes; when the central spike sits exactly midway between the other two, focus is precise. Temperature changes during the night shift focus slightly as the metal and glass contract, so careful imagers recheck it every hour or so, and many use motorized focusers that do it automatically.
+
 ## Why One Long Exposure Is Not Enough
 
 It might seem that the ideal approach is a single exposure lasting hours. In practice, imagers take many shorter exposures, often a few minutes each, and combine them afterward. This is called stacking, and it is the heart of astronomical imaging.
