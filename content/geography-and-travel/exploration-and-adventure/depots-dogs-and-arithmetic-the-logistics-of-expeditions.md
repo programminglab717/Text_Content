@@ -30,6 +30,12 @@ Fuel is not a minor matter on the ice. Without it, travelers cannot melt snow fo
 
 Amundsen reached the Pole on 14 December 1911 and returned safely to his base with all his men. Scott's party reached the Pole about five weeks later, found Amundsen's tent waiting for them, and died on the return journey, the last three of them in a tent a short distance from a large depot that might have saved them. Scott's leadership has been argued over ever since, and some of the failure has been attributed to unusually severe weather on the return. But the logistical framework of his journey left little room for bad luck.
 
+## Clothing Is Logistics Too
+
+The decisions extended to what people wore. Amundsen had studied the clothing of Arctic peoples and equipped his team with loose, layered garments partly made of fur, modeled on Inuit designs, which trapped warm air without restricting movement and worked well for men riding or running beside dog sledges at a moderate pace. Scott's men wore woollen underclothing beneath windproof outer layers of tightly woven cotton. For the intense exertion of man-hauling, which produced a great deal of sweat, some argue that this was a reasonable choice, since fur can become dangerously damp from the inside when the wearer works hard.
+
+The point is not that one system was simply better than the other but that clothing, like transport and food, had to match the method of travel. A man who sweats heavily all day and then stops in extreme cold faces a different problem from a man who skis steadily alongside dogs. Moisture is the enemy in both cases. Ice builds up inside sleeping bags and garments over weeks of travel, adding weight and stealing warmth, and polar diaries of the era are full of descriptions of sleeping bags frozen as stiff as boards that had to be thawed by body heat each night before they could be used. Every one of these details fed back into the larger equations of energy, weight, and time.
+
 ## Beyond the Poles
 
 The same principles apply to other kinds of expeditions. The siege-style Himalayan expeditions of the twentieth century were giant logistical operations, organizing hundreds of porters to carry supplies to base camp and then dozens of climbers and high-altitude porters to stock a chain of higher camps. Each camp acted as a depot, and the whole structure existed to place a small summit team at the top camp with enough food, fuel, and oxygen to make an attempt.
