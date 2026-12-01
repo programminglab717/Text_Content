@@ -40,6 +40,14 @@ The third concerns whose stories count. The monomyth centres a single, usually m
 
 Finally, there is a practical objection from writers. When a template becomes an industry standard, stories begin to look alike. The hero's journey, used rigidly, can produce predictable narratives with a mentor who must die at a certain point and an ordeal that must arrive on schedule. Some critics argue that the dominance of the pattern has made mainstream storytelling narrower, not richer.
 
+## Trying It on Old Stories
+
+A fair test of the pattern is to hold it up against particular ancient narratives rather than a composite. Gilgamesh is a promising candidate. The king of Uruk leaves his city, travels to the edge of the world in search of immortality after the death of his friend Enkidu, crosses the waters of death, meets the flood survivor Utnapishtim, and wins a plant that restores youth, only to lose it to a snake while he bathes. He returns to Uruk empty-handed and points with pride to its walls. There is departure, ordeal and return, but the boon is lost, and what the hero brings back is not power but acceptance of mortality. The fit is real, and so is the friction.
+
+The Odyssey also fits partly. Odysseus crosses into a world of monsters and goddesses, descends to the dead, and comes home transformed into a beggar before reclaiming his house. But he never wanted the adventure; his whole desire is to go home, and the poem spends half its length on the return itself, the political and domestic task of retaking Ithaca. The pattern catches the shape of his wandering but not what the poem is mostly about.
+
+Other traditions resist the template more firmly. Trickster cycles are episodic and never arrive anywhere. Epics like the Mahabharata are concerned with families, duty and the moral ambiguities of war rather than one hero's inner growth. Writers and critics have also pointed to the four-part kishōtenketsu structure associated with Chinese and Japanese composition, in which a story develops through introduction, development, a twist, and reconciliation without depending on a central conflict at all. Whatever one makes of that particular comparison, it is a reminder that there are other ways to build a story.
+
 ## What It Is Good For
 
 None of this makes the hero's journey useless. It does describe, with real insight, a narrative shape that is common and satisfying: departure from the familiar, testing in an unfamiliar world, transformation, and return. That shape appears in many coming-of-age stories, quest romances, and initiation narratives. Writers who find it helpful are not wrong to use it, provided they recognize it as one tool among several rather than the secret code of all storytelling.

@@ -20,6 +20,14 @@ Similar systems developed independently or through long exchange elsewhere. In m
 
 Alongside such theories runs the logic of correspondence, often called sympathetic magic. The European doctrine of signatures, articulated by some Renaissance writers, held that plants bore signs of their medicinal uses: walnuts, resembling the brain, were good for the head; lungwort, with spotted leaves like diseased lungs, for chest complaints. The resemblance was thought to have been placed there by God as a guide. Most such correspondences do not hold up, but the habit of thinking through resemblance was powerful and long-lived.
 
+## Kitchens, Gardens and Almanacs
+
+Most folk medicine was never practised by specialists at all. It lived in households, and above all in the hands of women, who were responsible for feeding and nursing their families and who passed remedies from mother to daughter along with recipes for bread and preserves. In early modern England, families of means kept manuscript receipt books in which cures for coughs, burns and fevers sat beside instructions for pickling and brewing, sometimes annotated over several generations with notes on what had worked. Kitchen gardens supplied the raw material: sage, thyme, feverfew, comfrey, chamomile, rue, and a great many others.
+
+Print widened the circle. In 1652 the English apothecary Nicholas Culpeper published a vernacular herbal, deliberately written for ordinary readers who could not afford physicians and could not read the Latin of learned medicine. Culpeper combined plant lore with astrology, assigning each herb to a ruling planet, and his book was reprinted again and again for centuries, carried to the American colonies and kept on cottage shelves alongside the Bible. Almanacs offered similar advice in cheaper form, with remedies, the best days for bloodletting, and the influence of the moon on the body.
+
+This domestic tradition was conservative and practical. A remedy survived because someone in the family trusted it, and it might be used for decades without anyone asking why it worked. That made it a reservoir of real experience, but also a place where ineffective or harmful practices could persist indefinitely, protected by habit and affection.
+
 ## Illness as Something Sent
 
 Much folk medicine treats illness not only as a disorder of the body but as something that happens to a person through social or spiritual causes. Belief in the evil eye, the idea that envy or admiration can cause harm, especially to children, livestock and the fortunate, is found across the Mediterranean, the Middle East, South Asia and Latin America. Protective charms, such as the blue eye-shaped amulets common in Turkey and Greece, red threads, or particular gestures and phrases, guard against it. When someone falls ill, a healer may diagnose the evil eye and treat it with prayers, egg cleansings, or other rituals.
