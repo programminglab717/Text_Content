@@ -20,15 +20,13 @@ Even as reading became widespread, recitation remained central to how people exp
 
 Some poets became celebrated performers in their own right. The American poet Vachel Lindsay, in the early twentieth century, toured widely and performed his poems with dramatic intensity, chanting, shouting, and whispering, sometimes printing stage directions in the margins of his texts to indicate how lines should be delivered. His work sits uneasily with modern readers for other reasons, particularly its racial caricature, but his performances were a major attraction in their time and an early version of what would later be called spoken word.
 
-## The Reading Tour
+## New Voices at the Microphone
 
 The modern poetry reading, in which a poet stands before an audience and reads from their own work, became an institution in the mid-twentieth century, especially in the United States. The Welsh poet Dylan Thomas was a key figure. His reading tours of American universities and arts centers in the early 1950s drew large audiences, and his rich, rolling voice became almost as famous as his poems. A small record company called Caedmon, founded in New York in the early 1950s, recorded him reading, and the success of those recordings helped create a market for spoken-word albums of poetry.
 
 A different kind of reading made history in San Francisco in 1955. At an event in a small converted auto-repair shop called the Six Gallery, several young poets read their work, and Allen Ginsberg gave the first public reading of "Howl." Accounts of the night describe an audience that grew increasingly excited, cheering and shouting encouragement as Ginsberg read. The Beat writers made the reading a central part of their culture, sometimes performing with jazz musicians, and the image of the poet in a dim coffeehouse, reading to the rhythm of a bass line, became a cultural fixture.
 
 Langston Hughes and other writers associated with the Harlem Renaissance had already explored the relationship between poetry and music, particularly jazz and blues, and Hughes recorded readings with jazz accompaniment. In the 1960s and 1970s, poets of the Black Arts Movement made performance central to a politically engaged poetry addressed directly to communities. Groups such as the Last Poets combined spoken verse with percussion, and their work is often cited as one of the many roots of hip-hop.
-
-## Dub and Nation Language
 
 In Jamaica and its diaspora, another tradition developed. Louise Bennett, beginning in the mid-twentieth century, wrote and performed poems in Jamaican Creole at a time when many educated Jamaicans regarded the language as unfit for literature. Her comic, sharply observed performances made her a beloved national figure and helped legitimize the everyday speech of Jamaica as a literary medium.
 
