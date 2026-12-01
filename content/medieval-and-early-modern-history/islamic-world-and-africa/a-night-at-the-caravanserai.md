@@ -46,6 +46,10 @@ In Iran, caravanserais flourished again under the Safavids. Shah Abbas I, who re
 
 Iranian caravanserais adapted to their landscapes. In deserts, some were round or polygonal. In the mountains, they might be partly sunk into the ground for warmth. Many were built near qanats, the underground channels that bring water from distant aquifers to the desert surface.
 
+## Sarais on the Indian Roads
+
+The type traveled east as well. In north India, roadside lodgings called *sarais* were built along the great trunk route that ran across the Gangetic plain toward the northwest frontier. Sher Shah Suri, the Afghan ruler who briefly displaced the Mughals in the mid-sixteenth century, is credited with an ambitious program of road building, tree planting, wells, and sarais along this route, and the Mughal emperors who followed him continued and extended the practice. Mughal sarais often followed the familiar plan of a walled courtyard with cells around it, entered through imposing gateways, and some grew into the nuclei of towns whose names still include the word *sarai*. European travelers in Mughal India described stopping at them night after night, and remarked on the noise, the crowding, and the mix of people they found inside: merchants, pilgrims, soldiers, and officials, all sharing the same courtyard under the protection of the same gate.
+
 ## Toward the End of the Road
 
 Caravanserais declined in the nineteenth and twentieth centuries as railways, paved roads, and motor vehicles transformed overland transport. A journey that had taken a caravan many days could be done in hours, and the logic of the daily stage disappeared. Some caravanserais were abandoned and fell into ruin. Others became warehouses, workshops, barracks, or prisons. In recent decades a number have been restored, and some now serve as hotels, restaurants, or cultural centers, and Iran has had a large group of its caravanserais listed together as a World Heritage Site.
