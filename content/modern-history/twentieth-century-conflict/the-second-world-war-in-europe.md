@@ -1,0 +1,47 @@
+# The Second World War in Europe
+
+At dawn on 1 September 1939, the old German battleship Schleswig-Holstein, moored in the harbor of Danzig on what was officially a courtesy visit, opened fire on a small Polish military depot on the Westerplatte peninsula. German armies were already crossing the Polish frontier from the west, north, and south. Two days later Britain and France declared war on Germany. For the second time in a generation, Europe was at war, and this time the fighting would range from the Atlantic coast to the Volga, from the Arctic to North Africa, and would kill civilians on a scale the First World War had not approached.
+
+## From Poland to the Fall of France
+
+Poland was overrun in a matter of weeks. On 17 September Soviet forces invaded from the east, under the terms of a secret protocol to the Nazi-Soviet nonaggression pact signed in August that had divided Eastern Europe into spheres of influence. The country was partitioned. In the German-occupied zone, the regime began at once a campaign of terror aimed at destroying the Polish educated classes and persecuting Jews. In the Soviet zone, arrests and deportations followed their own grim logic.
+
+In the west, little happened for months. French and British forces waited behind the Maginot Line and along the Belgian frontier in what became known as the Phoney War. The Soviet Union attacked Finland in November 1939 and, after unexpectedly heavy losses, imposed a peace that took territory but left Finland independent. In April 1940 Germany seized Denmark and invaded Norway, forestalling Allied plans to intervene there.
+
+On 10 May 1940 the German offensive in the west began. Allied armies moved forward into Belgium to meet what they expected would be the main attack, repeating the pattern of 1914. Instead, the decisive thrust came through the wooded Ardennes, which the French had considered unsuitable for large armored formations. German panzer divisions crossed the Meuse at Sedan and drove toward the Channel coast, cutting off the Allied armies in Belgium. Most of the British Expeditionary Force, along with many French soldiers, was evacuated from Dunkirk in late May and early June, but its equipment was left behind. France signed an armistice in June. Germany occupied the north and the Atlantic coast, while a collaborationist regime based at Vichy governed the rest.
+
+The speed of the French defeat stunned the world. It owed less to German superiority in numbers or equipment, where the two sides were broadly comparable, than to German concentration of armor and aircraft at the decisive point, to faster command and communication, and to Allied strategic errors.
+
+## Britain Alone
+
+With France gone, Britain under its new prime minister Winston Churchill refused to negotiate. To invade, Germany needed control of the air over the Channel. Through the summer and autumn of 1940 the Luftwaffe attacked RAF airfields, radar stations, and then cities, in what became known as the Battle of Britain. Fighter Command, aided by a radar warning system integrated with a sophisticated network for directing fighters to their targets, inflicted losses the Luftwaffe could not sustain. The invasion was postponed indefinitely. The bombing of British cities continued into 1941 in the Blitz.
+
+Germany meanwhile turned south and east. Italy, which had entered the war in June 1940, invaded Greece and suffered humiliating reverses, and in the spring of 1941 Germany conquered Yugoslavia and Greece to secure its southern flank. In North Africa, a small German force under Erwin Rommel arrived to support the Italians against British forces in Libya and Egypt, beginning a campaign that swung back and forth across the desert for two years.
+
+## The War in the East
+
+On 22 June 1941 Germany invaded the Soviet Union in Operation Barbarossa, the largest invasion in history. Hitler had long regarded the conquest of the east as the central purpose of his politics: the destruction of what he called Judeo-Bolshevism and the seizure of living space for German settlement. The war in the east was conceived from the outset as a war of annihilation. Plans anticipated that millions of Soviet civilians would starve as food was diverted to Germany. Captured Soviet soldiers died in enormous numbers in German camps from starvation, exposure, and disease.
+
+The early weeks brought catastrophic Soviet defeats. Whole armies were encircled and destroyed, and German forces advanced hundreds of miles. Yet the Soviet state did not collapse. Factories were dismantled and moved east beyond the Urals, new armies were raised, and the German advance slowed under the strain of distance, autumn mud, and stiffening resistance. In December 1941, with German troops in sight of Moscow and suffering in a winter for which they were unequipped, the Red Army counterattacked and pushed them back. That same week, Japan attacked Pearl Harbor and Hitler declared war on the United States. The war had become global.
+
+The Eastern Front was the largest and most destructive theater of the war in Europe. The great majority of German military losses occurred there. In the summer of 1942 Germany launched a new offensive toward the oil fields of the Caucasus and the city of Stalingrad on the Volga. The battle for Stalingrad became a brutal struggle for individual streets and buildings. In November the Red Army launched a counteroffensive that encircled the German Sixth Army, which surrendered in early February 1943. In July 1943 a German offensive against the Kursk salient was stopped, and from then on the initiative in the east belonged to the Soviet Union.
+
+## Genocide
+
+The war provided both the cover and the means for the Holocaust, the murder of approximately six million Jews by Nazi Germany and its collaborators. Persecution had begun in Germany in 1933, but the invasion of Poland and then of the Soviet Union brought millions of Jews under German control. In occupied Poland Jews were forced into ghettos, where many died of hunger and disease. Behind the advancing armies in the east, mobile killing units known as Einsatzgruppen, assisted by police battalions, regular army units, and local collaborators, shot Jews by the hundreds of thousands. In January 1942, senior officials met at Wannsee in Berlin to coordinate what they called the final solution of the Jewish question. Extermination camps at Treblinka, Sobibor, Belzec, Chelmno, Majdanek, and Auschwitz-Birkenau murdered Jews deported from across occupied Europe. The Nazi regime also murdered Roma, disabled people, Soviet prisoners of war, Polish civilians, and others whom its ideology defined as enemies or as unworthy of life.
+
+## The Western Allies Return
+
+After the United States entered the war, the Western Allies agreed to concentrate on defeating Germany first. The Battle of the Atlantic, in which German U-boats tried to sever Britain's supply lines, reached its crisis in early 1943 and was then won by a combination of escort carriers, long-range aircraft, improved radar, and intelligence gained from breaking German naval codes. In North Africa, British and Commonwealth forces defeated Rommel at El Alamein in late 1942, and American and British troops landed in Morocco and Algeria in November. Axis forces in Tunisia surrendered in May 1943.
+
+The Allies then invaded Sicily in July 1943 and the Italian mainland in September. Mussolini was deposed and Italy changed sides, but German forces occupied much of the country and fought a stubborn defensive campaign up the peninsula that lasted until the end of the war.
+
+The long-awaited invasion of France came on 6 June 1944, when American, British, Canadian, and other Allied forces landed on the beaches of Normandy, supported by airborne drops and the largest amphibious operation ever attempted. After weeks of hard fighting in the hedgerow country, the Allies broke out in late July and August, and Paris was liberated in late August. Almost simultaneously, the Red Army launched Operation Bagration in Belarus, destroying a German army group and advancing to the Vistula. Germany was now caught between two closing fronts.
+
+## The End in Berlin
+
+German resistance remained ferocious. An Allied airborne attempt to cross the Rhine at Arnhem failed in September 1944. In December Hitler launched a surprise offensive in the Ardennes that created a bulge in the American lines before it was contained. Allied strategic bombing, which had been pounding German cities and industry for years, reached its peak, killing large numbers of civilians and gradually crippling German fuel production and transport.
+
+In early 1945 the Red Army drove across Poland and into Germany, while the Western Allies crossed the Rhine in March. Soviet forces encircled Berlin in April and fought their way into the city. Hitler killed himself in his bunker on 30 April. Germany's unconditional surrender took effect on 8 May 1945. As Allied soldiers reached the concentration camps, the full scale of Nazi crimes became visible to the world in photographs and film.
+
+The war in Europe left the continent devastated, with tens of millions dead, cities in ruins, and millions of displaced people moving across its roads. Germany was divided into zones of occupation. Soviet armies stood in the center of Europe, and the Western powers faced them across a line that would soon harden into something more permanent. The alliance that had defeated Hitler did not long outlast him.

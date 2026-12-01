@@ -1,0 +1,49 @@
+# Scurvy and the Long Search for a Cure
+
+The first sign was usually tiredness. A sailor a month or two out from port, eating ship's biscuit and salted meat, began to feel sluggish and weak, reluctant to climb the rigging, short of breath on exertion. Then his gums began to swell, turning spongy and purple, bleeding at a touch and eventually growing over his teeth. Teeth loosened and fell out. Dark spots appeared on his legs where small blood vessels had broken under the skin. Old wounds, healed years before, reopened. In some cases, bones that had been broken and knit long ago separated again at the fracture. Joints swelled and ached. Without treatment, the sufferer grew weaker until he died, often of a hemorrhage or of an infection his body could no longer resist.
+
+This was scurvy, and for roughly three centuries it was the great killer of long-distance seafaring. It probably killed more sailors in the age of sail than storms, shipwrecks, and combat combined, though no one kept the kind of records that would allow a precise count. What makes its history so instructive is that a cure was discovered, forgotten, rediscovered, misapplied, and forgotten again, several times over, before anyone understood what the disease actually was.
+
+## What Scurvy Is
+
+Scurvy is caused by a lack of vitamin C, or ascorbic acid. Most animals can manufacture their own vitamin C from glucose, but humans, along with other higher primates, guinea pigs, and a few other species, have lost that ability through a mutation in an ancestral gene. We must get the vitamin from food, chiefly fresh fruits and vegetables.
+
+Vitamin C plays a crucial role in building collagen, the fibrous protein that gives strength to skin, blood vessels, gums, tendons, and the matrix of bone. Collagen in the body is constantly being broken down and rebuilt. Without vitamin C, the enzymes that stabilize newly made collagen fibers cannot work properly, and the new collagen is weak. Over time, as old collagen is replaced with defective material, tissues lose their integrity. Blood vessels become fragile and leak. Gums break down. Scar tissue, which is largely collagen and is continuously remodeled, weakens, which is why old wounds reopen.
+
+The body stores only a limited amount of vitamin C, and on a diet with none at all, symptoms typically begin to appear within a month or two. This timeline explains why scurvy became such a problem with the start of long ocean voyages. Mediterranean and coastal sailing rarely kept crews away from fresh food for long enough. The great oceanic passages of the late fifteenth century and after did.
+
+## Early Encounters
+
+Vasco da Gama's crew suffered severely from scurvy on their voyage to India and back at the end of the fifteenth century. On the East African coast, the sick reportedly recovered after eating oranges obtained from local traders, an observation that was noted but not systematically acted upon. Magellan's men, crossing the Pacific in 1520 and 1521, suffered terribly from what was almost certainly scurvy.
+
+Over the following century, many observers noticed that citrus fruits, fresh vegetables, and certain plants seemed to cure the disease. In the 1530s, during the French explorer Jacques Cartier's winter on the St. Lawrence River, his men were dying of scurvy until the local Iroquoian people showed them how to prepare an infusion from the bark and needles of a tree, probably a species of white cedar or spruce, which brought about rapid recoveries. English and Dutch merchant ships in the early seventeenth century sometimes carried lemon juice. John Woodall, surgeon general of the English East India Company, recommended lemon juice in a manual for ship's surgeons published in 1617.
+
+Yet this knowledge never became fixed. Part of the reason was that nobody understood the cause. Theories about scurvy ranged widely: it was blamed on cold, on damp, on bad air, on salt diet, on idleness, on melancholy, or on some putrefaction of the body. Because scurvy seemed to be associated with so many conditions of shipboard life, it was easy to attribute it to the wrong one. And because citrus fruit was one remedy among many proposed, with no way to test them rigorously, it was easy for its reputation to fade.
+
+## Anson's Voyage and Lind's Experiment
+
+In 1740 a British squadron under Commodore George Anson sailed to harass Spanish possessions in the Pacific. The expedition became a byword for disaster. Of the roughly two thousand men who set out, only a small fraction returned, and the overwhelming majority of the dead were killed not by the enemy but by disease, with scurvy prominent among them. The account of the voyage, published after Anson's return, described the symptoms in harrowing detail and shocked the British public.
+
+A few years later, in 1747, a naval surgeon named James Lind conducted what is often described as one of the first controlled clinical trials. Aboard HMS Salisbury, he took twelve sailors with scurvy, kept them in the same part of the ship on the same basic diet, and divided them into pairs, each pair receiving a different supplementary treatment. The treatments included cider, a dilute sulfuric acid preparation called elixir of vitriol, vinegar, seawater, a paste of spices, and two oranges and a lemon each day. The pair eating citrus fruit recovered quickly, one of them being fit for duty within about a week; the pair given cider showed some modest improvement.
+
+Lind published his findings in 1753 in a long treatise on scurvy. But the treatise did not present citrus as a single, clear answer. Lind surrounded his experiment with lengthy discussion of other theories and remedies, and he believed that scurvy had several contributing causes, including damp air. He also recommended a method of preserving citrus juice by heating it into a concentrate, which, as later understood, destroyed most of its vitamin C. The result was that his experiment, so striking to modern eyes, had limited immediate impact.
+
+## Cook and the Confusion of Remedies
+
+When James Cook sailed on his three great Pacific voyages between 1768 and 1779, he lost remarkably few men to scurvy, and his success was widely celebrated. Cook was meticulous about cleanliness, ventilation, and diet. He took on fresh food whenever possible, insisted that his men eat it, and carried a range of antiscorbutics, including sauerkraut, malt wort, and a thick concentrate of citrus juice called rob. He reportedly persuaded reluctant sailors to eat the sauerkraut by having it served at the officers' table first, so that the men would want it too.
+
+Cook's success was real, but it muddied the waters. Because he used many measures at once, it was impossible to tell which ones mattered. Malt wort, which was in fact nearly useless against scurvy, received much of the credit. His frequent stops for fresh provisions were probably the most important factor.
+
+## Lemons, Limes, and a Relapse
+
+The Royal Navy finally adopted a regular issue of lemon juice in 1795, largely through the efforts of the physician Gilbert Blane, who had seen its effects in the West Indies. Mixed into the sailors' daily ration of grog, it effectively ended scurvy as a major problem in the navy during the long wars with revolutionary and Napoleonic France. The ability to keep ships at sea for months on blockade duty without crews wasting away was a genuine strategic advantage.
+
+Then came a curious setback. In the nineteenth century, the navy shifted its supply from Mediterranean lemons to limes grown in British colonies in the West Indies. The words lemon and lime were often used loosely, and no one appreciated that the West Indian lime contains considerably less vitamin C than the lemon. The juice was also often stored in ways that degraded it, sometimes piped through copper equipment that accelerated the loss. The weakness of the new supply was partly masked by the fact that steamships made voyages shorter and fresh food more available. But in polar expeditions, where crews spent long periods without fresh supplies, scurvy returned. A British Arctic expedition in the 1870s was badly affected despite carrying lime juice, which led some physicians to conclude that citrus did not work after all.
+
+In the same period, other theories gained ground, including one that blamed scurvy on toxins from tainted canned meat. Some explorers of the early twentieth century went south and north with incorrect ideas about how to prevent the disease.
+
+## The Answer at Last
+
+The breakthrough came from laboratory science. In 1907 two Norwegian researchers, Axel Holst and Theodor Frølich, studying a different deficiency disease, fed guinea pigs a diet of grain and found that they developed something resembling scurvy. Since guinea pigs, like humans, cannot make their own vitamin C, they provided a model in which the disease could be studied experimentally. Over the next two decades, researchers worked to identify the antiscorbutic factor in food. In the late 1920s, the Hungarian biochemist Albert Szent-Györgyi isolated a substance he called hexuronic acid, and in the early 1930s he and other researchers showed that it was the long-sought antiscorbutic factor. It was renamed ascorbic acid, meaning against scurvy. Its structure was determined and it was synthesized soon afterward.
+
+With the cause finally understood, all the confusing evidence of the previous centuries made sense. Fresh vegetables worked because they contained vitamin C. Heating and long storage destroyed it. Sauerkraut, if properly made and fresh, contained some. Malt wort did not. Limes contained less than lemons. Cartier's tree infusion and da Gama's oranges had worked for the same reason Lind's citrus did. The disease that had shaped the logistics of every long voyage for three hundred years turned out to depend on a single small molecule that the human body happens not to make for itself.

@@ -18,8 +18,6 @@ On the east side, usually beneath the dormitory, lay the chapter house. Each mor
 
 The south side of the cloister usually held the refectory, where the monks ate in silence while one of their number read aloud from scripture or a devotional work. Near it was the kitchen, and along the west range were storerooms and, in many houses, accommodation for guests or lay brothers. Beyond the cloister lay the infirmary, with its own hall, chapel, and kitchen, where the sick and elderly were cared for and allowed a richer diet. There was an almonry for distributing food to the poor at the gate, a guest house, workshops, barns, mills, fishponds, gardens, and an orchard. A large abbey was a self-contained community that might employ many lay servants and own estates scattered over a wide area.
 
-## Silence and Signs
-
 Benedict encouraged restraint in speech, and later customs made silence much stricter, particularly in certain areas and at certain times. Since a large community still had to cooperate, monks developed systems of hand signs. Lists of these survive from several houses, describing signs for bread, fish, wine, the abbot, a book, and many other things. To ask for fish, for instance, one list describes imitating the movement of a fish's tail with the hand. These were not full sign languages, but they allowed a community to manage meals, work, and daily needs while keeping speech for prayer and necessity.
 
 ## Becoming a Monk

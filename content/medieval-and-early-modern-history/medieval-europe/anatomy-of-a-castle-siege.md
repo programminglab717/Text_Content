@@ -18,8 +18,6 @@ A siege usually began well before the attacking army arrived. A lord who expecte
 
 On arrival the besiegers invested the castle, surrounding it to cut it off from relief and supply. Often there was then a formal summons to surrender. This was not an empty gesture. Customs of war that were widely recognized, though not always honoured, held that a garrison which surrendered promptly could expect to leave with its lives and perhaps its possessions, while one that held out until the walls were stormed could be put to the sword. Garrison commanders often negotiated a respite: they would surrender on a fixed date unless their lord sent an army to relieve them. This let a commander keep his honour by giving his lord the chance to act, and it let the besieger avoid a costly assault. Many sieges ended this way, without a single wall being breached.
 
-## Going Over
-
 If talk failed, the attacker had three basic ways in: over the walls, through them, or under them.
 
 Going over meant escalade, scaling the walls with ladders. It was quick and very dangerous, effective mainly against weakly held or poorly designed fortifications, or as a surprise at night. A more elaborate version used a belfry, a wheeled wooden tower as tall as the wall, pushed up to the defences so that soldiers could cross from its upper level on a drawbridge. Belfries were enormous undertakings. The ditch in front of the wall had to be filled first so the tower could be rolled up to it, and the defenders would do everything possible to set it alight. Wet hides were hung on its sides to resist fire.
