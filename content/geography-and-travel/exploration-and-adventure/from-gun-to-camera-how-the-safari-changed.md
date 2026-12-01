@@ -18,8 +18,6 @@ The hunting safari developed its own rituals and hierarchies. Clients traveled w
 
 Roosevelt's expedition was the most famous of its kind, and his book about it, African Game Trails, helped popularize the idea of the safari in America. Later writers, including Ernest Hemingway, whose hunting trips in East Africa in the 1930s produced Green Hills of Africa and several well-known short stories, cemented the image of the hunting safari as a test of masculine courage set against a backdrop of wild, open country.
 
-## Early Doubts
-
 Even at the height of the hunting era, some people began to worry about what was being lost. The rapid destruction of wildlife in southern Africa during the nineteenth century, when enormous herds were reduced dramatically by hunting and settlement, was well known. The quagga, a striped relative of the zebra, was hunted to extinction, with the last known individual dying in a European zoo in the 1880s. Colonial governments in East Africa began introducing game laws and establishing reserves in the early twentieth century, partly to preserve animals for future hunting.
 
 At the same time, cameras were improving. Some early photographers and filmmakers began traveling to East Africa to capture wild animals on film rather than shooting them. The American couple Martin and Osa Johnson made popular films and books about African wildlife in the 1920s and 1930s, flying light aircraft over the savanna and photographing elephants, lions, and great herds of plains animals. Their work, though it often included staged scenes and hunting, helped create an audience for the idea that wild animals were valuable alive.

@@ -20,8 +20,6 @@ Accommodation was basic: dormitories, guesthouses, and cheap hotels where a bed 
 
 The journey was not easy. Illness, particularly gastrointestinal infections, was almost universal. Roads were often poor, vehicles broke down, and border crossings could involve long waits and arbitrary demands. Some travelers ran out of money and had to be repatriated, or found themselves stranded and dependent on the kindness of locals and other travelers. Some died on the road, from illness, accidents, or violence. Drug use was common, and some travelers ended up in prison in countries where penalties for drug offenses were severe.
 
-## Why They Went
-
 The trail grew out of the social changes of the 1960s. Young people in Western countries had more freedom, more time, and in some cases more disposable income than previous generations, and many were disillusioned with the materialism and conformity they associated with their parents' lives. The counterculture of the era was interested in Eastern religions and philosophies, in meditation and yoga, and in the idea that spiritual wisdom might be found in India and the Himalaya. The Beatles' visit to an ashram in Rishikesh in 1968 helped draw attention to this current.
 
 The availability of drugs was also a significant attraction for some travelers. Hashish was openly sold in parts of Afghanistan and Nepal, and in Kathmandu, government-licensed shops sold it legally until the early 1970s, when Nepal banned the trade under international pressure.

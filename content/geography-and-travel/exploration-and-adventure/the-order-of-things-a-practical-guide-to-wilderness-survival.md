@@ -12,8 +12,6 @@ So sit down. Drink some water if you have it, eat something, and let the initial
 
 In many cases the right plan is to stay put. If someone knows where you were going and when you expected to return, search teams will start from your last known location and planned route. Staying close to that route makes you easier to find. This is why the most important survival step of all happens before the trip: leaving a detailed plan with someone reliable, including where you are going, which route you will take, and when they should raise the alarm if they have not heard from you.
 
-## The Rough Priorities
-
 Many survival courses teach a rule of threes as a memory aid: a person can survive roughly three minutes without air, three hours without shelter in harsh conditions, three days without water, and three weeks without food. The numbers are approximations at best and vary enormously with circumstances. But the order is useful, because it corrects a common misconception. People in trouble often worry about food first, when in most short-term survival situations, food is the least urgent need. Protection from the environment and water come well before it.
 
 The first priority after any immediate danger, such as treating serious bleeding or getting away from a cliff edge or rising water, is usually protecting the body's temperature.
@@ -49,8 +47,6 @@ Most survival situations end with rescue, so making yourself easy to find is one
 Smoke is visible by day and fire by night. Searchers in helicopters and planes look for anything that seems out of place in the landscape, so creating contrast is the goal: dark materials on snow, bright materials in forest.
 
 Personal locator beacons and satellite messengers have changed wilderness survival significantly. These small devices can send a distress signal with a precise location via satellite from almost anywhere, even where there is no mobile phone coverage. For people traveling in remote areas, they are among the most valuable pieces of safety equipment available.
-
-## Food and Morale
 
 Food, in most short-term emergencies, is a comfort rather than a necessity. A healthy person can go a long time without eating. Foraging for wild plants is risky unless you know exactly what you are eating, since some poisonous species closely resemble edible ones. Unless an emergency is likely to last a long time, energy is better spent on shelter, water, and signaling.
 

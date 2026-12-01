@@ -24,8 +24,6 @@ The cabins hold sleeping space, navigation equipment, and the electronics that m
 
 Food is stored in hatches beneath the deck, where it also serves as ballast. As the food is eaten, the boat gets lighter and rides higher, which can make it less stable, so rowers sometimes need to fill empty compartments with seawater to compensate.
 
-## Water, Food, and Weight
-
 A rower working hard in tropical heat needs a lot of water, far more than could practically be carried for a voyage of six weeks or more. Boats carry a desalinator, or watermaker, which pushes seawater through a membrane at high pressure to produce fresh water. Most are electric, running off the solar panels, and they are among the most important pieces of equipment aboard. Crews also carry a manual backup and an emergency supply of fresh water in the hull, which doubles as ballast.
 
 The energy demands of rowing for many hours a day are enormous, and most rowers lose a significant amount of body weight during a crossing despite eating constantly. The staple diet is freeze-dried meals, rehydrated with water heated on a small gimbaled stove, supplemented by snacks with high energy density: nuts, chocolate, energy bars, dried fruit. Eating enough is a real challenge. Appetite often falls in the first days as rowers adjust to seasickness and exhaustion, and the monotony of the food wears on morale over weeks.
@@ -45,8 +43,6 @@ The ocean is not consistently cooperative. Trade winds can fail, leaving a boat 
 For these situations, ocean rowing boats carry a sea anchor, sometimes called a para-anchor: a large fabric parachute deployed underwater from the bow on a long line. It does not hold the boat in place in the way a regular anchor does, since there is no bottom to reach. Instead, it acts as a drag device, slowing the boat's drift and holding the bow into the waves so that the boat meets them head-on rather than broadside. When the sea anchor is out, the rowers retreat to the cabins, close the hatches, and wait. Some crews spend days like this.
 
 Capsizes happen. In a big sea, a self-righting boat may be rolled more than once. The danger lies in being caught on deck, unclipped, or with a hatch open, which can let water flood the cabin and compromise the boat's ability to right itself. Crews practice their capsize procedures and keep hatches shut in heavy weather.
-
-## Ships and Wildlife
 
 The ocean is surprisingly busy in some places and astonishingly empty in others. Near shipping lanes, the greatest risk is collision with a large vessel whose crew may not see a tiny rowing boat. The automatic identification system and a radar reflector are the main defenses, and rowers often call ships on the radio to make sure they have been seen.
 

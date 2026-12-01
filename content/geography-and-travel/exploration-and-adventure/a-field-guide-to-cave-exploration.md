@@ -4,15 +4,13 @@ Turn off your headlamp in a cave and you discover a darkness that has no equival
 
 Caving, or speleology in its more scientific framing, is one of the few forms of exploration where genuinely unknown territory still lies within a day's drive of most people. Passages are discovered every year that no human has entered, sometimes in caves that have been visited for centuries. This guide is an introduction to how cave exploration works, what it demands, and why people who take it up so often find it difficult to stop.
 
-## How Caves Form
+## How Caves Form and the Shapes They Take
 
 Most of the caves cavers explore are solution caves, formed in limestone and related rocks like dolomite and marble. Rainwater absorbs carbon dioxide from the air and, more importantly, from soil, becoming a weak carbonic acid. As it seeps down through cracks in the rock, it slowly dissolves the calcium carbonate. Over very long periods the cracks widen into channels, the channels into passages, and the passages into networks that may extend for many kilometers.
 
 The landscape above such a cave system is called karst. It tends to have sinkholes, disappearing streams, springs that emerge fully formed from hillsides, and very little surface drainage, because the water has found its way underground. Recognizing karst is the first skill of cave prospecting. A stream that vanishes into a hole in a field is an invitation.
 
 Other kinds of caves exist. Lava tubes form when the surface of a lava flow cools and hardens while molten rock continues to flow underneath, then drains away. Sea caves are carved by waves. Glacier caves are melted into ice and change from season to season. A few remarkable caves, like Lechuguilla in New Mexico, were dissolved not by carbonic acid from above but by sulfuric acid rising from below, producing unusual chambers and mineral deposits.
-
-## Horizontal and Vertical
 
 Caves are often described by their character as horizontal or vertical. Horizontal caves involve walking, stooping, crawling, squeezing, and scrambling through passages that may range from enormous halls to tubes barely wide enough for a body. The longest known cave system, Mammoth Cave in Kentucky, is largely of this kind, with several hundred miles of surveyed passage and more added regularly.
 
