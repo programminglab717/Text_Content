@@ -1,13 +1,29 @@
 # Corpus build status
 
-## Phase 2 (current): add 2,000,000+ more words
+## Phase 2 — stopped at owner's request (target met)
 
-Target: 354k baseline + 2.0M = **2.35M+ words total** (aiming ~2.5M for margin).
-Spec for every batch from here: **16 files x 1,500-1,900 words**.
-Work list: top up the 9 partial dirs to 16, write the 42 untouched entries in
-`QUEUE.md` (21-68), then the 54 new entries in `QUEUE2.md` (69-122).
-Each writer agent gets `_corpus/WRITER_BRIEF.md` plus its directory and seeds.
+Result: **1,470 files, ~2,358,000 words total** (~2,004,000 words added in
+phase 2 on top of the 354k phase-1 baseline). No file is under 1,000 words.
 
+Spec used: 16 files x 1,500-1,900 words per sub-theme, writers briefed via
+`_corpus/WRITER_BRIEF.md`. Queue: `QUEUE.md` (21-68) + `QUEUE2.md` (69-122).
+
+Not finished when stopped (resume by topping these up to 16 files):
+- partial: ancient-history/peoples-of-the-ancient-frontiers (12),
+  ancient-history/prehistory (14), computing-and-technology/history-of-computing (15),
+  engineering-and-infrastructure/{environmental-engineering,mechanical-engineering,telecommunications} (15 each),
+  transportation/urban-mobility-and-logistics (15),
+  medieval-and-early-modern-history/early-modern-europe (11),
+  medieval-and-early-modern-history/renaissance-and-scientific-revolution (10),
+  modern-history/age-of-revolutions (10), modern-history/empires-and-colonialism (7),
+  modern-history/everyday-life-in-the-modern-era (2), literature/drama-and-playwrights (2),
+  literature/nonfiction-and-essay (1), arts-and-performance/dance (1)
+- not started: QUEUE2 #104-122 except dance — fashion-and-costume, photography,
+  religious traditions, logic-and-epistemology, neuroscience, and #108-122
+  (business through pets).
+
+Known duplicate topic: Zheng He's treasure fleets appears in both
+age-of-exploration/ and asia-500-to-1800/.
 
 Phase 1 goal: 1,000,000+ words of original prose across many topics, as Markdown
 files of 1,000-2,000 words each, under `content/<category>/<sub-theme>/`.

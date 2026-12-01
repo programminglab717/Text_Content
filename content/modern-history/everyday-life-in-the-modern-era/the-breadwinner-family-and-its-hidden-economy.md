@@ -1,0 +1,45 @@
+# The Breadwinner Family and Its Hidden Economy
+
+In 1907 an Australian judge named Henry Bournes Higgins had to decide what counted as a fair wage. The case concerned a manufacturer of agricultural machinery, and the question came down to what an unskilled laborer needed to live on. Higgins answered it by imagining a household: a man, his wife, and about three children, living in reasonable frugal comfort. The wage should be enough to keep all of them. In that reasoning, which became known as the Harvester judgment and shaped Australian wage-setting for decades, an entire theory of the modern family was written into law. The man earned. The wife and children depended. The wage was the family's, but it was paid to him.
+
+This arrangement, usually called the male breadwinner model, was one of the most powerful social ideals of the nineteenth and early twentieth centuries. It shaped wage bargaining, tax and welfare policy, architecture, religion, and the private hopes of millions. It was also, for most families for most of that period, something other than a description of how they actually lived. The gap between the ideal and the reality is where the interesting history lies.
+
+## Separate Spheres
+
+The intellectual frame for the breadwinner family was the doctrine of separate spheres. In its developed Victorian form, it held that the world divided naturally into a public sphere of work, commerce, and politics, suited to men's supposed competitiveness and rationality, and a private sphere of the home, suited to women's supposed tenderness, piety, and moral sensitivity. The home was imagined as a refuge from the market, a place where values the market did not reward could be cultivated and passed on to children. Coventry Patmore's long poem *The Angel in the House*, published in the 1850s, gave the ideal wife her lasting nickname.
+
+Historians have argued for decades about how far separate spheres was a reality and how far a prescription. The ideology was preached in sermons, etiquette books, magazines, and advice manuals, which tells us that people needed persuading. It was most fully lived in the expanding middle classes, where a husband's income from a profession or business could indeed support a household, and where a wife who did not earn was a visible sign of the family's respectability. Even there, women ran complex households, managed servants and budgets, and moved through a dense world of visiting, charity, and church work that was hardly private.
+
+What separate spheres did accomplish was to make a certain arrangement seem natural, and therefore make alternatives seem like failures. A working-class wife who earned money was, in the eyes of many reformers, a sign that her husband was inadequate or that something had gone wrong.
+
+## The Family Economy
+
+For most working families, the reality looked very different. The historians Louise Tilly and Joan Scott described the older pattern as a family economy, in which the household was a unit of production and every member contributed according to capacity. Industrialization did not abolish this logic; it relocated it. In the textile districts of Lancashire or New England, it was common for several members of a household to work for wages, sometimes in the same mill. Teenage children's earnings were often handed over intact to the mother, who managed the household purse and returned a little pocket money.
+
+The breadwinner ideal took hold in working-class life gradually and partly through the efforts of working men themselves. Skilled trade unions campaigned for a family wage, a rate high enough that a man's earnings alone would support his household. This demand had genuine dignity: it insisted that a laborer's work deserved a living. It also had an exclusionary edge, since one way to keep men's wages high was to keep women, who could be paid less, out of the trade. Protective legislation limiting women's hours and night work, supported by humanitarian reformers and by many male unionists, cut both ways in the same fashion.
+
+## The Work Nobody Counted
+
+Even where married women did not go out to work, they very often earned. They simply did so in ways that census takers, and sometimes their own husbands, did not record as employment. A wife might take in lodgers, giving up a room and cooking and washing for a paying stranger. She might take in laundry, run a small shop from the front room, mind neighbors' children, char for a few hours in a better-off household, or do industrial outwork at the kitchen table: sewing shirts, finishing boots, making matchboxes, carding hooks and eyes, paid by the piece at rates that were notoriously low.
+
+This hidden economy was essential. Social investigators who studied working-class budgets around 1900 found again and again that a man's wage alone did not stretch. The York study published by Seebohm Rowntree in 1901 described a cycle of poverty across the life course: a laborer's family slid into want when the children were young and many mouths needed feeding, rose above the line when children began to earn, and fell back into poverty in old age when the children had left. Women's earnings, children's earnings, and the careful juggling of credit at the corner shop and visits to the pawnbroker were how families got through the lean stretches. The pawnbroker's Monday morning queue, with the Sunday suit going back in after its weekend out, was a fixture of working-class districts.
+
+None of this fit the breadwinner picture, so it was often left out of official accounts. The result is a historical record that systematically understates how much married women worked, and a lingering assumption that women entered paid work in large numbers only in the twentieth century. They had been there all along, in the back kitchen and the front parlor.
+
+## Law, Property, and Marriage
+
+The breadwinner family was underpinned by law. Under the English common law doctrine of coverture, a married woman's legal identity was absorbed into her husband's. Her personal property and earnings became his; she could not make contracts in her own name. A woman who earned money through outwork or lodgers did not, legally speaking, own those earnings.
+
+This began to change in the second half of the nineteenth century. Divorce was moved from Parliament and church courts to a civil court in England by an act of 1857, though on terms that treated husbands and wives unequally. The Married Women's Property Acts of 1870 and 1882 allowed wives first to keep their own earnings and then to hold property in their own right. Similar reforms proceeded state by state in the United States across the same decades. These were victories for feminist campaigners, but they were also responses to a practical problem. The law had assumed a dependent wife whose husband was a reliable provider, and courts were full of cases where he was not.
+
+## The Shrinking Family
+
+One of the most important demographic changes of the period also reshaped the family from within. Beginning in France around the end of the eighteenth century and in Britain and much of northwestern Europe from the 1870s, families started having substantially fewer children. The decline began among the middle classes and spread downward. Its causes are still debated: falling infant mortality, the rising cost of children as schooling lengthened, changing aspirations, and deliberate control through abstinence, withdrawal, and gradually more available contraception.
+
+Public discussion of contraception was risky. In 1877 Annie Besant and Charles Bradlaugh were prosecuted in London for republishing an American pamphlet on birth control; the trial gave the pamphlet far more publicity than it would otherwise have had. Whatever the means, the result was that the typical family at the end of the nineteenth century was markedly smaller than at the start, and the smaller family made the breadwinner ideal more attainable. Fewer children meant fewer mouths, and also meant that a mother's years of intensive childrearing were shorter, opening space for other kinds of life later.
+
+## An Ideal That Outlived Its Moment
+
+The breadwinner model reached its widest practical reach, arguably, in the decades after the Second World War, when rising real wages in Western countries let many working-class men earn what Higgins had imagined. Welfare systems built in that period often assumed it, treating married women's entitlements as derived from their husbands' contributions. It was also in exactly that period that married women's paid employment began its long, sustained rise, and the model started to erode.
+
+Looked at from a distance, the breadwinner family was less a stable institution than a target that families aimed at, missed, adjusted, and aimed at again. It defined respectability and shaped policy for a century. But underneath it, in kitchens and back rooms, ran a constant improvised economy of lodgers, laundry, and piecework that kept households afloat, and that the ideal itself made almost invisible.
