@@ -1,0 +1,47 @@
+# Hox Genes and the Shared Toolkit of Animal Bodies
+
+Some of the strangest animals in any genetics laboratory are fruit flies with legs growing out of their heads. Where the antennae should be, two jointed, bristled legs project forward, fully formed, complete with the claws at the tip. The flies carry a mutation in a gene called *Antennapedia*, and the effect is not a malformation in the ordinary sense. The legs are good legs. They are simply in the wrong place, as if a cell in the developing head had received a mistaken instruction to build the structure that belongs on the thorax. Another famous mutant, produced by combining several mutations in a cluster called *bithorax*, has a second full pair of wings, because the segment that normally carries the small balancing organs called halteres has been told it is the segment in front of it.
+
+These flies were curiosities for a long time. They turned out to be windows into one of the most surprising discoveries of twentieth-century biology: that the genes which lay out the basic body plan of a fly are, in large measure, the same genes that lay out the body plan of a mouse, a fish, and a human.
+
+## Genes That Name Places
+
+The American geneticist Edward Lewis spent decades studying the bithorax mutants, working out that they affected a cluster of related genes, each responsible for giving a particular region of the fly's body its identity. A fly is built of segments, and each segment along the head-to-tail axis develops differently: some carry antennae or mouthparts, some legs, some wings or halteres, some nothing at all. Lewis found that the genes in the cluster acted like labels, telling each segment which kind it was. Knock one out, and a segment would develop as if it were its neighbor.
+
+He also noticed something peculiar. The order of the genes along the chromosome matched the order of the body regions they controlled. Genes at one end of the cluster acted in the front of the animal; genes at the other end acted toward the rear. This property, called colinearity, was unexpected. There was no obvious reason why the physical arrangement of genes on a chromosome should mirror the anatomy of the creature they build.
+
+Lewis shared a Nobel Prize in 1995 with Christiane Nüsslein-Volhard and Eric Wieschaus, whose large-scale screens of fruit fly mutants had identified many other genes controlling early development.
+
+## The Homeobox
+
+In the early 1980s, molecular biologists began cloning these genes, and in doing so they found that many of them shared a short stretch of nearly identical DNA, about 180 base pairs long. The stretch was named the homeobox, after the homeotic mutations, the ones that turn one body part into another, through which the genes had been discovered. The homeobox encodes a section of protein, the homeodomain, that folds into a shape able to bind DNA. The proteins made by these genes are transcription factors: they switch other genes on and off.
+
+That explained how a single gene could control the identity of a whole body region. A Hox protein does not build a leg or a wing directly. It sits at the top of a regulatory hierarchy, activating some genes and repressing others, which in turn regulate further genes, until the full program for building a particular structure is set in motion. Change the master switch, and the entire downstream program changes with it.
+
+The next discovery was more startling. When researchers searched the genomes of other animals for sequences resembling the fly homeobox, they found them almost everywhere they looked: in frogs, mice, humans, worms, and many others. Vertebrates turned out to have Hox genes arranged in clusters, and, remarkably, they also showed colinearity. In a mouse embryo, Hox genes at one end of a cluster are expressed toward the head, and those at the other end toward the tail, along the developing spine. The same family of genes, in the same order, was patterning the head-to-tail axis in animals whose last common ancestor lived more than half a billion years ago.
+
+## Four Clusters Instead of One
+
+Flies have one Hox cluster, split into two pieces. Mammals have four, named A through D, located on different chromosomes and containing around thirty-nine genes in total. The four clusters are the products of whole-genome duplications that occurred early in vertebrate history. Each cluster contains a subset of genes corresponding to the single ancestral set, and the copies have divided their labor and acquired new roles.
+
+Some of those new roles are in structures invertebrates do not have. Genes from the HoxA and HoxD clusters, for instance, are deployed in a second phase of activity in the developing limbs of tetrapods, where they help pattern the bones from shoulder to fingertips. The latest phase of this activity, toward the end of the limb, is involved in forming the digits. Comparisons between fish fins and tetrapod limbs have used the deployment of these genes to argue about how fingers and toes arose from the fin skeleton of ancestral fish.
+
+## Changing the Map
+
+If Hox genes specify regional identity along the body, then changes in where they are expressed should produce changes in body plan. That prediction has been borne out in several striking cases. Snakes have bodies with very many vertebrae, nearly all of them bearing ribs, and lack the clear distinction between neck, chest, and lower back found in most other vertebrates. Studies of python embryos found that Hox genes associated with thoracic, rib-bearing identity are expressed along nearly the entire length of the trunk, as though the chest had been extended almost to the tail. Changes in Hox regulation appear to be part of how the snake body plan evolved.
+
+Among arthropods, differences in Hox expression correlate with differences in which segments carry legs and which carry specialized feeding appendages. In crustaceans, the boundary of expression of particular Hox genes shifts between species in step with how many of the front thoracic limbs have been converted into maxillipeds, feeding limbs that help handle food. The same handful of genes, expressed in slightly different domains, produces different arrangements of the same basic parts.
+
+## The Toolkit and the Switches
+
+Hox genes were the first members of what came to be called the developmental toolkit: a relatively small set of genes, shared across animals, that control the construction of bodies. Others followed. A gene called *Pax6* is required for eye development in both flies and mammals. In a famous experiment from the laboratory of Walter Gehring, the mouse version of the gene was switched on in parts of a developing fly where eyes do not normally form, such as the legs and wings, and those tissues produced extra eyes. They were fly eyes, compound and faceted, because the downstream genes being activated were the fly's own. The mouse gene was acting as a generic signal meaning, roughly, make an eye here.
+
+The existence of a shared toolkit posed a puzzle. If all animals use largely the same developmental genes, where does the diversity of animal forms come from? The answer that emerged, championed by researchers such as Sean B. Carroll, emphasizes changes in gene regulation rather than in the genes themselves. Toolkit genes are typically controlled by multiple separate switch-like DNA sequences, called enhancers, each directing expression in a particular tissue or at a particular time. Mutations in one enhancer can change a gene's activity in one part of the body without disturbing its other roles, which would be impossible if the protein itself were altered.
+
+A clean example comes from the threespine stickleback, a small fish. Marine sticklebacks have a spiny pelvic girdle, which deters predatory fish. Many freshwater populations, which colonized lakes after the last ice age, have lost or greatly reduced it. The loss has been traced repeatedly to deletions of a particular enhancer of a toolkit gene called *Pitx1*, which switch off the gene's activity in the developing pelvis while leaving its activity elsewhere, including in the jaw and pituitary, untouched. A gene that the fish cannot do without has been silenced in just the one place where its product was no longer useful.
+
+## Why It Changed Evolutionary Biology
+
+Before these discoveries, many biologists assumed that very different animals would be built by largely different genes, and that comparing a fly's development to a mouse's would teach little. The discovery of Hox genes and the broader toolkit overturned that expectation and launched the field of evolutionary developmental biology, usually shortened to evo-devo. It connected the study of how embryos form with the study of how lineages change, a connection the modern synthesis had largely set aside.
+
+Evo-devo has also given a new explanation for why evolution so often seems to reuse and modify the same structures, rather than inventing from nothing. Animals share a genetic toolkit inherited from a common ancestor, and evolution works mostly by changing when and where those tools are used. The fly with legs on its head looks like a monster. It is really a demonstration that the instructions for a leg are a modular program waiting for a signal, and that changing the signal is all it takes to move a whole structure across the body. Over long stretches of time, subtler changes to the same kinds of signals have reshaped the entire animal kingdom.

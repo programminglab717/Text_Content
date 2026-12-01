@@ -1,0 +1,49 @@
+# Teotihuacan, the City Without a Name
+
+Stand at the southern end of the Avenue of the Dead and look north. The broad causeway runs straight for more than two kilometers, rising in a series of terraced steps, past the bulk of the Pyramid of the Sun on the right, toward the Pyramid of the Moon at the far end. Behind the Moon Pyramid rises a mountain, Cerro Gordo, and the pyramid's profile echoes the mountain's shape so closely that the effect can hardly be accidental. The whole composition looks as though it was designed to be seen from exactly this spot, and it probably was.
+
+The Aztecs, who came across the ruins many centuries after they were abandoned, named the place Teotihuacan, usually translated as "the place where the gods were made" or "where men became gods." They believed it was the site where the present sun and moon were created, when two gods threw themselves into a sacred fire. They named the avenue and the pyramids too. Nobody knows what the people who built them called their city, themselves, or their monuments, or even with certainty what language they spoke. One of the largest cities in the ancient world comes down to us under borrowed names.
+
+## A City from the Ground Up
+
+Teotihuacan lies in a side valley in the northeast of the Basin of Mexico, about fifty kilometers from Mexico City. Its rise began in the last centuries BCE, and it grew dramatically in the first centuries CE. Part of its early growth may have been driven by volcanic eruptions in the southern basin that devastated rival centers, notably Cuicuilco, sending refugees northward. Teotihuacan also controlled important sources of obsidian, the volcanic glass that was the essential cutting material of Mesoamerica, including the prized green obsidian from the Pachuca area.
+
+At its height, in roughly the middle of the first millennium CE, the city covered more than twenty square kilometers and housed a population that most estimates place in the tens of thousands, plausibly a hundred thousand or more. That would have made it one of the largest cities in the world at the time, comparable to the great urban centers of Eurasia.
+
+What is striking is how planned it was. Almost the entire city is aligned to a common orientation, tilted about fifteen and a half degrees east of true north. Streets, buildings, and even the course of a river, the San Juan, which was canalized to follow the grid, conform to it. Explanations for the particular angle have focused on astronomy, including alignments to sunset on particular dates and to certain stars, but whatever the reason, it was imposed across a whole city and maintained for centuries.
+
+## The Great Monuments
+
+The Pyramid of the Sun is the largest structure at Teotihuacan and one of the largest in the Americas. It was built in a few major stages, of rubble and earth faced with stone and originally covered with painted plaster. In 1971, a cave was discovered beneath it, a tunnel running toward the center of the structure and ending in a set of chambers. Whether the cave is natural or artificially enlarged has been debated, but its placement under the pyramid suggests that the monument was built over a place already considered sacred, perhaps associated with origins and emergence from the earth, a theme important in later Mesoamerican mythology.
+
+The Pyramid of the Moon, at the head of the avenue, was enlarged several times. Excavations within it uncovered a series of dedicatory burials containing sacrificed humans and animals, including eagles, jaguars, pumas, and wolves, some placed alive in the tombs, along with fine offerings of obsidian, greenstone, and shell. Among the human sacrificial victims were individuals whose bone chemistry suggests they came from outside the city.
+
+The third great monument is the Ciudadela, a vast enclosed plaza at the southern end of the main avenue, and within it the Temple of the Feathered Serpent. Its facades are decorated with carved heads of feathered serpents alternating with another headdress-like figure, sometimes interpreted as a war serpent or a crocodilian creature. During its construction, around two hundred people were sacrificed and buried in and around the temple, many of them young men with their hands tied behind their backs, some wearing necklaces of real or imitation human jaws. Many appear to have been dressed as warriors.
+
+In 2003, after heavy rain caused a sinkhole near the temple, archaeologists led by Sergio Gómez discovered a tunnel beneath it. Its excavation took years. The tunnel ran more than a hundred meters toward the center of the temple, and it held enormous quantities of offerings: greenstone figures, shells, pyrite mirrors, jaguar remains, rubber balls, and, at its end, traces of liquid mercury. The tunnel had been deliberately sealed in antiquity. Its builders seem to have intended it to represent a passage into the underworld, perhaps with the mercury evoking a reflective underground lake or river.
+
+## Living in Apartment Compounds
+
+Away from the great monuments, most people at Teotihuacan lived in a form of housing unusual for the ancient Americas: large, walled, single-story apartment compounds. Each compound was a rectangular block with a single main entrance and no windows to the street, containing a number of rooms grouped around small open patios that let in light and air and drained rainwater through underground channels. Each compound housed many people, perhaps several dozen to more than a hundred, probably organized by kinship, occupation, or both. Over two thousand such compounds have been identified.
+
+Many compounds had their own small temple platforms and murals on their walls. The murals of Teotihuacan are among its glories, painted in rich reds, greens, blues, and ochres. One of the most famous, at the compound now called Tepantitla, depicts a central goddess-like figure with a large headdress and, below, a lively scene of small human figures playing, swimming, dancing, and moving among plants and water. It was once interpreted as a depiction of the paradise of the rain god Tlaloc, but more recent readings center on a female deity often called the Great Goddess, associated with water, fertility, and perhaps the mountain behind the Moon Pyramid.
+
+## A City of Many Peoples
+
+Teotihuacan was cosmopolitan. On the western edge of the city, archaeologists have identified a neighborhood whose residents used pottery and tomb styles typical of the Oaxaca valley, the homeland of the Zapotec. They lived in Teotihuacan-style compounds but kept their own burial customs for centuries. On the eastern side was a district, sometimes called the Merchants' Barrio, with pottery from the Gulf Coast and the Maya lowlands and unusual round structures. Isotope studies of skeletons from across the city indicate that many residents were born elsewhere and moved there during their lives.
+
+The city's influence reached far beyond the Basin of Mexico. Its distinctive architectural profile, the talud-tablero, in which a sloping lower panel supports a rectangular, framed upper panel, appears at sites across Mesoamerica. Teotihuacan-style pottery, obsidian, and imagery spread widely.
+
+The most dramatic evidence of that reach comes from the Maya lowlands. Inscriptions at Tikal and other sites record the arrival in 378 CE of a figure named Siyaj K'ahk', on the same day that Tikal's ruling king died. Shortly after, a new king was installed at Tikal, the son of a ruler named in Maya texts by a glyph that epigraphers nicknamed Spearthrower Owl, who many scholars think was a lord of Teotihuacan. Images of the new king and his associates show Teotihuacan-style military dress. Whether this was a conquest, a coup supported from afar, or an alliance is debated, but it clearly marks a moment when Teotihuacan reshaped Maya politics.
+
+## Who Ruled?
+
+One puzzle has dominated discussion of Teotihuacan. Unlike the Maya, whose monuments celebrate named kings in detail, Teotihuacan art almost never depicts identifiable individual rulers. There are no known royal portraits, no hieroglyphic histories of kings. Signs and symbols that may represent a kind of writing appear in murals and on pottery, but nothing like a full historical text has been found. No undisputed royal tomb has been identified, though some suspect that one may lie within one of the great pyramids.
+
+Some scholars infer that the city may have been governed collectively, by a council of elite lineages or by a system that deliberately downplayed individual rulers, especially after an early phase in which more autocratic power is suggested by the Feathered Serpent Temple sacrifices. Others suspect a monarchy that simply expressed itself differently. The city's uniformity of housing and its common grid have been read as signs of a corporate ideology emphasizing the community over the individual, though such readings remain interpretive.
+
+## Fire and Abandonment
+
+Around the middle of the sixth century CE, the monumental center of Teotihuacan was burned. The fires concentrated on the temples and elite buildings along the Avenue of the Dead, and sculptures were smashed. Because the destruction targeted the political and religious heart of the city rather than residential areas, many archaeologists interpret it as an internal uprising rather than a foreign attack. The city's population declined sharply afterward, though people continued to live among the ruins on a much smaller scale.
+
+Centuries later, the Aztecs made pilgrimages to the site, collected objects from its ruins, and incorporated its imagery into their own sacred buildings in Tenochtitlan. They gave the place a name and a myth. The city's own story, written in whatever language its builders used, if they wrote it down at all, has not been found. What remains is the avenue, the pyramids, the mountain behind them, and the alignment that still holds the whole design together.

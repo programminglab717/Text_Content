@@ -1,0 +1,49 @@
+# Industrial Robots, from Unimate to Cobots
+
+The first industrial robot to go to work did not look much like the robots of fiction. It was a squat, heavy box with a long arm extending from it, more like a gun turret than a person, and its job was unglamorous and dangerous. At a General Motors plant in New Jersey in the early 1960s, it lifted hot metal parts out of a die casting machine and stacked them, over and over, in fumes and heat that made the job miserable for human workers. Its name was Unimate. It had no vision, no sense of touch, and no understanding of what it was doing. It simply repeated a sequence of motions stored in its memory, reliably and without complaint, around the clock. That modest beginning grew into an industry that now installs hundreds of thousands of robots a year and has transformed how cars, electronics, and countless other goods are built.
+
+## A Patent and a Partnership
+
+The idea came from George Devol, an inventor with a long list of patents on everything from automatic doors to recording systems. In the mid-1950s he filed a patent for what he called programmed article transfer: a mechanical arm that could be taught a series of movements and then repeat them automatically. The key word was programmed. Factories had long used automatic machinery, but it was hard automation, built for one specific task. Changing the task meant rebuilding the machine. Devol's arm could be retaught for a new job.
+
+Devol met Joseph Engelberger, an engineer with a lifelong enthusiasm for robots, at a cocktail party, according to the commonly told story, and the two founded Unimation, the first company devoted to building industrial robots. Engelberger became the field's great promoter, tireless in persuading skeptical manufacturers that robots could pay for themselves, and he is often called the father of robotics.
+
+The early Unimates stored their programs on a magnetic drum and used hydraulic actuators to move a heavy arm with considerable force. Programming was done by leading the arm through its motions or stepping it through positions, which the machine recorded and then played back. The first installations were in die casting and spot welding, tasks that were hot, dirty, dangerous, and repetitive, exactly the work for which a tireless machine without senses was best suited.
+
+## The Automobile Industry Takes Notice
+
+Adoption was slow at first. Robots were expensive, unfamiliar, and limited, and many manufacturers saw no reason to replace workers who could adapt to changing conditions with machines that could not. But the automobile industry, with its high volumes, standardized products, and large number of repetitive operations, proved an ideal market.
+
+Spot welding became the defining application. A car body is held together by thousands of spot welds, in which two sheets of metal are squeezed between copper electrodes and fused by a pulse of electric current. The welding guns are heavy, the positions awkward, and the work relentlessly repetitive. By the end of the 1960s, General Motors had installed a line of Unimates for spot welding car bodies, and the results attracted attention across the industry. Robots welded more consistently than human workers, did not tire at the end of a shift, and freed people from an exhausting job.
+
+In Japan, Kawasaki obtained a license to build Unimate robots in the late 1960s, and Japanese manufacturers embraced robotics with particular energy. Labor shortages during Japan's rapid postwar growth, combined with a strong emphasis on quality and process improvement, made automation attractive, and by the 1980s Japan had more industrial robots in operation than any other nation. Japanese companies such as FANUC, Yaskawa, and Kawasaki became major robot makers in their own right.
+
+## Electric Arms and Better Brains
+
+The early hydraulic robots were powerful but messy, prone to leaks, and limited in precision. The next generation moved to electric motors and gained much more capable control systems.
+
+At Stanford University in the late 1960s, Victor Scheinman designed an electrically driven arm that could be controlled by a computer, known as the Stanford Arm. He later developed a design that became the PUMA, the Programmable Universal Machine for Assembly, produced by Unimation with support from General Motors. The PUMA was smaller, lighter, and more precise than the old hydraulic machines, designed for assembly tasks rather than heavy lifting, and it became a standard robot in research labs as well as factories.
+
+In Europe, the Swedish company ASEA introduced an all-electric industrial robot controlled by a microprocessor in the mid-1970s, an important step toward the robots in use today. The German company KUKA, which had built welding equipment, developed its own robots in the same period. ASEA later merged into ABB, which became one of the largest robot makers in the world.
+
+A different design came from Japan around 1980, when Hiroshi Makino at Yamanashi University developed the SCARA robot, short for Selective Compliance Assembly Robot Arm. Its arm moves in a horizontal plane through two parallel rotary joints, with a vertical axis at the end. The arm is stiff vertically, so it can press parts into place, but slightly compliant horizontally, which helps it slide pegs into holes despite small misalignments. SCARA robots proved ideal for fast pick-and-place and assembly of electronics and small products, and they remain widely used.
+
+## What Robots Do Well, and Badly
+
+For several decades, industrial robots excelled at a particular kind of task: highly repetitive, precisely defined, in a structured environment where parts arrive in known positions and orientations. Welding, painting, material handling, machine tending, palletizing, and the assembly of standardized parts all fit that description. Painting robots, for instance, apply coatings more evenly than people and spare workers prolonged exposure to solvents. Robots load and unload machine tools, transfer parts between presses, and stack boxes onto pallets at the end of packaging lines.
+
+Their limitations were just as clear. Most could not see, so parts had to be presented to them precisely, in carefully engineered fixtures and feeders. They had no sense of touch, so a misaligned part might be crushed or jammed. They were dangerous, since a large arm moving fast can strike with lethal force, so they had to be enclosed in cages, with interlocked gates that stopped them when anyone entered. And programming them was laborious, requiring specialists to teach each position and test each sequence.
+
+In the 1980s, some companies pursued ambitious visions of factories run almost entirely by robots. General Motors invested enormous sums in automation during that decade with disappointing results in some plants, where complex robotic systems broke down, struggled with variation, and proved less productive than hoped. The lesson that emerged, repeatedly, was that robots work best when they are matched to well-understood processes, and that automating a poorly organized process mostly automates its problems.
+
+## Sensing and Cooperation
+
+Over the following decades, robots gained senses. Machine vision systems allowed robots to locate parts that were not precisely positioned, reducing the need for expensive fixtures. Force and torque sensors gave them a kind of touch, allowing them to feel when a part was seated or to follow a surface while grinding or polishing. Improved software made it possible to plan paths offline, in simulation, rather than teaching every point by hand on the factory floor.
+
+A distinct category emerged in the 2000s and 2010s: collaborative robots, often called cobots. Designed to work alongside people rather than behind cages, cobots are typically lighter and slower than conventional industrial arms, and built to detect contact and stop or limit the force they exert. Many can be programmed by simply moving the arm by hand through the desired motions. The Danish company Universal Robots was an early commercial success in this area, and Rethink Robotics in the United States drew wide attention with its two-armed Baxter robot, which had an animated face on a screen to signal its intentions, though the company itself did not survive. Cobots opened automation to smaller manufacturers who lacked the space, budget, or expertise for traditional robotic cells, and to tasks where a person and a robot could share the work.
+
+## Looking Back
+
+Looking back over six decades, the story of industrial robots is less about machines replacing people wholesale than about a steady shifting of which tasks are done by whom. Robots took over the hot, heavy, hazardous, and monotonous jobs first, and they did those jobs very well. Human workers moved toward tasks requiring judgment, dexterity, and adaptation, as well as toward setting up, programming, and maintaining the robots themselves. The balance has not been painless; automation has eliminated many manufacturing jobs, and the communities that depended on them have often borne real costs.
+
+Robots remain, in many ways, specialists. A modern car body shop can be filled with hundreds of welding robots moving in precise choreography, with few people in sight, yet the final assembly of the same car, with its flexible hoses, wiring harnesses, and trim that must be coaxed into place, still relies heavily on human hands. The frontier of industrial robotics today lies in exactly those tasks that defeated the old Unimate: handling soft and variable objects, adapting to uncertainty, and working safely in close quarters with people. Progress there has been real but gradual, which is perhaps the most consistent pattern in the field's history. The robot that lifted castings out of a die in New Jersey did one simple thing extraordinarily well, and most of its successors have succeeded in the same way.
