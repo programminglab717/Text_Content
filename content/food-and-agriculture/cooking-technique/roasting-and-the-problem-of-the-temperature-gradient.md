@@ -1,0 +1,45 @@
+# Roasting and the Problem of the Temperature Gradient
+
+Cut a thick roast of beef in half straight out of the oven and you can read its whole history in cross-section. At the outside there is a dark, crusted rim. Beneath it lies a band of gray, cooked through and firm. Then the color shifts by degrees through tan and pink until, at the very center, there is a disc of rosy red. Each of those rings is a record of a different temperature, and the width of the gray band is, in a sense, a measure of how much meat was overcooked to get the center right. Nearly every decision a cook makes in roasting, from oven temperature to resting time, is really an attempt to control that gradient. Looking at roasting this way turns a set of contradictory-seeming rules into a single, coherent problem.
+
+## What Roasting Means Now
+
+Historically, roasting meant cooking meat in front of an open fire, usually turning on a spit, so that radiant heat struck one side while the other cooled and the meat basted itself in its own rendering fat. Large English and French households employed people, and in Britain even specially bred dogs running in wheels, to keep the spit turning. What most people now call roasting, cooking in the enclosed hot air of an oven, would once have been called baking, and some cooks of the spit-roasting era considered it an inferior method because the meat sat in its own steam. Modern ovens, which vent moisture and circulate air, have largely erased that distinction, and roasting today simply means cooking food, usually uncovered, in dry heat surrounding it.
+
+That dry heat moves into food in two broad ways. The air and the oven walls transfer heat to the surface by convection and radiation. From the surface, heat travels inward by conduction, molecule to molecule, through the meat itself. Conduction through meat is slow. Meat is mostly water and protein, neither of which carries heat efficiently, so the center of a large roast lags far behind its surface, and the outside is necessarily hotter than the inside throughout cooking. This lag is the source of the gradient.
+
+## Hot Ovens and Cool Ovens
+
+Imagine two identical roasts, one cooked in a very hot oven and the other in a low one, each removed when its center reaches the same temperature. In the hot oven, the surface heats rapidly, browning beautifully, while the center lags far behind. By the time the center reaches the target, the outer layers have spent a long time far above it. The result has a well-developed crust but a thick band of overcooked meat between crust and center.
+
+In the low oven, everything happens more slowly, and heat has time to even out as it moves inward. The difference in temperature between surface and center remains small throughout cooking. When the center reaches the target, the outer layers are only a little hotter. The result is pink nearly from edge to edge, but the surface, never having gotten very hot or very dry, may be pale and soft, lacking the browned flavor that many people consider the point of a roast.
+
+So the two goals of roasting, a deeply browned exterior and an evenly cooked interior, pull in opposite directions. High heat favors the first, low heat the second. Traditional recipes often split the difference with a moderate oven, producing a moderate crust and a moderate gray band. More deliberate techniques separate the two goals in time.
+
+## Sear First or Sear Last
+
+One classic approach is to start the roast at a very high temperature to brown the outside, then reduce the heat for the remainder of cooking. The opposite approach, known as the reverse sear, has become popular in recent years. The roast is first cooked in a low oven until its center approaches the desired temperature, then finished with a blast of very high heat, either by turning the oven up sharply or by searing it in a hot pan. Because the meat is already warm throughout and its surface has dried during the long, slow phase, it browns quickly, and the high heat has little time to penetrate. Many cooks find that the reverse sear produces a thinner gray band than searing first, since the intense heat is applied for a shorter time at the end.
+
+Whichever order is chosen, drying the surface beforehand helps. Salting the roast generously and leaving it uncovered in the refrigerator for a day or more seasons the meat more deeply and dries the exterior so that it browns faster and more evenly. The longer the interval, the drier and better the crust tends to be.
+
+## Carryover and Rest
+
+When a roast comes out of the oven, it continues cooking. Its outer layers are hotter than its center, and heat keeps flowing inward from them for some time, raising the core temperature after the meat has left the oven. This is called carryover cooking. The bigger the roast and the hotter the oven it came from, the greater the effect, since a steeper gradient holds more stored heat in the outer layers. A large roast from a hot oven can rise noticeably in the center as it sits; a small one cooked gently barely moves. Cooks who understand this pull their roasts out before the center reaches its final target and let carryover finish the job.
+
+The rest after roasting is often explained as allowing juices to redistribute, so they do not run out when the meat is cut. The reasoning is debated. Some cooks and food writers have found that resting reduces the amount of liquid lost on the cutting board, perhaps because as the meat cools slightly, its juices thicken and its proteins relax enough to hold them more effectively. Others argue the effect is smaller than commonly claimed, and that much of the benefit of resting is simply that carryover evens out the temperature gradient. Either way, a short rest for a steak and a longer one for a large roast does no harm, provided the meat is kept warm, and it lets the cook make gravy in the meantime.
+
+## The Thermometer Changes Everything
+
+For most of history, cooks judged doneness by time, by touch, by the color of the juices when the meat was pierced, or by experience. These methods can work well in skilled hands, but they are unreliable, because roasts vary enormously in shape, size, fat content, and starting temperature. A roast taken straight from the refrigerator behaves very differently from one that has sat out for an hour. A long, thin cut cooks much faster than a thick, round one of the same weight, since heat travels a shorter distance to reach its center.
+
+An instant-read thermometer resolves all of this. Inserted into the thickest part of the meat, away from bone, it reports the internal temperature directly, and a cook who knows the target for the desired doneness can pull the roast at exactly the right moment, adjusted for carryover. Leave-in probe thermometers that report continuously from inside the oven make the process even easier. It is hard to think of a cheaper tool that improves results so dramatically.
+
+## Vegetables, Birds, and Other Shapes
+
+The same principles apply beyond large cuts of beef. Roasting vegetables at high heat browns their surfaces and concentrates their sugars, while their small size means the gradient problem barely exists; the main concerns are cutting pieces evenly so they cook at the same rate and spreading them out so they roast rather than steam. Crowded on a sheet pan, vegetables release moisture that cannot escape quickly enough, and they turn soft and pale instead of crisp and caramelized.
+
+Poultry presents a different challenge, because a whole bird is not one piece of meat but several with different needs. The breast is lean and dries out when overcooked, while the legs and thighs, full of connective tissue, benefit from higher temperatures. Roasting the bird whole means one part is usually either underdone or overdone. Cooks work around this by spatchcocking the bird, removing its backbone and flattening it so the legs are more exposed to heat and the whole bird cooks more evenly; by roasting it breast-side down for part of the time; or by covering the breast with foil to slow it. Brining or dry-salting poultry ahead of time helps the lean breast retain moisture.
+
+Pork, lamb, and other meats follow the same logic, adjusted for their own fat, connective tissue, and preferred doneness. A fatty pork shoulder, roasted slowly for hours, becomes something closer to a braise in texture as its collagen breaks down, which shows that the line between roasting and other methods is not always clear. Large, tough cuts behave differently from tender ones under any dry heat, and the temperature gradient is only one of the forces at work.
+
+Roasting has an image of simplicity: put the meat in, take it out, carve it. In practice it is a negotiation between surface and center, between browning and tenderness, and the gray band in the middle of an overcooked roast is the visible cost of losing that negotiation. A cook who thinks in gradients rather than in recipe times can make a better roast with the same oven, and can usually explain why the last one went wrong.
