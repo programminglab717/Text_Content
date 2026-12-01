@@ -26,6 +26,8 @@ But abstraction hides costs. When a single line of code might trigger a memory a
 
 Languages with garbage collection and dynamic dispatch take a different view, accepting some unpredictability in exchange for simplicity. Their users mostly accept that they cannot always say exactly what the machine will do on a given line, trusting that the runtime will do something reasonable.
 
+Error handling shows the same tension in miniature. Exceptions, used by Java, Python, C++, and many others, let a function signal failure without cluttering every intermediate caller with checks; the error travels up the stack until something catches it. This keeps the normal path clean, but it means any line might quietly transfer control elsewhere, and a reader cannot tell from looking which calls can fail. Java tried to make some exceptions visible by requiring methods to declare them, and many programmers came to resent the ceremony. Go went the other way, returning errors as ordinary values that callers must inspect explicitly, which makes failure paths obvious at the cost of repetitive checking code. Rust returns errors as values too, but wraps them in a type the compiler insists be handled, with a terse operator for passing them upward. Each design picks a different balance between visibility and convenience, and none has persuaded everyone.
+
 ## Small Versus Large
 
 A small language can be learned completely. Scheme's core can be described in a few dozen pages; the essentials of Lua fit in a brief manual; the original definition of C fit in a slim book. A small language tends to be consistent, because there are fewer features to interact badly, and easier to implement, which helps it spread to new platforms.
