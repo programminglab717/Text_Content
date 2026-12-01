@@ -14,6 +14,14 @@ In northern Eurasia, woolly mammoths and woolly rhinoceroses, cave bears, cave l
 
 Africa stands out as the continent that kept most of its large animals. Elephants, rhinos, hippos, giraffes, and great herds of grazers still occupy its savannas, though with fewer species than once existed. Southern Asia also retained more of its large mammals than the Americas or Australia.
 
+## Bodies in the Ice
+
+Part of what makes these animals vivid is that some of them are known not just from bones. In the permafrost of Siberia and Alaska, carcasses of mammoths, woolly rhinos, horses, bison, and cave lion cubs have been found with skin, hair, and internal organs intact, freeze-dried by tens of thousands of years in frozen ground. One of the best preserved, a baby mammoth found by a reindeer herder on the Yamal Peninsula in 2007 and nicknamed Lyuba, still had milk in her stomach and traces of her mother's dung in her gut, which young elephants eat to acquire the microbes needed to digest plants. Such finds have revealed details that bones alone never could: the woolly mammoth's dense undercoat and long guard hairs, its small ears and short tail, which reduced heat loss, and a flap of skin that covered the anus against the cold.
+
+Permafrost thaw, driven by present-day warming, has increased the rate at which such remains come to light, and a substantial trade in mammoth ivory now operates in Siberia, with tusk hunters washing out riverbanks to find it. Some of the ivory reaches scientists. Much of it goes to carvers.
+
+These remains also make precise dating possible. Radiocarbon dating works well for material up to roughly fifty thousand years old, which covers much of the period in question. With enough dated bones, teeth, and hair, researchers can map when each species disappeared from each region. Those maps are central to the argument, because the two leading explanations predict different patterns in time and space.
+
 ## The Case for Climate
 
 The last glacial period was not a stable cold state. It was marked by abrupt swings in temperature, and its end brought rapid warming, rising seas, and wholesale reorganization of vegetation. Across much of northern Eurasia and Alaska, the glacial landscape was dominated by what some ecologists call the mammoth steppe, a vast, cold, dry grassland rich in grasses and herbs that could feed large herds of grazing animals. As the climate warmed and grew wetter, that grassland broke up and was replaced by forest, wetland, and mossy tundra, habitats much less productive for large grazers.
