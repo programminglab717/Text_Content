@@ -1,0 +1,51 @@
+# When Did People Learn to Control Fire?
+
+A campfire leaves surprisingly little behind. Within a few years the ash blows away or washes into the soil, the charcoal fragments break up, and the reddened earth beneath fades into the general brown of a sediment layer. Over hundreds of thousands of years, almost every fire that ever burned on the open landscape vanishes. This is the basic problem facing anyone who tries to answer one of the oldest questions in human prehistory: when did our ancestors start using fire, and when did they learn to make it at will?
+
+Those turn out to be two different questions, and both have a third lurking behind them, which is whether fire use was habitual and everyday or occasional and opportunistic. The evidence for each is different, and the answers are, in an honest summary, uncertain.
+
+## Telling a Hearth From a Wildfire
+
+Fire is a natural phenomenon. Lightning strikes set grasslands and forests alight constantly, and the African savannas where early hominins lived burn regularly. So the presence of burnt material at an archaeological site does not by itself mean people controlled a fire. Animal bones can be scorched by a bushfire sweeping over a carcass. Tree stumps burn down into their roots and bake the soil, producing patches of reddened earth that look a lot like the base of a hearth.
+
+Archaeologists look for patterns that natural fire does not easily produce. Burnt bone and burnt stone tools concentrated in a small area, rather than scattered across a landscape. Temperatures characteristic of a sustained small fire rather than a quick grass blaze. Ash and charcoal in a cave deep enough that lightning could not have reached. Repeated burning in the same spot through successive layers. Stones arranged around a burned area.
+
+The analytical tools have become much sharper over the past few decades. Micromorphology involves taking intact blocks of sediment, hardening them with resin, and cutting them into slices thin enough to examine under a microscope, so that the fine layering of ash, charcoal, and burnt bone can be seen in place. Infrared spectroscopy can detect changes in the mineral structure of bone and clay that occur at particular temperatures. Flint that has been heated in a fire can be dated directly by thermoluminescence, which measures the radiation dose accumulated since the heating event reset its internal clock. Each of these can distinguish, in favorable cases, a camp hearth from an accident.
+
+## The Early Claims
+
+The oldest proposed evidence comes from East Africa, from sites around Lake Turkana in Kenya and at Chesowanja, where patches of baked sediment and burnt stone have been dated to around one and a half million years ago. These have always been controversial. The reddening could have resulted from natural fires, and the open-air settings make it difficult to exclude them.
+
+A stronger case comes from Wonderwerk Cave in South Africa, where researchers working inside the cave, far from the entrance, found microscopic fragments of burnt bone and ashed plant remains in layers associated with Acheulean tools, dated to about a million years ago. The deep cave setting makes a wildfire explanation less likely, and the burning seems to have occurred where it was found rather than being washed in. Still, it is a microscopic signal, not a visible hearth, and it is hard to tell from it whether the fire was tended for long or how often.
+
+At Gesher Benot Ya'aqov, on the shore of an ancient lake in the Jordan Valley of Israel, waterlogged deposits dated to around 780,000 years ago preserved burnt seeds, wood, and flint. The burnt flint fragments are not spread randomly through the site but clustered in particular spots, which the excavators interpreted as the locations of hearths that were used repeatedly. Many specialists regard this as one of the more convincing early cases.
+
+## The Puzzle of the Missing Middle
+
+If people had fire a million years ago, one might expect fire evidence to become steadily more common afterward. It does not, at least not straightforwardly. Many sites from the following several hundred thousand years, including well-excavated caves in Europe, show little or no trace of burning. Some researchers have argued from this that early fire use was sporadic, that hominins captured fire from natural sources when they could and lost it when they could not, and that habitual control came later.
+
+A widely discussed review of European evidence concluded that regular, everyday fire use there becomes clearly visible only from roughly four hundred thousand years ago, and that hominins had colonized cold northern latitudes earlier without leaving obvious signs of fire. That would mean people survived European winters for a long time without dependable fire, which strikes many readers as hard to believe, but which the record seems to support for some periods.
+
+After that threshold, hearths become common. At Qesem Cave in Israel, a large hearth used repeatedly, with burnt bone and heated flint around it, has been dated to roughly three hundred thousand years ago. Neanderthal sites across Europe and the Near East frequently contain stacked hearths, ash lenses, and burnt bone. Neanderthals also produced birch-bark tar, an adhesive used to haft stone tools, which requires heating bark under controlled conditions with limited oxygen. Whatever the debates about earlier periods, by the time of the Neanderthals fire was central to life.
+
+## Using Fire Versus Making It
+
+Here the question splits. Being able to maintain a fire, carry embers from place to place, and feed it for weeks is one thing. Being able to start one from nothing whenever you want is another. Groups that could only capture and carry fire would be vulnerable to losing it, and the record of their fire use might flicker on and off with circumstances.
+
+Fire-making leaves even less evidence than fire. Friction methods such as the hand drill use wood, which almost never survives. Percussion methods strike a piece of iron pyrite or marcasite against flint to produce sparks, and these can leave traces. Experimental studies have identified characteristic wear on flint tools from repeated striking against pyrite, and a team examining Neanderthal bifaces from several French sites reported that kind of wear on a number of them, suggesting that at least some Neanderthals carried dedicated fire-making strikers. Blocks of manganese dioxide found at Neanderthal sites, once assumed to be pigment for decoration, have been proposed as fire-starting aids, since powdered manganese dioxide lowers the temperature at which wood ignites.
+
+Against these indications, some researchers point out that at certain French Neanderthal sites, fire evidence is abundant during warmer climatic phases and scarce during colder ones, exactly when you would expect people to need it most. One explanation is that natural fires, and therefore opportunities to capture fire, were rarer in cold, sparsely wooded landscapes, which would make sense only if these groups could not reliably make their own. Others respond that changes in site use, fuel availability, or preservation could explain the same pattern. The debate continues and is a good example of how the same evidence supports competing stories.
+
+## Why It Matters So Much
+
+The stakes of this question are high because fire touches nearly every aspect of human life. Fire provides warmth, opening up colder regions. It provides light, extending the active day into the evening and making the evening a time of gathering. It deters predators. It hardens wooden spear points and alters the flaking properties of some stones, and heat treatment of silcrete and flint to improve their knapping quality is well documented at southern African sites from tens of thousands of years ago.
+
+Above all, fire allows cooking. The primatologist Richard Wrangham has argued that cooking was so transformative that it shaped human biology. Cooked food is softer and yields more usable energy than raw food, because heat breaks down starches and proteins and kills pathogens. On this view, the smaller teeth, smaller guts, and larger brains seen in Homo erectus around 1.8 million years ago reflect a cooked diet. The difficulty is that the archaeological evidence for fire at that early date is thin, much thinner than the hypothesis would seem to require. Supporters argue that early fire is simply hard to detect; critics argue that the anatomical changes might have other causes, such as more meat and better food processing with stone tools. It remains an open question where biology and archaeology have not yet met.
+
+There is also a social dimension that is harder to measure but easy to imagine. A hearth is a place. People sit around it facing one another, in the dark, while food cooks. Anthropologists who have recorded conversation among living hunter-gatherer groups have noted that daytime talk tends toward practical matters while firelight talk drifts toward stories, gossip, and the shared knowledge that holds a community together. Whether that pattern extends back hundreds of thousands of years is speculation. But the hearth as a center of social life is visible in the spatial layout of many Paleolithic sites, where tools, food waste, and activities cluster around burnt areas.
+
+## What a Careful Answer Looks Like
+
+Pulled together, the evidence supports something like this. Hominins were probably exploiting fire in some way by around a million years ago in Africa, and possibly earlier. Fire use appears in the Near East by at least the late Lower Paleolithic. Regular, habitual use with hearths becomes widespread across western Eurasia from around four hundred thousand years ago. By the time of the Neanderthals and early modern humans, fire was used routinely for warmth, cooking, tool production, and adhesives. Whether and when people could reliably make fire on demand is less clear, though there are suggestive signs for Neanderthals.
+
+That is less tidy than a single date. It is also more interesting, because it suggests that the relationship between humans and fire was not a single discovery but a long, uneven negotiation stretched over most of the history of our genus.

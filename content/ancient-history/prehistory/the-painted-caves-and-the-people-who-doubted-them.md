@@ -1,0 +1,53 @@
+# The Painted Caves and the People Who Doubted Them
+
+In 1879 a Spanish landowner named Marcelino Sanz de Sautuola was digging in the floor of a cave on his estate at Altamira, in Cantabria, looking for flints and bones. His young daughter María had wandered further into a low chamber with a lamp. She looked up and saw animals on the ceiling: bison, painted in red and black, curled and standing, some of them shaped around the natural bulges of the rock so that the bumps became shoulders and haunches. The story has been told so often that it has the polish of legend, but the essentials are not disputed. A child noticed what an adult with his eyes on the ground had missed.
+
+What followed was not celebration. It was more than twenty years of disbelief.
+
+## A Discovery Too Good to Be True
+
+Sautuola published a short account in 1880 arguing that the paintings were ancient, made by the same people who left the stone tools and animal bones in the cave floor. The leading prehistorians of the day, most of them French, were unconvinced. Some suspected forgery. Sautuola had a painter staying at his house around the time, which did not help. Others simply could not accept that the people of the Ice Age, whom they imagined as rude savages, had produced paintings of such confidence and naturalism. The colors looked too fresh. There was no smoke blackening from torches on the ceiling. The whole thing seemed implausible.
+
+Part of the resistance was methodological and not unreasonable. Nobody had yet established that Paleolithic people painted anything at all, and extraordinary claims deserved scrutiny. But part of it was a picture of the human past in which art came late, after farming and civilization, and in which hunters at the edge of the glaciers could not have had the leisure or sensibility for it. Sautuola died in 1888 with his claim still widely rejected.
+
+The tide turned in the 1890s and early 1900s as similar painted and engraved caves were found in southwestern France, at sites such as La Mouthe, Les Combarelles, and Font-de-Gaume. At La Mouthe, engravings were found partly covered by intact archaeological deposits containing Paleolithic tools, which meant the images had to be at least as old as the layers sealing them. Once multiple caves showed the same kinds of animals in the same styles, the forgery hypothesis collapsed. In 1902 the French prehistorian Émile Cartailhac, one of the most prominent skeptics, published an article whose title amounted to a skeptic's confession of error. He visited Altamira and made his peace with the evidence. It was a public reversal of a kind scholarship does not always manage.
+
+## Lascaux and the Problem of Visitors
+
+The most famous painted cave was found by accident in September 1940, when a group of teenagers near Montignac in the Dordogne followed up a hole in the ground near a fallen tree. Inside they found Lascaux: a set of chambers and passages crowded with horses, aurochs, stags, ibex, and a few stranger creatures, painted and engraved over the walls and ceiling. The great aurochs in the so-called Hall of the Bulls are several meters long. In a deep shaft lies one of the rare narrative-seeming scenes in Paleolithic art: a disemboweled bison, a stick-like man with a bird-like head apparently falling backward, and a bird on a pole.
+
+Lascaux opened to the public after the war and drew huge crowds. It was a disaster for the cave. The breath and body heat of thousands of visitors a day, together with lighting and altered ventilation, changed the humidity and carbon dioxide levels inside. Green algae began growing on the walls, and white mineral deposits started forming. The cave was closed to the public in 1963. Since then it has been fought over by microbes of various kinds, despite careful management, and access is restricted to a small number of specialists. Visitors now see meticulous replicas built nearby, the first of which opened in the 1980s and later versions of which reproduce the entire cave.
+
+Altamira went through a similar cycle, opening, closing, briefly reopening to tiny numbers. The lesson has shaped how newer discoveries are handled.
+
+## Chauvet and the Collapse of a Neat Sequence
+
+In December 1994 three cavers, Jean-Marie Chauvet, Eliette Brunel, and Christian Hillaire, felt a draft from a pile of rubble in a cliff in the Ardèche gorge, cleared it, and lowered themselves into a cave sealed for millennia by a rockfall. They found the floor scattered with cave bear bones and skulls, bear hollows scraped into the clay, and on the walls some of the most accomplished paintings yet known: lions hunting in groups, woolly rhinoceroses with exaggerated horns, horses drawn with shading that suggested volume, and a panel of overlapping animal heads that seem to move as a light passes over them.
+
+Because the discoverers acted quickly and the authorities sealed the cave, its floor remains largely untrodden, preserving footprints, torch marks, and charcoal on the ground. Radiocarbon dating of charcoal pigment and torch smudges placed the earliest paintings in the region of thirty-five thousand years ago or more, with a second phase of activity several thousand years later.
+
+That date caused real intellectual trouble. Twentieth-century scholars, especially the French priest and prehistorian Henri Breuil and later André Leroi-Gourhan, had built schemes in which cave art developed from crude beginnings to the sophistication of Lascaux and the late Magdalenian, which flourished perhaps seventeen to twelve thousand years ago. Chauvet showed that highly skilled painting, using shading, perspective tricks, and careful preparation of the wall surface, was present at the very beginning of the European record. There was no slow progress from scribbles to masterpieces. Whatever changes occurred over the following twenty thousand years were changes of style and subject, not of basic capacity.
+
+## Beyond Europe
+
+For a long time cave art was treated as a European phenomenon, which said more about where archaeologists were looking than about the past. In the last couple of decades, dating work on limestone caves in Sulawesi, in Indonesia, has shown that people there were stenciling their hands and painting animals, including the warty pigs native to the island, at least as early as anything in Europe, and in some cases apparently earlier. Hand stencils, made by blowing pigment over a hand pressed to the wall, are found from Spain to Borneo to Australia and Patagonia, a gesture that seems to have occurred to people everywhere.
+
+Dating cave art is difficult. Radiocarbon works only on organic pigment such as charcoal. Mineral pigments like red ochre and black manganese oxide contain no carbon. One workaround is uranium-series dating of the thin crusts of calcite that sometimes form over paintings; because the crust formed after the paint, its age gives a minimum age for the image. This method lies behind several of the oldest claimed dates, including some from Spanish caves that, if correct, would push certain red markings back before modern humans reached western Europe and so attribute them to Neanderthals. Those claims are contested, with critics arguing that the method can overestimate ages when uranium leaches out of the crust. The argument is not settled, but it has made people take seriously the possibility that marking cave walls was not unique to our species.
+
+## How They Did It
+
+Understanding the practical side of cave painting has made the images less mysterious and more impressive. Artists ground red and yellow ochres, iron oxides, black manganese minerals, and charcoal into powders, sometimes mixing in extenders such as clay, feldspar, or crushed bone, and applied them with fingers, pads of fur or moss, chewed-stick brushes, or by blowing them through a tube or straight from the mouth. Engraving was done with flint points. In places the natural relief of the rock was clearly chosen and incorporated into the figure.
+
+Light came from torches of resinous wood and from stone lamps burning animal fat with a wick of plant material; several such lamps, some carefully shaped, have been found in French caves. A fat lamp gives a small, flickering, low light, and many researchers have noted how figures seem to shift and move when seen by such a flame. At Lascaux, sockets cut into the walls of one passage suggest the remains of scaffolding that let painters reach the upper walls and ceiling.
+
+The caves were not all the same kind of place. Some painted areas are near entrances, in daylight. Others lie deep in the mountain, reached only by crawling through tight passages. At Rouffignac, finger flutings in the soft clay of the ceiling include some made by small children, apparently lifted up by adults. Footprints in several caves include those of children and adolescents. Whatever went on in these places, it was not restricted to a few specialists.
+
+## The Question of Meaning
+
+What the paintings meant is the question everyone wants answered and nobody can answer with confidence. Breuil favored hunting magic: painting an animal to gain power over it and ensure success in the hunt. The difficulty is that the animals painted are often not the ones most commonly eaten. At several sites reindeer dominate the food bones while horses and bison dominate the walls.
+
+Leroi-Gourhan proposed a structural reading, in which the caves were organized according to a system of paired opposites, horses associated with one principle and bison with another, placed in predictable parts of the cave. His statistical approach was influential but has not held up well as more caves have been recorded and his categories have proved slippery.
+
+The South African archaeologist David Lewis-Williams argued that some images, especially the abstract geometric signs that accompany the animals, reflect altered states of consciousness and shamanic practice, drawing on comparisons with the rock art of San communities in southern Africa, where ethnographic records link paintings to trance. The idea is attractive and widely discussed, and also widely criticized as being difficult to test against the European evidence.
+
+It is entirely possible that the images meant different things in different caves and different millennia, across a span longer than the whole of recorded history. What is clear is that the people who made them chose where they worked with care, came back to the same walls generation after generation, and painted with skill that needed long practice. The skeptics of the 1880s were wrong about what Ice Age people could do. The more interesting mistake was assuming they already knew who those people were.
