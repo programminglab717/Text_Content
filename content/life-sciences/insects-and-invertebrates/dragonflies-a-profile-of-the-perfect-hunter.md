@@ -1,0 +1,45 @@
+# Dragonflies: A Profile of the Perfect Hunter
+
+On a hot afternoon by a farm pond, a large dragonfly patrols a stretch of the bank, flying the same loop again and again. It is a few centimeters long, blue-gray, with a black-tipped abdomen, and it moves with a curious mixture of patience and violence: long stretches of steady gliding, then a sudden swerve, a quick climb, and a return to the patrol with something small and winged now clamped in its legs. It eats on the wing, discarding the prey's wings, which drift down to the water. Another male of the same species approaches, and the two clash in a rattle of wings and spiral upward before the intruder retreats.
+
+Dragonflies are among the oldest flying insects and among the most effective predators of any kind. They have been perfecting their particular style of aerial hunting for longer than there have been flowers, and the more closely they have been studied, the more sophisticated that style has turned out to be.
+
+## A Very Old Design
+
+Dragonflies and their slender relatives the damselflies together form the order Odonata, meaning "toothed ones," a reference to their serrated jaws. They are easy to tell apart at rest: dragonflies hold their wings out flat to the sides, while most damselflies fold them together over the back. Dragonflies are generally stouter and stronger fliers, and their eyes usually meet or nearly meet on top of the head, while damselflies have eyes set well apart like a hammerhead.
+
+The lineage is ancient. In the Carboniferous and Permian periods, long before the dinosaurs, there were insects called griffinflies that resembled dragonflies on a giant scale, with wingspans in some species approaching that of a crow. They were not dragonflies in the strict sense but close relatives, and they were among the largest insects ever to live. One explanation for their size points to the higher concentration of oxygen in the atmosphere at the time, which would have made it easier for large insects, which breathe through a passive system of tubes rather than lungs, to supply their tissues. Other factors, such as the absence of flying vertebrate predators, may also have played a role. Modern dragonflies are much smaller, but their basic body plan has changed remarkably little across hundreds of millions of years.
+
+## A Childhood Underwater
+
+Most of a dragonfly's life is not spent flying at all. The eggs are laid in or near water, and they hatch into aquatic nymphs, sometimes called naiads, that live on pond bottoms, in the gravel of streams, or among water plants. Depending on the species and the climate, the nymph stage can last from a few months to several years.
+
+The nymph is a formidable predator in its own right. It eats mosquito larvae, worms, tadpoles, small fish, and other insects, and it catches them with a remarkable device. Its lower lip, the labium, is greatly enlarged and hinged, folded beneath the head when not in use. When prey comes within range, the labium shoots forward in a fraction of a second, and a pair of hooked or spiny palps at its tip grab the victim and pull it back to the jaws. Because the folded labium covers much of the face, it is often called a mask.
+
+The nymphs of dragonflies breathe in an unusual way. Their gills are inside the rectum, and they pump water in and out of the end of the abdomen to ventilate them. This arrangement doubles as a means of escape: by forcefully expelling water, a dragonfly nymph can jet forward through the water like a tiny rocket. Damselfly nymphs, by contrast, have three leaf-like external gills at the end of the abdomen.
+
+When the nymph is fully grown, it climbs out of the water on a reed or stem, often at night or early in the morning, and the adult emerges from its back. It pumps fluid into its wings and abdomen, waits for its new cuticle to harden, and flies off, leaving behind the empty nymphal skin, the exuvia, still clinging to the plant. Dragonflies undergo incomplete metamorphosis, with no pupal stage, so this single transformation is the whole of their passage from water to air.
+
+## Eyes and Brain
+
+The adult dragonfly is built around its eyes. In the larger species, each compound eye contains tens of thousands of individual facets, and the two eyes together wrap around most of the head, giving nearly all-round vision. The facets in the upper part of the eye are often larger and tuned to detect small dark objects against the bright sky, which is exactly what a flying insect looks like from below. Genetic studies have found that dragonflies carry an unusually large number of genes for light-sensitive opsin proteins, far more than most insects, suggesting a complex color vision whose full use is not yet understood.
+
+What dragonflies do with that information is equally impressive. Experiments in which dragonflies were filmed hunting fruit flies released in an enclosure found that they caught their prey in the large majority of attempts, a success rate that very few predators of any kind can match. The key is that dragonflies do not simply chase their prey. They intercept it. Rather than aiming at where the prey is, the dragonfly steers so as to keep the prey at a constant angle in its field of view, which means flying on a collision course toward where the prey is going to be. This strategy, sometimes compared to the way a fielder runs to catch a fly ball, lets the dragonfly reach its target efficiently even as the prey moves.
+
+Studies of dragonfly behavior suggest that before takeoff they already have some prediction of the prey's path, and that their head moves to keep the prey centered in a particular region of the eye while the body adjusts its flight. In the dragonfly brain, specialized neurons respond selectively to small moving targets, and some of them appear capable of locking onto one target and ignoring others nearby, a kind of selective attention in a brain with relatively few neurons. Researchers interested in building small autonomous drones have studied these circuits for inspiration.
+
+## Masters of Flight
+
+Dragonflies power their four wings with muscles attached directly to the wing bases, which allows them to control each wing independently. They can hover, fly backward, turn sharply, and accelerate rapidly, and they can vary the phase between their forewings and hindwings depending on whether they need efficiency or power. Large species can fly fast and for long periods, and several are known for long-distance movements.
+
+The most extraordinary of these belongs to the globe skimmer, a widespread species that turns up on every continent except Antarctica. In the Maldives, in the middle of the Indian Ocean, large numbers of globe skimmers appear each year despite a lack of fresh water on the islands for breeding. Observations there led to the proposal that the species undertakes a multigenerational migration across the ocean between India and East Africa, riding seasonal winds, a round trip that would be the longest regular migration known for any insect. Like the monarch butterfly's journey, it cannot be completed by a single individual and must be inherited across generations.
+
+Dragonflies also regulate their body temperature through behavior. On cool mornings, they bask with wings spread toward the sun or shiver their flight muscles to warm up. On hot days, some species perch with the abdomen pointed straight up at the sun, a posture that minimizes the surface area exposed to direct light.
+
+## Sex and Strategy
+
+The mating habits of dragonflies are as distinctive as their hunting. A male's reproductive organs are at the tip of the abdomen, but he has a separate set of secondary genitalia on the underside of the second abdominal segment. Before mating, he transfers sperm from the tip of his abdomen to these secondary organs. He then grasps a female behind the head with claspers at the end of his abdomen, and she curls her abdomen forward to connect with his secondary genitalia, forming a closed loop called the mating wheel, sometimes heart-shaped in damselflies.
+
+Competition between males has shaped this arrangement in ways that were not appreciated until the late twentieth century. Studies of damselflies showed that the male's secondary genital organ is equipped with backward-pointing hairs or horns that remove sperm left in the female by previous males before he deposits his own. A female that mates with several males will therefore tend to fertilize her eggs with the sperm of the last male she mated with.
+
+That fact explains much of what happens after mating. In many species, the male guards the female while she lays her eggs, either by hovering nearby to drive off rivals or by remaining attached to her in tandem as she dips her abdomen into the water. Without such guarding, another male could mate with her and displace his sperm before the eggs are laid. The male patrolling the pond bank in the afternoon heat is defending not just a hunting ground but a breeding site, and the rattle of wings as he clashes with a rival is a contest over who will father the next generation of nymphs on the pond floor below.
