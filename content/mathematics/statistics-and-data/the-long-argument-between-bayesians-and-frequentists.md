@@ -30,9 +30,7 @@ Ronald Fisher, the most influential statistician of the first half of the centur
 
 Bayesians had answers. One was that the prior is not as arbitrary as critics claimed: often there is real information about plausible values from previous studies, physical constraints, or common sense, and ignoring it is not objectivity but waste. Another was that with enough data the prior washes out; two people starting from quite different reasonable priors will converge on nearly the same posterior as evidence accumulates. A third was that frequentist methods have hidden subjectivity of their own: the choice of test statistic, the choice of which hypothesis is the null, the decision about when to stop collecting data. Bruno de Finetti, Leonard Savage, Dennis Lindley, and Harold Jeffreys developed the philosophical and mathematical case through the middle of the century, and some, such as Jeffreys, worked on "objective" priors designed to express as little information as possible.
 
-## Where They Really Disagree
-
-The cleanest illustrations of the gap involve cases where the two approaches give different answers to the same question.
+Beyond the prior, the cleanest illustrations of the gap involve cases where the two approaches give different answers to the same question.
 
 Consider stopping rules. A researcher plans to flip a coin twelve times and gets nine heads. Another researcher plans to flip until she gets three tails, and it happens to take twelve flips, with nine heads. The data are identical. A frequentist analysis gives them different p-values, because the set of other outcomes that "could have happened" differs between the two designs, and the p-value depends on those unobserved possibilities. A Bayesian analysis gives the same posterior for both, because the likelihood of the observed sequence is the same. The Bayesian finds it bizarre that the researcher's private intentions should affect what the data mean. The frequentist replies that the intentions determine the procedure, and procedures are what have error rates.
 
