@@ -2,8 +2,6 @@
 
 Turn over a jar of ordinary moisturizing cream and read the ingredient list. It typically begins with water, often listed by its international cosmetic name, aqua. Then come names like glycerin, cetearyl alcohol, caprylic/capric triglyceride, dimethicone, petrolatum, ceteareth-20, phenoxyethanol, carbomer, and sodium hydroxide, perhaps followed by a botanical extract or two and a fragrance. To many readers this looks like a wall of alarming chemicals. To a formulating chemist it reads like a sentence with a clear grammar. Each ingredient has a job, and most of those jobs follow from a small number of physical and chemical problems that any product meant to sit on human skin has to solve. Reading the label with those problems in mind turns it from a puzzle into an explanation.
 
-## The Order of the List
-
 The first thing to know is that ingredient lists in many major markets, including the European Union and the United States, are ordered by concentration, from most to least, at least for ingredients present above a low threshold, typically around one percent. Below that threshold, ingredients may appear in any order. This means the first few names account for most of the product, and the long tail of extracts, vitamins, and specialty actives that feature prominently in advertising frequently sits at the end, in small amounts.
 
 Names on the label follow a standardized international nomenclature, so that the same ingredient carries the same name in many countries. That system produces some odd results, such as Latin botanical names for plant extracts and the word aqua for water, but it allows consumers with allergies to identify particular substances across brands.

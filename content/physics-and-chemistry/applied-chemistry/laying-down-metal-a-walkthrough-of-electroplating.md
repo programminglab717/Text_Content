@@ -2,8 +2,6 @@
 
 A chrome-plated bathroom faucet looks like a solid lump of polished silver metal. Scratch it deeply enough and you discover a layered object: a brass or zinc casting at the core, then a coating of copper perhaps, then a thicker layer of nickel, and finally a skin of chromium so thin that it amounts to a fraction of a micrometer. Each of those layers was laid down atom by atom from a liquid, driven by an electric current, in a process that has changed surprisingly little in principle since the early nineteenth century. Electroplating is how cheap metals acquire the appearance and surface properties of expensive ones, how circuit boards get their wiring, and how worn machine parts are rebuilt to their original dimensions.
 
-## The Basic Cell
-
 At its simplest, an electroplating setup consists of a tank of solution, two electrodes, and a source of direct current. The solution, called the bath or electrolyte, contains dissolved ions of the metal to be deposited, for instance copper ions from copper sulfate dissolved in water with some sulfuric acid. The object to be plated is connected to the negative terminal of the power supply and becomes the cathode. The other electrode, the anode, is connected to the positive terminal.
 
 When current flows, positively charged metal ions in the solution migrate toward the cathode. At its surface, each ion picks up electrons supplied by the external circuit and becomes a neutral metal atom, which attaches to the surface. Copper ions carrying a double positive charge need two electrons each; once they have them, they are copper metal. Layer by layer, a coating grows.
