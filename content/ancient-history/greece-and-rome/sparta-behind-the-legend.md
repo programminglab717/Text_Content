@@ -1,0 +1,47 @@
+# Sparta Behind the Legend
+
+Visitors to the site of ancient Sparta are often disappointed. There is a modest theater, some foundations, a sanctuary by the river, and very little else. Thucydides predicted exactly this reaction. If Sparta were deserted, he wrote, and only its temples and foundations remained, later generations would find it hard to believe its power had matched its reputation, because the Spartans lived in scattered villages and never built a grand city. Athens, by contrast, would seem twice as powerful as it really was.
+
+The disappointment is instructive, because Sparta's reputation has always outrun its physical remains, and in a sense it has outrun the Spartans themselves. Almost everything we know about the city comes from outsiders, many of them admirers writing generations or centuries later, who saw in Sparta whatever they wished to see: a model of discipline, an aristocratic utopia, a terrifying police state, a society of stern virtue. The historian's problem with Sparta is less the scarcity of evidence than the thickness of the legend wrapped around it. Scholars sometimes call this the Spartan mirage.
+
+## The Foundation Underneath
+
+Start with what is not in dispute, because it explains nearly everything else. Spartan society rested on the helots. These were the subjugated populations of Laconia, the Spartans' own valley, and of Messenia, the fertile region to the west that Sparta conquered in a long series of wars during the eighth and seventh centuries BC. The helots were not chattel slaves bought and sold in markets. They were bound to the land, worked it, and handed over a fixed share of its produce to the Spartan citizens who held each plot. They lived in their own communities, had families, and outnumbered the Spartan citizens by a very large margin.
+
+This arrangement freed the citizens, the Spartiates, from any need to farm, trade, or practice a craft. It also created a permanent danger. The Messenians in particular had their own memory as a people, and they rose in revolt more than once, most seriously after a great earthquake struck Sparta in the 460s BC. Ancient sources report that each year the Spartan magistrates formally declared war on the helots, which made killing them ritually clean, and they describe a secret institution, the krypteia, in which selected young men were sent into the countryside to kill helots who seemed dangerous. How systematic this was is uncertain. That the Spartans lived with an armed watchfulness toward the people who fed them is not.
+
+The famous Spartan military system, then, was not simply a matter of martial temperament. It was the price of an economy built on holding down a far larger subject population. Everything about the training of citizens can be read in that light.
+
+## The Upbringing
+
+The Spartan education, the agoge, is the most celebrated part of the legend, and our main sources for it, Xenophon and above all Plutarch, are writing about it from a distance, the latter some five centuries after Sparta's classical height and at a time when the agoge had been revived partly as a tourist spectacle for Roman visitors. With that caution in mind, the outlines are broadly accepted.
+
+Newborn sons were said to be inspected by elders, and those judged weak were exposed. At around seven, boys left their families and entered age groups under the supervision of older youths and a magistrate in charge of the whole system. They were kept hungry, given a single cloak for the year, made to go barefoot, and encouraged to steal food, with punishment falling on those caught rather than on the theft itself. They learned endurance, obedience, terse speech, choral song and dance, and the techniques of fighting. At a festival of Artemis Orthia, boys competed to snatch cheeses from the altar while others beat them with whips, a ritual that became steadily more brutal and spectacular in the Roman period.
+
+At twenty a young man could be elected to a common mess, the syssition, and membership was the real mark of full citizenship. Each member had to contribute a fixed amount of barley, wine, cheese, figs, and other provisions from his allotment every month. The messes ate together every evening, and men slept in barracks until about thirty even after marriage. A citizen who could not keep up his contributions lost his place, and with it his status as one of the Homoioi, the Similars or Equals, as the Spartiates called themselves.
+
+## Women Who Surprised the Greeks
+
+Other Greeks found Spartan women at least as striking as Spartan men. Girls were fed well, exercised outdoors, and competed in races, the premise being that strong women would bear strong sons. Spartan women were famous, or notorious, for their outspokenness, and Athenian writers made jokes about their short tunics. More substantively, they could own and inherit land, and by the fourth century Aristotle claimed that a large share of Spartan land had come into the hands of women, which he regarded as a sign of the state's decline. Because men were so often absent at the mess, in training, or on campaign, women seem to have run households and estates with considerable independence.
+
+It is easy to romanticize this as Greek feminism. It was not quite that. Spartan women's freedoms existed largely to serve the state's demand for soldiers, and women had no formal political role. But compared with the secluded wives of wealthy Athenians, they occupied a strikingly different position, and they show that Greek society was not uniform.
+
+## Kings, Elders, and Ephors
+
+Sparta's constitution puzzled ancient political theorists because it seemed to combine every type of government. There were two kings at once, drawn from two hereditary royal houses, who led the army in war and held important religious functions. There was a council of elders, the gerousia, of twenty-eight men over sixty elected for life plus the two kings, which prepared business and served as a high court. There was an assembly of all citizens, which voted on proposals put to it, reportedly by shouting rather than by count. And there were five ephors, elected annually from the whole citizen body, who wielded wide powers of supervision, including over the kings themselves.
+
+Philosophers praised this as a mixed constitution in which monarchy, aristocracy, and democracy balanced one another. Its stability impressed outsiders, and Sparta was proud of having avoided the tyrannies and civil strife that troubled many Greek cities. Spartan tradition attributed the whole system, along with the agoge and the messes, to a single lawgiver named Lycurgus. Whether Lycurgus existed, and when, is unknowable; the reforms credited to him were probably the work of generations, reshaped in memory into the gift of one wise founder.
+
+## Thermopylae and the Military Record
+
+The legend's center of gravity is a single episode. In 480 BC, when the Persian king Xerxes invaded Greece, a small Greek force under the Spartan king Leonidas held the narrow pass of Thermopylae for several days. When the position was outflanked, Leonidas sent most of the allies away and remained with his three hundred Spartiates and a contingent of other Greeks, including Thespians who also stayed to the end. All of them were killed. Herodotus tells the story with evident admiration, and the epitaph associated with the dead, telling the stranger to report to the Spartans that their men lie there obedient to their laws, became one of the most famous lines in Greek.
+
+Thermopylae was a defeat, and the Persian invasion was halted the following year at sea at Salamis and on land at Plataea, where Spartan hoplites did play the decisive part. Sparta's broader military record is strong but uneven. Spartans were slow to mobilize, notoriously reluctant to march far from home for fear of helot revolt, and often slow to grasp the importance of naval power. They won the Peloponnesian War against Athens in 404 BC largely because Persian money built them a fleet.
+
+## Why It Shrank
+
+The most striking fact about classical Sparta is demographic. The number of full citizens fell steadily over the fifth and fourth centuries, and by the time of Aristotle it was a small fraction of what it had been. Several forces combined. Citizenship depended on keeping up mess contributions, so any family that lost land or wealth lost citizens. Land was concentrating into fewer hands, including through inheritance by women and through gifts. War losses, and the earthquake of the 460s, took a heavy toll. And the Spartiates were reluctant to admit new citizens, so the body could not replenish itself.
+
+The result was disaster when it came. At Leuctra in 371 BC the Thebans defeated the Spartan army in open battle, and soon afterward Epaminondas invaded the Peloponnese and liberated Messenia. With Messenia gone, the economic foundation of the old Spartan system was gone too. Sparta survived as a city, attempted radical reforms under kings in the third century BC, and endured into Roman times as a curiosity that performed its own antiquity for visitors. But its great age was over.
+
+That long afterlife as performance is part of why the legend is so hard to see through. By the time most of our sources wrote, Sparta was already playing Sparta. The modern versions, from political philosophers admiring its discipline to films about Thermopylae, are simply the newest layers on a mirage that the Spartans themselves helped to build.

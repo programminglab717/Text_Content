@@ -1,0 +1,49 @@
+# How the Western Front Trenches Worked
+
+Seen from an aircraft in 1916, the Western Front looked less like a battlefield than like a stitched seam across a ruined landscape. Two parallel ribbons of zigzagging ditches ran from the North Sea coast in Belgium down through northern France to the Swiss frontier, separated by a strip of cratered ground that might be a few dozen yards wide in some places and the better part of a mile in others. Behind each ribbon lay more lines, connected by narrow communication trenches, and behind those lay roads, rail spurs, ammunition dumps, field hospitals, and villages crowded with resting troops. The whole system was a machine for holding ground, and for more than three years it did that job far better than anyone on either side could do the job of taking it.
+
+## How a Front Line Froze
+
+The trenches were not part of anyone's plan. Both sides opened the war expecting rapid movement. The German advance through Belgium and northern France in August 1914 came within reach of Paris before being halted at the Marne in September. As the Germans fell back to defensible high ground along the Aisne and dug in, each army tried to get around the other's northern flank. The result was the so-called race to the sea, a succession of outflanking attempts that ended only when the line reached the Channel coast in October. By the end of 1914 there was no flank left to turn.
+
+Digging in was the natural response to the firepower of 1914. Magazine rifles, machine guns, and above all quick-firing artillery made it nearly suicidal to stand upright in the open within range of the enemy. A man in a hole in the ground was enormously safer than one on the surface. Once both armies were underground along the entire front, every attack had to become a frontal assault.
+
+## The Anatomy of a Trench System
+
+A well-developed British or German trench system by 1916 was organized in depth. The front line, or fire trench, faced the enemy across no man's land. It was dug deep enough for a man to walk without exposing his head, with a raised firing step along the forward wall so that sentries and defenders could stand up and shoot over the parapet, the built-up bank of earth and sandbags at the front. A lower bank at the rear, the parados, protected against shells bursting behind. The floor was laid, when possible, with wooden duckboards over a sump to drain water.
+
+The trench was never dug in a straight line. It ran in a pattern of bays and traverses, short sections offset from each other by blocks of solid earth. A shell landing in one bay would spend its blast and fragments there rather than sweeping along the trench, and an enemy who got into one section could not fire straight down its length.
+
+Behind the front line ran a support trench, often a couple of hundred yards back, and further still a reserve line. Communication trenches connected them, allowing men, rations, ammunition, and wounded to move forward and back without crossing open ground. Dugouts cut into the trench walls ranged from shallow scrapes to, on the German side especially, deep timbered shelters many feet below the surface that could survive heavy bombardment. In front of everything lay belts of barbed wire, staked out at night by working parties and constantly repaired.
+
+Units did not live in the front line continuously. A typical pattern rotated battalions through the front, support, and reserve positions and then out to rest areas behind the lines over a cycle of a few weeks, although the exact rhythm varied with the sector, the season, and the pressure of operations. Many soldiers spent more of their war carrying supplies, digging, and repairing than fighting.
+
+## Daily Life Below Ground
+
+Even in a quiet sector the trenches were dangerous and miserable. Snipers watched for any head that rose above the parapet. Artillery fire arrived without warning, and shelling caused the majority of casualties over the course of the war. At dawn and dusk both sides stood to, manning the firing step at the hours when attacks were most likely. Much of the real work happened at night, when wiring parties, patrols, and raiding groups crept into no man's land.
+
+Water was a constant enemy, particularly in the flat, poorly drained ground of Flanders. Men standing for days in flooded trenches developed trench foot, a painful condition in which cold, wet feet lost circulation and could become gangrenous. Armies responded with drier socks, whale oil to rub into the skin, and regular foot inspections by officers, and over time the problem was reduced though never eliminated. Lice infested clothing and spread trench fever. Rats thrived on discarded food and unburied bodies. The smell of the front, many veterans later wrote, was something they never forgot.
+
+## Why Attacks Failed
+
+The fundamental problem of trench warfare was simple to state and very hard to solve. A defender could reinforce a threatened point by rail and road faster than an attacker could push reinforcements across shattered ground. An attacking infantryman moved at walking pace, carrying heavy loads, and had to cross wire and craters under fire. Even when an attack broke into the enemy's first line, the defender's artillery and reserves could seal the breach before it widened.
+
+The commanders' first answer was more artillery. Long preliminary bombardments, sometimes lasting days, were intended to cut the wire, destroy the trenches, and kill or stun the defenders. The opening of the Battle of the Somme on 1 July 1916 showed the limits of this approach. A week of bombardment had failed to cut the wire in many places and had not destroyed the deep German dugouts. When the barrage lifted, German machine gunners climbed out and manned their positions before the British infantry could reach them. The British army suffered nearly sixty thousand casualties that day, the worst single day in its history. The long bombardment had also announced exactly where the attack was coming.
+
+At Verdun, earlier that year, the German army had tried a different logic, attacking a position France would feel compelled to defend at any cost, in the hope of draining French manpower. Both sides bled heavily, and the battle went on for most of the year without delivering the decisive result either wanted.
+
+Gas was another attempted answer. The Germans used chlorine on a large scale at Ypres in April 1915, opening a gap that they were not prepared to exploit. Both sides soon adopted gas, and later phosgene and mustard gas, but respirators improved quickly and gas became one more grim feature of the battlefield rather than a breakthrough weapon.
+
+## Learning to Break the Deadlock
+
+What eventually changed the war was not a single invention but a slow, costly accumulation of tactical learning on both sides. Artillery became much more precise. Gunners learned to account for weather, barrel wear, and the exact location of their own guns, so that they could fire accurately without the registration shots that betrayed an attack in advance. They also learned to use a creeping barrage, a curtain of shellfire that advanced in front of the infantry at a set pace, keeping defenders' heads down until the attackers were almost on top of them.
+
+Infantry tactics changed as well. Rather than advancing in long lines, platoons were reorganized around small teams with light machine guns, rifle grenades, and hand bombs, trained to work their way forward around strongpoints. The German army developed what came to be called infiltration or stormtroop tactics, in which specially trained groups bypassed resistance and pushed deep into the enemy's position, leaving strongpoints to be mopped up by following waves. These methods made the German spring offensives of 1918 the most successful attacks on the Western Front since 1914.
+
+Defensive doctrine evolved in parallel. The Germans in particular moved away from holding a dense front line toward a defense in depth, with a lightly held forward zone, strongpoints scattered through a deep battle zone, and counterattack divisions waiting further back. An attacker could take the first line but would then be caught beyond the range of his own guns.
+
+Tanks first appeared in British service at Flers-Courcelette in September 1916. Early models were slow, mechanically unreliable, and vulnerable, but they could crush wire and cross trenches. At Cambrai in November 1917 a large tank force attacked without a long preliminary bombardment and achieved an early breakthrough that the British then could not hold. By 1918, aircraft, tanks, infantry, and artillery were being used together in combined operations, and in the Allied offensives that began in August of that year the front finally began to move again. The war of movement returned not because a single weapon defeated the trench, but because armies had learned, at enormous human cost, how to make all of their weapons work together faster than a defender could respond.
+
+## The Long Shadow of the Trench
+
+The trenches became the dominant image of the First World War in later memory, often to the exclusion of everything else. The war was also fought in the mountains of the Italian front, the open spaces of Eastern Europe, the deserts of the Middle East, and at sea. But it was the Western Front that shaped how a generation in Britain, France, and Germany remembered the conflict. The poetry, memoirs, and novels that came out of it fixed an image of futile slaughter and incompetent generals that historians have since complicated without ever entirely overturning. Commanders did make terrible mistakes, and they also faced a genuinely new problem, with communications that could not keep up with events once a battle began. Both things are true, and the trenches are where they met.
