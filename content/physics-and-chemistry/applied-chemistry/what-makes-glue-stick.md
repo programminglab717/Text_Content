@@ -1,0 +1,53 @@
+# What Makes Glue Stick
+
+Press a strip of transparent tape onto a clean pane of glass and it holds. Press the same strip onto a nonstick frying pan and it peels away with barely a tug. The tape has not changed. Its adhesive is equally tacky in both cases. What differs is the surface, and specifically how willing that surface is to let the adhesive come close. That small experiment captures most of what matters about adhesion, a subject that sounds simple and turns out to involve surface chemistry, polymer physics, fracture mechanics, and a good deal of practical craft. Glue holds together furniture, airplanes, smartphones, book spines, shoes, and surgical wounds, and nearly all of it works by the same small set of principles.
+
+## Two Questions in Every Joint
+
+Any glued joint can fail in two different places, and engineers keep them separate. Adhesion is the attraction between the glue and the surfaces it joins. Cohesion is the internal strength of the glue itself. When a glued joint breaks, inspecting the broken surfaces reveals which one gave way. If the glue comes away cleanly from one surface, leaving it bare, the failure was adhesive. If glue remains on both surfaces and the break ran through the middle of the glue layer, the failure was cohesive. If the materials themselves tore, leaving bits of wood or paper stuck to the glue, then the joint was stronger than what it held together, which is usually the best outcome a woodworker can hope for.
+
+A good adhesive must therefore do two things that pull in different directions. It must begin as something that can flow, so that it can reach into every irregularity of the surfaces and make intimate contact with them. Then it must become strong enough to carry load. Most adhesives solve this problem by changing state after application: they dry, cool, or react chemically to turn from a liquid into a solid.
+
+## The Forces Doing the Holding
+
+At the molecular level, the attractions that hold glue to a surface are mostly the same ones that hold any two substances together. The most universal are van der Waals forces, weak attractions that arise between all molecules from momentary fluctuations in their electron clouds. Individually these forces are tiny and fall off very rapidly with distance; they matter only when molecules come within a fraction of a nanometer of each other. But a liquid adhesive spread over a surface brings enormous numbers of molecules into that close contact at once, and the sum is substantial.
+
+Where the surface and the adhesive both have polar groups, stronger attractions come into play, including hydrogen bonds. Wood, paper, glass, and many metal oxides have surfaces rich in hydroxyl groups, and adhesives with complementary polar groups cling to them well. Some adhesives go further and form true covalent bonds with the surface, and coupling agents are sometimes applied as primers to create a chemical bridge between, say, glass and an organic resin.
+
+Mechanical interlocking adds to these forces. Most surfaces are rough at a microscopic scale, and an adhesive that flows into pores and crevices before hardening is keyed into them, like a root grown into rock. That is why roughening a surface with sandpaper often improves a bond, though it also works by removing contaminants and increasing contact area. For some plastics, a solvent-based adhesive softens both surfaces so that their polymer chains diffuse into each other and entangle; when the solvent evaporates, the two pieces have effectively become one. This is how PVC pipe cement works, and it is closer to welding than to gluing.
+
+## Wetting and the Nonstick Problem
+
+None of these forces can act unless the adhesive first wets the surface, spreading out over it rather than beading up. Whether a liquid wets a solid depends on the balance of surface energies. A surface with high surface energy, such as clean glass or bare metal, attracts liquids strongly and lets them spread. A surface with low surface energy, such as polyethylene, polypropylene, or the fluoropolymer coating on a nonstick pan, attracts liquids only weakly. Most adhesives bead up on such surfaces like water on a waxed car, touching only at scattered points.
+
+That is why polyethylene containers are notoriously hard to glue, and why nonstick coatings are nonstick. Industry gets around the problem with surface treatments. Exposing a polymer surface briefly to a flame, a corona discharge, or a plasma introduces oxygen-containing groups that raise its surface energy and give adhesives something to grip. Specialized primers and adhesives formulated for low-energy plastics also exist. Contamination works in the same direction as low surface energy: a film of oil from a fingerprint or a release agent left from a mold can reduce an otherwise excellent surface to one that will not bond. Much of the practical advice about gluing, clean the surfaces, degrease them, sand lightly, comes down to making sure the adhesive can wet what it is supposed to hold.
+
+## Glues From Nature
+
+People were making adhesives long before anyone understood surface energy. Archaeologists have found evidence that Neanderthals produced tar from birch bark, a process requiring controlled heating, and used it to haft stone tools onto wooden handles. Later cultures used plant resins, bitumen, and gums. The ancient Egyptians used animal glues in furniture.
+
+Animal glue, made by boiling hides, bones, and connective tissue to extract collagen as gelatin, was the workhorse adhesive of woodworking for centuries and is still used by instrument makers and furniture restorers. It is applied hot, sets as it cools and gels, and hardens further as it dries. One of its virtues is reversibility: heat and moisture can soften an old joint so that it can be taken apart for repair, which is why violins are still assembled with it. Casein glue, made from milk protein, offered better water resistance and was used in early aircraft construction. Starch pastes stuck paper and bookbindings.
+
+## The Synthetic Century
+
+The twentieth century transformed adhesives as thoroughly as it transformed plastics. Synthetic resins based on phenol and formaldehyde made plywood possible as a durable structural material. Polyvinyl acetate emulsions, the familiar white and yellow wood glues, appeared mid-century; they are water-based dispersions of polymer particles that coalesce into a continuous film as the water soaks into the wood and evaporates.
+
+Epoxies changed what glue could do. Developed in the 1930s and 1940s, a two-part epoxy consists of a resin with reactive ring-shaped groups at the ends of its molecules and a hardener, typically an amine, that opens those rings and links the molecules together. The result is a densely cross-linked network, a single giant molecule throughout the joint, which is strong, rigid, and resistant to heat and chemicals. Epoxies bond metals, ceramics, and composites, and structural epoxy adhesives hold parts of modern aircraft and cars together in place of rivets and welds. Because the curing is a chemical reaction rather than drying, epoxies work in thick layers and in sealed joints where solvent could never escape.
+
+Cyanoacrylate, sold as superglue, was discovered by Harry Coover at Eastman Kodak during the Second World War while searching for clear plastics for gun sights; it stuck to everything and was set aside as a nuisance. Coover recognized its value years later, and it reached the market in the late 1950s. Cyanoacrylate is a small molecule that polymerizes extremely rapidly when it encounters even weak bases. The traces of moisture present on nearly every surface are enough to start the reaction, so the glue sets within seconds in a thin layer. That same reactivity explains why it bonds fingers so effectively and why it works poorly in thick gaps, where the reaction cannot reach the middle. Medical versions are used to close cuts and surgical incisions.
+
+Anaerobic adhesives, the threadlockers used to keep nuts and bolts from vibrating loose, have a different trigger. They remain liquid as long as they are exposed to air, because oxygen inhibits their curing reaction. Squeezed into the narrow gap between metal threads, cut off from oxygen and in contact with metal ions that help start the reaction, they harden into a solid plastic.
+
+## Tape, Notes, and Gentle Stickiness
+
+Pressure-sensitive adhesives, the kind on tapes and labels, never harden at all. They are soft, permanently tacky polymers engineered to sit on a fine line between liquid and solid. Under the light pressure of a fingertip, they flow just enough to wet a surface. Under the sudden stress of being pulled, they resist like a solid, stretching and dissipating energy as they peel. A great deal of their holding power comes from that energy dissipation; the visible strings of adhesive that form as tape is slowly lifted are the polymer absorbing the work of separation.
+
+At the company 3M, Richard Drew developed masking tape in the 1920s, reportedly after watching auto painters struggle to mask off areas for two-tone paint, and then a transparent cellophane tape around 1930. Decades later, another 3M chemist, Spencer Silver, produced an adhesive made of tiny polymer microspheres that stuck only lightly and could be peeled off and reapplied. It had no obvious use until his colleague Art Fry, frustrated by bookmarks falling out of his hymnal, saw that it could make a removable note. The result, after some years of development, was the Post-it Note.
+
+## Lessons From Geckos and Mussels
+
+Nature offers its own adhesive designs, and researchers have studied them closely. A gecko's toes carry millions of microscopic hairs that branch into still finer tips, so many and so fine that they make contact with a surface at an enormous number of points. Van der Waals forces summed over all those contacts are enough to support the animal's weight upside down, and because the hairs are angled, the gecko can release them instantly by changing the direction of pull. Synthetic dry adhesives modeled on this principle have been demonstrated.
+
+Mussels attach themselves to wet rocks in pounding surf using proteins rich in an unusual amino acid, DOPA, whose chemical groups can bond to surfaces even underwater, something most human adhesives do poorly. Mussel-inspired chemistry is being explored for surgical glues that must work inside the wet environment of the body.
+
+The tape on the frying pan, meanwhile, is still lying there, refusing to stay. Its failure is not a defect of the tape. It is a demonstration of the first rule of every adhesive joint: before glue can hold, it has to touch.

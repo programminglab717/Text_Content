@@ -40,6 +40,8 @@ Not every language took the class-based path. Self, a research language derived 
 
 The Common Lisp Object System took yet another approach, multiple dispatch, in which the method chosen depends on the types of all the arguments, not just the first one. This handles certain problems, such as defining how two different kinds of shapes intersect, more cleanly than single dispatch, which forces the operation to belong to one object or the other.
 
+Eiffel, designed by Bertrand Meyer in the 1980s, pushed in yet another direction, treating a class as a contract. Each method could declare preconditions that callers must satisfy, postconditions it promised to guarantee, and invariants that every instance must maintain between calls. These assertions were part of the language and could be checked at runtime. The approach, which Meyer called design by contract, gave inheritance a principled footing: a subclass could weaken the preconditions it demanded or strengthen the guarantees it offered, but never the reverse, which is essentially Liskov's rule made enforceable. Few languages adopted contracts wholesale, but the vocabulary of preconditions and invariants became standard in how careful programmers talk about class design.
+
 More recent languages have tended to separate the strands of object orientation and keep only some of them. Go has methods and interfaces but no inheritance; a type satisfies an interface simply by having the right methods, with no declaration required, which is surprisingly close to Kay's message-centered view. Rust offers traits, which describe sets of behavior that types can implement, and deliberately omits implementation inheritance. Both languages lean heavily on composition.
 
 ## What Remains
