@@ -10,8 +10,6 @@ Japan's expansion on the Asian mainland had been underway since the early 1930s.
 
 China did not surrender. The Nationalist government under Chiang Kai-shek retreated inland to Chongqing, while Communist forces under Mao Zedong waged guerrilla war in the north. Japan controlled the coast and major cities but found itself bogged down in an enormous country it could not subdue. The China war consumed Japanese resources and manpower for the rest of the conflict and is sometimes overlooked in Western accounts of the Pacific War, though it tied down large numbers of Japanese troops throughout.
 
-## The Decision for War
-
 Japan's war in China depended on imports of oil, steel, and other raw materials, much of it from the United States. As Japan moved into northern French Indochina in 1940 and then southern Indochina in 1941, the United States, Britain, and the Netherlands responded with escalating economic sanctions, culminating in the summer of 1941 in a freeze on Japanese assets that amounted to an oil embargo. Japan held only limited reserves. Its leaders faced a choice between abandoning the China war and the empire it had built, or seizing the oil fields of the Dutch East Indies by force.
 
 They chose war, knowing that the United States had a far larger industrial economy. The plan assumed that Japan could seize a defensive perimeter across the western and southern Pacific quickly, inflict enough damage on the American fleet to delay its response, and then fortify the perimeter so heavily that the United States, distracted by the war in Europe, would eventually accept a negotiated settlement. The attack on Pearl Harbor was meant to disable the American battle fleet long enough for the southern conquests to be completed.

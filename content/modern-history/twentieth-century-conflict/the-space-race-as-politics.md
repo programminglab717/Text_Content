@@ -44,8 +44,6 @@ On 20 July 1969, Neil Armstrong and Buzz Aldrin landed on the Moon in the Apollo
 
 Once the race had been won, political support for lunar exploration faded quickly. The later Apollo missions were scientifically richer than the first, but public interest declined, and the last three planned missions were cancelled. NASA turned to the space shuttle and the prospect of space stations, while the Soviet Union concentrated on long-duration flights aboard its own stations.
 
-## A Handshake in Orbit
-
 In July 1975, as part of the détente of the 1970s, an American Apollo spacecraft docked with a Soviet Soyuz in orbit, and the crews shook hands through the hatch. The Apollo-Soyuz Test Project produced little scientific return, but it was political theater of a different kind, a demonstration that the two rivals could work together. Two decades later, after the Soviet Union had dissolved, Russian and American astronauts flew together aboard the Russian station Mir, and then built the International Space Station with partners from Europe, Japan, and Canada.
 
 The space race shows how a technical project can be driven almost entirely by political motives and still produce results of lasting value. Satellites for communications, weather forecasting, and navigation, the photographs of the Earth from space, and the scientific knowledge gained from lunar samples all came out of a contest whose original purpose had little to do with any of them. The rockets were built to frighten an enemy and to impress the undecided. What they left behind was something else.

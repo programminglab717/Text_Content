@@ -40,6 +40,12 @@ Some of the most widely copied innovations in urban transport came from Latin Am
 
 When the water network does not reach a neighborhood, people buy water from vendors, from tanker trucks, or in sachets and bottles, often paying far more per liter than richer residents with piped connections. When there is no garbage collection, informal waste pickers and recyclers do much of the work of sorting and reprocessing the city's waste. Electricity may come from illegal hookups, small generators, or, increasingly, solar panels. Mobile phones have transformed many of these economies; mobile money services, which became widespread in Kenya from the late 2000s, let people send and receive payments without bank accounts.
 
+## Enclaves and Edges
+
+A visitor who spends time only in the informal neighborhoods misses half the picture. The same cities contain glass office towers, shopping malls, and, increasingly, walled residential compounds with private security, private water supplies, and backup generators. Wealthier residents in many places have effectively seceded from the public city, buying privately the services that the municipality fails to provide for everyone. Some governments and developers have gone further, building entirely new satellite cities on the outskirts, marketed as orderly, modern alternatives to the congested core. A few have prospered; others stand half empty, priced beyond the reach of the people the city actually needs to house.
+
+Meanwhile the real growth often happens at the ragged periphery, where farmland is subdivided and sold plot by plot, frequently under customary or disputed ownership, and houses go up long before roads, schools, or drains arrive. Retrofitting infrastructure into a neighborhood that has already been built is far more expensive than laying it out in advance, which is why many urban planners now argue that the cheapest intervention a city can make is simply to reserve rights of way for future streets and trunk pipes before the land fills up.
+
 ## What the Future Holds
 
 The scale of future urban growth, particularly in Africa, means that decisions made now about land, transport, and infrastructure will shape how billions of people live for generations. Climate change raises the stakes, since many fast-growing cities sit on low-lying coasts or river deltas exposed to flooding and heat.

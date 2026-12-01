@@ -46,8 +46,6 @@ The East German government, desperate to relieve the pressure, drafted new regul
 
 The news spread through West German television, which most East Germans watched. Within hours, thousands of East Berliners gathered at the border crossings demanding to be let through. The guards had no orders. At the Bornholmer Strasse crossing, the officer in charge, facing a growing crowd and unable to get clear instructions from his superiors, opened the gates late that night. Other crossings followed. Through the night, East and West Berliners celebrated together, many climbing onto the wall at the Brandenburg Gate, and people began chipping pieces off it with hammers and chisels.
 
-## Afterlife of a Wall
-
 Official demolition began in 1990. Germany was reunified on 3 October of that year. Most of the wall disappeared quickly, its segments ground into rubble for road building or sold and given away. Pieces now stand in museums, parks, and public spaces around the world, far from the city whose streets they once divided.
 
 In Berlin itself, a double row of cobblestones set into roads and pavements marks the route of the wall through much of the city center. It is easy to step across without noticing. That ease is the point of the marker, and the reason people stop to look down at it.
