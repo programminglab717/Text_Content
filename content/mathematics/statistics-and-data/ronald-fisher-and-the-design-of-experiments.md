@@ -1,0 +1,51 @@
+# Ronald Fisher and the Design of Experiments
+
+At an afternoon tea at Rothamsted, the agricultural research station north of London, a colleague of Ronald Fisher's declined a cup he had poured because he had put the milk in first. She said she could tell the difference, that tea poured onto milk tasted different from milk poured into tea. The story, as Fisher's associates told it later, is that the men present immediately began devising a way to test her claim. Fisher eventually used a version of it to open a book. The woman was Muriel Bristol, a scientist who studied algae, and according to the people who were there, she identified the cups correctly.
+
+Whether or not every detail of the anecdote is accurate, the question it posed was a good one. How do you design a test so that its result means something? Not how do you analyze data once you have it, but how do you arrange the gathering of data so that the analysis can be trusted? Fisher's answer, worked out over about fifteen years of looking at fields of wheat and barley, became the foundation of the modern experiment.
+
+## A Station Drowning in Data
+
+Fisher arrived at Rothamsted in 1919, a young mathematician with an interest in genetics and evolution and an unusually powerful talent for seeing the structure of a statistical problem. The station had been running field trials since the 1840s, some of them continuously on the same plots, and had accumulated an immense archive of yields under different fertilizers, weather conditions, and crop rotations. Fisher's initial job was to make sense of it.
+
+He found it nearly impossible. The old experiments had been laid out with care but without a theory of how comparisons should be made. A fertilizer might always have been applied to the same strip of a field, and that strip might drain better than the rest. Year-to-year weather swamped many of the effects of interest. The variation in soil from one end of a field to the other could be larger than the differences between treatments. Fisher developed new analytical tools to cope, including the analysis of variance, a method for partitioning the total variability in a set of measurements into parts attributable to different sources. But he became convinced that no amount of clever analysis could rescue an experiment that had not been designed properly in the first place.
+
+He later put this view in a line that statisticians still quote: calling in a statistician after an experiment is done is often like asking for a post-mortem examination, since the most the statistician can say is what the experiment died of.
+
+## Randomization
+
+The single most important idea Fisher contributed was that the assignment of treatments to experimental units should be made by a random process.
+
+This sounds almost trivial, and before Fisher it was not common practice. Experimenters typically arranged plots systematically, alternating treatments in a regular pattern, or used their judgment to place treatments where they thought conditions were comparable. Fisher saw two problems with this. First, any systematic arrangement might coincide with some systematic feature of the field, such as a gradient in fertility or a line of trees casting shade, in a way the experimenter could not anticipate. Second, and more subtly, the mathematics of the significance test assumes that the differences between plots treated alike represent the kind of random variation that could also have produced differences between plots treated differently. If treatments are assigned by judgment, that assumption has no justification.
+
+Randomization fixes both. If a coin or a table of random numbers decides which plot gets which fertilizer, then no feature of the field, known or unknown, can be systematically aligned with treatment. Any imbalance that occurs is due to chance, and chance is exactly what the statistical test knows how to measure. Randomization does not make the groups identical. It makes the differences between them the kind of differences that probability theory can account for.
+
+The tea test illustrates the logic. Fisher's version used eight cups, four prepared each way, presented in random order, with the taster told that there were four of each. There are seventy ways to choose which four cups are milk-first. If she had no ability at all, the chance of picking exactly the right four is one in seventy. That probability comes entirely from the randomization; it requires no assumptions about how tea tastes or how her palate works. The design itself creates the yardstick.
+
+## Replication and Blocking
+
+The second principle was replication: each treatment must be applied to several independent units, so that the natural variation among units receiving the same treatment can be measured. Without replication, there is no way to tell whether a difference between treatments is larger than the difference between two plots treated identically. This was not a new idea, but Fisher made precise why it mattered and how many replicates were needed to detect effects of a given size.
+
+The third was what he called local control, now usually called blocking. If you know that one end of a field is wetter than the other, you do not just randomize treatments across the whole field and hope; you divide it into blocks of relatively uniform conditions and randomize separately within each block, so that every treatment appears in every block. Comparisons are then made within blocks, where conditions are similar, and the variation between blocks is removed from the error. Blocking lets you use what you know about sources of variation, while randomization protects you against what you do not know.
+
+Fisher and his collaborators developed elaborate arrangements built on these principles. The Latin square, borrowed from an old mathematical puzzle, arranges treatments in a grid so that each appears exactly once in every row and every column, controlling for gradients in two directions at once. A five-by-five Latin square can test five fertilizers on a field that varies both north to south and east to west, with each fertilizer encountering every kind of soil.
+
+## Asking Many Questions at Once
+
+The idea that most surprised Fisher's contemporaries was the factorial experiment. The traditional scientific advice was to vary one factor at a time while holding everything else fixed. Fisher argued that this was wasteful and could be misleading.
+
+Suppose you want to know the effect of nitrogen, phosphate, and potash on a crop. Testing them one at a time requires separate experiments, and each experiment tells you the effect of one nutrient only at the fixed levels of the others. A factorial design tests every combination simultaneously: with or without nitrogen, crossed with with or without phosphate, crossed with with or without potash, eight combinations in all. Every plot contributes information about every factor. And the design reveals interactions, cases where the effect of one factor depends on the level of another, which one-at-a-time experiments cannot detect at all. Nitrogen might help a great deal when potash is plentiful and very little when it is scarce. Nature, Fisher wrote in effect, responds best to a logical and carefully thought-out questionnaire, not to a series of isolated questions.
+
+## The Book and Its Reach
+
+Fisher collected these ideas in "The Design of Experiments," published in 1935. It opens with the tea-tasting example and proceeds through randomization, replication, blocking, factorial arrangements, and the analysis of the results. Together with his earlier "Statistical Methods for Research Workers," it was read by agronomists, biologists, psychologists, and eventually medical researchers, and it shaped how a generation of scientists understood what an experiment was.
+
+The influence spread far beyond agriculture. The randomized controlled trial in medicine, which came into its own in the years after the Second World War, rests directly on Fisher's argument that random allocation is what licenses causal inference. Industrial experimentation, from chemical process optimization to the testing of manufacturing settings, adopted factorial and fractional factorial designs. The online experiments run by technology companies, in which visitors to a website are randomly shown one version of a page or another, are a direct descendant of a field divided into randomized plots of barley.
+
+## The Man and His Shadows
+
+Fisher was a difficult person, combative in controversy and slow to concede a point. His long feud with Jerzy Neyman over the foundations of statistical inference was conducted with a bitterness that embarrassed onlookers. He was also a committed eugenicist for most of his life, an aspect of his work that has led several institutions in recent years to remove his name from buildings and awards. And late in his career, as a paid consultant to the tobacco industry and a smoker himself, he publicly disputed the evidence that smoking caused lung cancer, arguing that the association might be explained by a common genetic factor. His argument was not absurd as a matter of logic, since observational data cannot by themselves rule out confounding, but it was wrong, and it was made against an accumulating body of evidence of the kind he should have found compelling.
+
+There is an irony in that last episode. Fisher's own great insight was that randomization is what allows us to distinguish cause from correlation. Nobody can randomly assign people to smoke for decades, and in the absence of that, he chose to hold out against the evidence. The case against tobacco was ultimately built from the convergence of many kinds of observational evidence, a different route to causal knowledge than the one he had championed.
+
+None of this diminishes the core contribution. Before Fisher, experimental design was a matter of craft and intuition. After him, it had a logic: randomize to protect against the unknown, replicate to measure the noise, block to remove the variation you can anticipate, and vary several factors together to learn how they combine. Nearly every serious experiment run today, in a field, a laboratory, a clinic, or a web server, follows that logic whether or not its designers know whose it was.
