@@ -38,6 +38,8 @@ Slip roads have their own logic. An entry slip road includes an acceleration lan
 
 Countdown markers before exits and standardised sign colours are part of the same philosophy: tell drivers what is coming early and consistently, so that they never need to make a sudden decision at speed.
 
+Lettering is part of that philosophy too. Motorway signs use large, open typefaces designed to be legible at a glance from a moving vehicle, often at night under headlights. Britain's road signs, for example, were redesigned around the time the first motorways opened, with a typeface and layout developed specifically for reading at speed, and a blue background reserved for motorways so that drivers always know which kind of road a sign refers to. Reflective sheeting makes signs glow when headlights strike them, and the studs set into lane markings, sometimes called cat's eyes, do the same for the road edge in rain and fog, when painted lines can vanish under a film of water.
+
 ## Shoulders, Barriers, and Verges
 
 The hard shoulder, a strip of pavement outside the main lanes, gives broken-down vehicles a place to stop out of the traffic and gives emergency vehicles a route past a jam. In Britain, the conversion of some hard shoulders into running lanes, with emergency refuge areas at intervals, on so-called smart motorways, became controversial because of concerns about vehicles stranded in live lanes. Several countries use hard shoulders as running lanes only at peak times, signalled by overhead gantries.
