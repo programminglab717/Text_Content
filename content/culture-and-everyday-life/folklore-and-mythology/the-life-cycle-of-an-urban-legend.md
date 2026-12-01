@@ -38,6 +38,14 @@ Electronic transmission changed the texture of legends in some ways. A copied te
 
 Later still, online communities began to create legends deliberately. Slender Man, a tall faceless figure in a dark suit, was invented in 2009 for a contest on an internet forum to create paranormal images. Within a few years the figure had acquired a vast body of collaborative lore, including fiction, videos and games, much of it written in the deadpan style of real reports. For some young audiences, the line between the knowingly invented and the possibly real blurred. The case is often cited as an example of how folklore processes work even when everyone involved knows a story began as fiction.
 
+## When Legends Do Damage
+
+Not every legend is harmless fun at a sleepover. Some attach themselves to real groups of people and can have serious consequences. The oldest and most notorious example in European history is the blood libel, the false accusation that Jews murdered Christian children to use their blood in ritual. It appeared in medieval England and spread across Europe, repeatedly provoking violence and massacres over centuries, and its structure, a secret crime against children committed by a mistrusted outsider group, is the same structure many modern legends share.
+
+Child-abduction and organ-theft rumours have had similar effects in more recent times. In several countries, stories about foreigners or strangers stealing children for their organs have led to attacks on innocent people, including a widely reported case in Guatemala in the 1990s in which an American woman was badly beaten by a crowd that believed she was a child snatcher. With the spread of messaging apps, rumours of kidnappers arriving in a district have prompted deadly mob violence in a number of places, and authorities have struggled to counter them.
+
+Companies have also found themselves the targets of legends. For years, rumours circulated that a major consumer-products company's moon-and-stars logo was a satanic symbol and that its executives had professed devil worship on television. The company sued people it accused of spreading the story and eventually redesigned its logo. Fast-food chains have repeatedly faced stories about contaminated or bizarre ingredients. Such legends tend to reflect unease about large, faceless institutions, and they are remarkably hard to stamp out once they take hold, since every denial can be read as part of the cover-up.
+
 ## Stage Five: Fading, Reviving, Becoming Entertainment
 
 Legends wear out. When everyone has heard a story, it loses its shock, and tellers stop using it except as a deliberate cliché. The hook-handed killer became a staple of parody and horror films. Some legends are revived for new generations by a film or a viral post; others go dormant and resurface decades later in updated clothes.

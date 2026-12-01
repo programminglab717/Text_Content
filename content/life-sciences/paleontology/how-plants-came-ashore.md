@@ -1,0 +1,47 @@
+# How Plants Came Ashore
+
+Some four hundred million years ago, in what is now Aberdeenshire in northeastern Scotland, a field of low green stems grew around a cluster of hot springs. Mineral-rich water periodically flooded the ground, and as it cooled, silica precipitated out of it, encasing everything it touched. The plants were turned to glassy stone so quickly and so gently that their cells survived intact, along with the fungi living inside their tissues, the tiny arthropods crawling among them, and the spores they were releasing at the moment of their entombment. The deposit, known as the Rhynie chert, was found near the village of Rhynie in the years before the First World War, and it remains one of the most informative windows onto the early history of life on land.
+
+What it shows is a world that was green but very short. The tallest plants at Rhynie were perhaps knee-high, with no leaves and no roots in the modern sense, just slender branching stems tipped with spore capsules. They were among the pioneers of a transition that had begun tens of millions of years earlier and would transform the planet: the movement of plants out of the water.
+
+## The Problem of Air
+
+Life had flourished in the sea for billions of years before any plant took hold on land. The land was not lifeless before then. Films of bacteria, and probably algae and fungi, coated damp surfaces and formed crusts on soils. But complex plants faced a set of serious challenges in moving ashore, and each required evolutionary solutions.
+
+The first was drying out. A plant in water never risks dehydration, while one exposed to air loses water constantly. The earliest land plants evolved a waxy outer layer called a cuticle that slowed this loss. But a waterproof coat creates a second problem, because the plant also needs to take in carbon dioxide from the air for photosynthesis. The solution was the stoma, a pore in the surface flanked by cells that can open or close it, letting gases in while controlling how much water escapes. Stomata appear in some of the earliest plant fossils and are still the basic gas-exchange valves of nearly every land plant.
+
+The second challenge was support. Water holds an organism up; air does not. To grow upward toward the light, a plant needs structural reinforcement. The third was transport. In water, every cell is bathed in what it needs. On land, water is in the soil and light is above it, and a plant that grows tall must move water upward and sugars downward. The fourth was reproduction. Many algae release swimming sperm or spores into the water. On land, spores must survive dry air and harsh sunlight, and the earliest plant spores came with tough, decay-resistant walls made of a substance called sporopollenin.
+
+## Spores Before Plants
+
+That tough spore wall is the reason we can trace the transition back as far as we can. Plant bodies from the earliest stages are extremely rare, but their spores are not. Starting in rocks from the middle of the Ordovician period, roughly 470 million years ago, microscopic spores appear that resemble those of living liverworts, the simplest of today's land plants. They often occur in clusters of two or four, still joined together, which distinguishes them from the spores of later plants. Paleobotanists call them cryptospores.
+
+Their presence implies that plants of some kind, probably small and liverwort-like, were growing in damp places on land well before any recognizable plant body appears in the record. Comparisons of the DNA of living plants support this picture and indicate that land plants descend from a particular group of freshwater green algae, the charophytes, rather than from seaweeds. The colonization of land was a freshwater story, beginning at the margins of lakes, ponds, and streams.
+
+Molecular clocks tend to push the origin of land plants back even further, into the Cambrian. As with animals, there is a gap between what the clocks suggest and what the fossils show, and it is plausible that early land plants were small and soft enough to escape preservation for a long time.
+
+## The First Stems
+
+The oldest widely recognized fossils of upright land plants come from the Silurian period, around 430 million years ago. The best-known is *Cooksonia*, a tiny plant a few centimeters tall consisting of nothing but smooth, forking stems, each branch ending in a rounded or kidney-shaped spore capsule. It had no leaves and no roots, and its stems were so slender that some specimens could hardly have contained much internal plumbing. Yet some well-preserved examples show a central strand of thickened cells that looks like the beginning of a water-conducting system.
+
+That system is the defining feature of vascular plants, the group that includes ferns, conifers, and flowering plants. Its conducting cells, called tracheids, are reinforced with lignin, a tough polymer that resists compression and allows the tubes to carry water under tension without collapsing. Lignin did double duty. It strengthened the transport system and also stiffened the plant as a whole, allowing it to grow taller. Once that combination was in place, the vertical dimension of the land was open for colonization.
+
+The Rhynie chert, from the early Devonian, shows this stage in exquisite detail. Its plants, given names such as *Rhynia* and *Aglaophyton*, had creeping horizontal stems at ground level, with upright branches rising from them. Some had simple conducting tissues. One, *Asteroxylon*, was covered in small scale-like outgrowths and stands near the ancestry of the clubmosses. Thin sections through the stems reveal fungal threads inside the plant cells, forming the branching structures characteristic of the arbuscular mycorrhizal partnerships that most land plants still depend on today. The fungi helped extract nutrients from the thin soil; the plants supplied the fungi with sugar. That alliance appears to be as old as land plants themselves, and it may have been essential to their success.
+
+## A Strange Giant
+
+Not every tall organism of this early landscape was a plant. Scattered through Silurian and Devonian rocks are fossil trunks of something called *Prototaxites*, which could reach heights of several meters, towering over the small plants around it. When it was first described in the nineteenth century it was thought to be a conifer, and the name reflects that guess. Closer study of its internal structure revealed not wood but a dense mass of interwoven tubes, more like the tissue of a fungus or a lichen than of any plant. Its exact nature is still discussed, but for a time it seems to have been the tallest living thing on land, a reminder that the early terrestrial world did not simply look like a miniature version of a modern one.
+
+## Forests
+
+Over the course of the Devonian period, plants grew rapidly in size and complexity. True leaves appeared, roots developed and pushed deeper into the ground, and some lineages began to produce wood through a layer of dividing cells that thickened the trunk year by year. By the middle of the Devonian, the first forests had appeared.
+
+Some of the earliest known were found in New York State. At Gilboa, fossil tree stumps first exposed in the nineteenth century, and found in greater numbers during dam construction in the early twentieth, were much later matched with fossils of their crowns, revealing trees that looked rather like palms or giant tree ferns, with tall trunks and a tuft of branches at the top but no leaves in the modern sense. Not far away, at a site near the town of Cairo, a fossilized forest floor shows the roots of several kinds of trees spreading through an ancient soil, among them *Archaeopteris*, a tree with true wood and flattened leafy branches. In its overall form *Archaeopteris* resembled a modern conifer, though it reproduced by spores rather than seeds. Near the end of the Devonian, the first seed plants appeared, freeing plant reproduction from its dependence on wet ground.
+
+## A Changed Planet
+
+The spread of plants did not merely add a new layer of life to the land. It changed the planet's surface and atmosphere. Roots broke rock apart and, together with fungi and the acids they produced, accelerated chemical weathering. Weathering of silicate rocks draws carbon dioxide out of the atmosphere, and the spread of forests through the Devonian probably contributed to a substantial decline in atmospheric carbon dioxide and to the cooling that followed. Plants stabilized soils and riverbanks, and the character of river systems changed: sediments of the period record a shift from broad, braided channels toward meandering rivers with banks held together by vegetation.
+
+Plants also built a habitat for animals. The arthropods in the Rhynie chert, including mites, early relatives of spiders, and small springtail-like creatures, were living in and feeding on a world that plants had created. The animals that later crawled from the water onto land, including the ancestors of all four-limbed vertebrates, arrived in a place already shaped by a hundred million years of plant pioneering.
+
+The little stems at Rhynie, frozen in silica with their fungal partners still inside them, are a long way from an oak wood or a rainforest. But nearly every feature that made those later forests possible, the cuticle, the stomata, the lignified conducting tubes, the partnership with fungi below ground, is already visible in them.

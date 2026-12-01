@@ -18,13 +18,11 @@ The most famous version is Māori. Ranginui, the sky father, and Papatūānuku, 
 
 The Greek story of Ouranos and Gaia follows a similar logic in a more violent register, with Kronos separating sky from earth by castrating his father. Egyptian tradition depicted the air god Shu holding up the sky goddess Nut, arched over the earth god Geb, in a pose found in many tomb and temple images. World-parent myths frame creation as a separation, a making of space, and often carry an undertone of sorrow: the cosmos exists because something once unified was torn apart.
 
-## The Egg
+## Eggs and Bodies
 
 A third family begins with an egg. In some versions of Chinese myth, the universe begins as a chaotic egg containing the giant Pangu. When he breaks out, the light, clear parts rise to become the sky and the heavy, murky parts sink to become the earth, and Pangu stands between them, growing taller every day to push them apart. Indian texts speak of a golden embryo or cosmic egg, Hiranyagarbha, from which the creator emerges. The Finnish epic Kalevala, compiled by Elias Lönnrot in the nineteenth century from traditional Finnish songs, includes an account of a duck laying eggs on the knee of the water mother; the eggs break, and their pieces become the earth, sky, sun, moon and clouds.
 
 The cosmic egg is a compelling image because it suggests a world that contains its own potential from the start, needing only to hatch. It also implies order emerging from a closed, undifferentiated state, the shell dividing above from below and the yolk becoming something bright and central.
-
-## Made from a Body
 
 A fourth pattern, sometimes overlapping with the others, builds the world from the body of a primordial being. In Norse myth, the gods kill the frost giant Ymir and make the earth from his flesh, the sea from his blood, the mountains from his bones and the sky from his skull. In the Babylonian Enuma Elish, the young god Marduk defeats Tiamat, the primordial salt-water ocean imagined as a monstrous being, splits her body like a shellfish, and makes the heavens from one half and the earth from the other.
 
@@ -37,6 +35,14 @@ These dismemberment myths share an uncomfortable truth: the ordered world requir
 Two more patterns deserve mention. Emergence myths, prominent among Pueblo peoples and the Diné (Navajo) of the American Southwest, describe the first people climbing up through a series of underworlds, often four, each with its own beings and troubles, until they come out through an opening into the present world. The place of emergence may be identified with a specific spot in the landscape. In these stories, creation is less a single act than a journey, with human beings and other creatures moving through successive stages toward the world they now inhabit.
 
 Then there are creation stories in which a supreme being brings the world into existence by word or will. The opening chapter of Genesis is the most widely known: God speaks, and light, sky, sea, land, plants, stars and creatures come into being in an ordered sequence over six days. Later theology developed this into the doctrine of creation from nothing, creatio ex nihilo, though scholars debate whether the Genesis text itself implies a creation from absolute nothingness or the ordering of a pre-existing watery chaos, which would align it more closely with its Near Eastern neighbours. An Egyptian text from Memphis presents the god Ptah creating through thought in his heart and command on his tongue, another case of creation through speech.
+
+## Making People
+
+Creation of the world and creation of humans are often separate episodes, and the second has its own recurring images. Clay is the most common material. In Chinese myth the goddess Nüwa, lonely in the new world, shapes people from yellow earth; growing tired, she drags a cord through mud and flicks it, and the drops become people too. One version explains that the carefully modelled figures became the nobility and the splattered drops became the common folk. In Mesopotamian tradition, humans are formed from clay mixed with the blood of a slain god, so that something divine runs in them. In Greek myth, Prometheus shapes humans from earth and water. In Genesis, God forms the first man from the dust of the ground and breathes life into his nostrils.
+
+The Popol Vuh, the great narrative of the K'iche' Maya of highland Guatemala, recorded in the colonial period, describes a series of failed attempts. The gods first make creatures who cannot speak properly to praise them. Then they make people of mud, who are soft, crumble and dissolve in water. Next they make people of wood, who can speak and multiply but have no hearts or minds and forget their makers; these are destroyed by a flood and attacked by their own animals and cooking pots, and their descendants are said to be the monkeys. Finally the gods make people from maize dough, and these succeed. For a society whose life depended on maize, the choice of material is deeply meaningful: human beings are made of the food that sustains them.
+
+Stories of failed drafts are not unique to the Maya; several traditions imagine the creator trying more than once. They suggest that humanity is not an inevitable product but a result reached after experiment and disappointment, and they often mark the people of the present age as the version that finally worked, at least for now.
 
 ## What the Patterns Reveal
 

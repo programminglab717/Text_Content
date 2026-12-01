@@ -1,0 +1,47 @@
+# What Happens Below a Dam
+
+Below Glen Canyon Dam, at the head of the Grand Canyon, the Colorado River runs green and astonishingly clear. Rafters drift over a bed of cobbles visible meters down, and the water is cold enough to numb a hand in seconds even in the middle of an Arizona summer. It is beautiful, and it is almost entirely artificial. Before the dam was completed in the 1960s, the Colorado through this stretch was a warm, red-brown river, thick with sediment, swinging between violent spring floods and low, bathwater-warm flows in late summer. Its name means colored or reddish in Spanish. The river in the canyon today is a different river, made by a concrete wall upstream.
+
+Discussions of dams usually focus on what they create: reservoirs, electricity, irrigation water, flood protection. What happens downstream gets less attention, partly because the changes are gradual and partly because they are spread along hundreds of kilometers of river. But a large dam rewrites almost every property of the river below it, and the effects can reach all the way to the sea.
+
+## The Missing Sediment
+
+A reservoir is a settling basin. When a sediment-laden river enters still water, it slows and drops its load, sand and gravel near the head of the reservoir, silt and clay farther in. Large reservoirs trap nearly all the sediment that reaches them. The water released from the dam is therefore clear, and clear water has spare capacity to carry sediment. Engineers sometimes call it hungry water.
+
+Hungry water takes what it can find. Immediately below many dams, the river scours its own bed, removing sand and fine gravel and leaving behind a coarse, armored layer of cobbles that the flow cannot move. The channel may deepen, lowering water levels at intakes and leaving older channels and side channels high and dry. Banks may erode. Where the river does pick up sediment from tributaries below the dam, that supply is often too small to make up for what was lost.
+
+In the Grand Canyon, the consequence was the slow disappearance of the sandbars that line the river. These beaches had been rebuilt by every spring flood, which carried enormous quantities of sand from upstream. With the upstream supply cut off and floods eliminated, the bars eroded year after year. They mattered for more than camping. They supported riparian plants, protected archaeological sites from erosion, and created backwater eddies where young native fish could grow in warmer, quieter water.
+
+The effect can extend to the coast. A delta depends on the sediment its river delivers, and a dam far upstream can starve it. Beaches far from any river can be affected too, because rivers supply much of the sand that waves then carry along the shore.
+
+## The Altered Rhythm
+
+A natural river has a characteristic flow regime: the timing, size, duration, and frequency of high and low flows through the year. Ecologists have argued for decades that this pattern is the master variable governing river ecosystems, because the plants and animals in a river have adapted to it. Cottonwoods along western rivers, for example, release their seeds in late spring, timed to land on bare, moist sand exposed as snowmelt floods recede. Many fish spawn in response to rising water or particular temperatures.
+
+Dams usually flatten this regime. Floods are captured and stored, and water is released according to demand rather than season. In rivers used for irrigation, flows may be held high in summer, when the natural river would have been low, and reduced in spring, when it would have flooded. Without floods to scour new ground and deposit fresh sediment, riverbanks become overgrown, channels narrow, and side channels fill in. Along many rivers of the American Southwest, the absence of scouring floods has helped invasive shrubs such as tamarisk spread across banks once kept open by high water.
+
+Dams that generate hydroelectric power often add a second, faster rhythm: hydropeaking. Releases rise during the hours of highest electricity demand and drop at night or on weekends, so the river below may rise and fall by a meter or more every day, like a tide. Organisms stranded in shallows as the water drops can die, and fish that spawn in shallow gravel may have their eggs left dry.
+
+## Cold Water From Deep Places
+
+Most large dams draw water from intakes well below the surface of the reservoir. In summer, a deep reservoir stratifies like a lake, with warm water on top and cold, dense water at the bottom. Releasing from depth means releasing that cold bottom water. The river below can become far colder in summer than it ever was naturally, and somewhat warmer in winter.
+
+For native species adapted to warm, muddy water, this can be disastrous. Several native Colorado River fishes, including the humpback chub, suffered serious declines after Glen Canyon Dam was built, as the cold water below the dam made it difficult for them to spawn and for their young to grow. Ironically, the same cold, clear water created superb habitat for introduced rainbow and brown trout, and the tailwater became a prized trout fishery. Tailwater trout fisheries below dams on rivers across the United States are among the most popular in the country, though they are, in a strict sense, artifacts of the dams. In recent drought years, as Lake Powell dropped, warmer water from nearer the surface began reaching the intakes, and nonnative warm-water predators like smallmouth bass started passing through, creating a new set of problems for the native fish that had survived the cold.
+
+Bottom water can also be low in oxygen and carry dissolved metals or hydrogen sulfide from the reservoir's sediments, which may harm fish below the dam unless releases are aerated. Water spilling over a high dam into a deep plunge pool can trap air under pressure and become supersaturated with dissolved gas, which can cause a condition in fish similar to decompression sickness in divers. Some dams on the Columbia River system have had to modify their spillways to reduce this.
+
+## A Wall Across the Migration
+
+For fish that migrate, a dam is first of all a barrier. Salmon, steelhead, shad, sturgeon, and eels, among many others, need to move between the sea and upstream spawning or rearing habitat. A dam without effective fish passage cuts off everything above it. Fish ladders, lifts, and trap-and-haul programs can help some species, but passage downstream through reservoirs and turbines is often as hard as passage up, and young salmon migrating through a series of slow reservoirs face delays, warm temperatures, and predators.
+
+The most dramatic demonstration of what dams take away has come from removing them. On the Elwha River in Washington State, two dams that had blocked salmon for about a century were taken down in stages in the early 2010s, in what was then the largest dam removal project in the United States. The sediment that had accumulated behind them, millions of cubic meters of sand, silt, and gravel, began moving downstream. The river rebuilt gravel bars and the delta at its mouth grew outward into the Strait of Juan de Fuca, creating new beach and nearshore habitat. Salmon began returning to stretches of river they had not reached in generations. The recovery has not been instantaneous or complete, but the speed with which the river began reassembling itself surprised many observers.
+
+## Trying to Make the River Act Natural
+
+Short of removal, managers have tried to reintroduce some of the missing elements. Beginning in the mid-1990s, Glen Canyon Dam was used for a series of deliberate high-flow releases, artificial floods timed to follow periods when tributaries below the dam had delivered fresh sand to the river. The idea was to lift that sand off the riverbed and deposit it on the banks before it was carried away. The experiments rebuilt some sandbars, at least temporarily, and they became part of a broader adaptive management program for the dam. They also demonstrated the limits: with the main sediment supply permanently trapped in Lake Powell, there is only so much sand to work with.
+
+Elsewhere, environmental flow programs set aside water to mimic seasonal peaks or maintain minimum flows. In 2014, under an agreement between the United States and Mexico, a pulse of water was released into the long-dry channel of the lower Colorado River, and for a short time the river reconnected to the Gulf of California for the first time in many years. The release was modest and temporary, but it showed that a river so heavily regulated that it routinely failed to reach the sea could be partly reanimated by choice.
+
+## Accounting for the Whole River
+
+None of this means dams are simply mistakes. They store water for cities and farms, generate electricity without burning fuel, and protect floodplain communities. But the full cost of a dam is not visible at the dam. It is spread along the river below, in sandbars and spawning grounds, in deltas and estuaries, in the temperature and timing and color of the water. Increasingly, the question asked of an existing dam is not only whether it is safe and productive, but whether its operations can be adjusted to give back some of what the river below has lost, and in some cases whether the dam is worth keeping at all. The green, cold water below Glen Canyon is a reminder that every dam builds two rivers: the one it holds back and the one it lets go.

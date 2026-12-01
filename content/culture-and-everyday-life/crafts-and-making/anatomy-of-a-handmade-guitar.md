@@ -1,0 +1,47 @@
+# Anatomy of a Handmade Guitar
+
+A finished acoustic guitar looks like a simple object: a hollow wooden box with a hole in its face, a neck sticking out of one end, six strings stretched from a bridge to a set of tuning pegs. Pick one up in a luthier's workshop before it is finished, though, and the simplicity disappears. The top, unbraced, is a sheet of spruce so thin that it flexes visibly between finger and thumb and rings when tapped. The sides arrive as straight boards and must be bent into curves. Inside the body, where the player never looks, is a lattice of small wooden braces whose sizes and positions shape how the instrument sounds. A steel-string guitar is under constant tension from its strings, something on the order of the weight of a person pulling on the neck, and it must resist that force for decades while still being light and flexible enough to vibrate freely. Every part of it is a negotiation between strength and responsiveness.
+
+## The Top
+
+The soundboard, or top, is the guitar's voice. When a string vibrates, it moves the bridge, the bridge moves the top, and the top pushes against the air to make sound. The body and the air inside it reinforce and shape the result, but the top does most of the work, so luthiers choose and prepare it with particular care.
+
+Most steel-string tops are spruce, which has a very high stiffness for its weight. Sitka spruce, from the Pacific coast of North America, is the most common; Engelmann spruce and red spruce, also called Adirondack, are prized alternatives with somewhat different characters. Western red cedar is often used as well, especially for classical guitars, and tends to give a warmer, quicker-responding sound. The wood is quartersawn, cut so that the growth rings run perpendicular to the face of the board, which makes it stiffer across the grain and more stable as humidity changes.
+
+Tops are book-matched. A single wedge of wood is sawn down the middle into two thin leaves, which are opened like the pages of a book and glued edge to edge, so that the grain pattern on one side of the guitar mirrors the other. The joined top is then thinned to its final thickness, usually somewhere under three millimeters. Many builders do not work to a fixed figure but thin the top gradually, flexing it and tapping it and listening, until it feels and sounds right for that particular piece of wood, since two boards of the same species can differ considerably in stiffness.
+
+The sound hole is cut, and around it the luthier inlays a rosette, a decorative ring of wood, shell, or other material set into a shallow channel. The rosette is ornamental, but it also reinforces the edge of the sound hole, where the top is weakest and where cracks tend to start.
+
+## Bracing
+
+Underneath the top, the luthier glues a system of braces: thin strips of spruce, carefully shaped. They prevent the top from bulging up behind the bridge and caving in in front of it under the pull of the strings, and they also shape how the top vibrates. Too much bracing and the guitar will be strong but sound choked and dull; too little and it will sound open and lively for a while, then distort or crack.
+
+Most steel-string guitars use some variation of X-bracing, a pattern in which two main braces cross just below the sound hole and run diagonally toward the lower corners of the body, with smaller braces filling in between. X-bracing is associated with the C. F. Martin company, which used it in the nineteenth century, and it became standard on flat-top steel-string guitars when steel strings with their higher tension took over. Classical guitars, strung with nylon at lower tension, typically use fan bracing, a series of thin braces radiating out below the sound hole like the ribs of a fan. The Spanish maker Antonio de Torres, working in the nineteenth century, developed the classical guitar's modern form and is particularly associated with refined fan bracing and a larger body.
+
+Luthiers shape their braces after gluing them in, carving and scalloping them, shaving them into tapered or scooped profiles, to lighten the top in some areas while keeping it stiff where it needs to be. This voicing is the most personal part of building, and different builders develop different approaches. Some tap the top and listen to its ringing, adjusting until it sounds a certain way; some measure deflection under weight; many combine judgment and measurement. Nobody claims it is a fully solved problem.
+
+## Back and Sides
+
+The back and sides form the rest of the body. Traditional choices include rosewood, prized for its rich overtones and its dark, figured appearance, and mahogany, which tends to give a drier, more focused sound. Maple, walnut, koa, and many other woods are also used. Some species of rosewood are now subject to strict international trade restrictions because of overharvesting, and luthiers have increasingly turned to alternatives and to wood from sustainably managed sources.
+
+The sides begin as thin, straight strips. To bend them, the luthier dampens the wood and presses it against a hot bending iron, a metal pipe heated from inside, moving it slowly and bending it gradually until it follows the outline of the body. Alternatively, a heated bending machine presses the side between a form and a heated blanket. Too fast or too hot and the wood scorches or cracks; too cool and it springs back. Once bent, the sides are held in a mold that matches the body shape, and blocks of wood are glued in at the neck and tail ends to join them.
+
+Because the sides are so thin, they cannot offer much gluing surface for the top and back. So the luthier glues in linings, narrow strips of wood along the inside edges. These are often kerfed: sawn partway through at close intervals so they can bend easily around the curves. The linings give a wider surface to which the top and back can be glued.
+
+The back is book-matched like the top and has its own braces, usually a few running straight across, which also keep it slightly arched. With top and back glued on, the body is closed, and its edges are routed for binding: strips of wood or plastic glued around the outer edges, which protect them from knocks and seal the end grain against moisture.
+
+## The Neck
+
+The neck has to stay straight under the constant pull of the strings, which try to bend it forward. Most modern steel-string guitars have an adjustable truss rod inside the neck: a steel rod that can be tightened or loosened with a wrench through the sound hole or at the headstock, counteracting the pull of the strings and letting the player fine-tune the slight forward bow, called relief, that allows the strings to vibrate without buzzing.
+
+Necks are usually made from mahogany or maple, sometimes from several pieces glued together for stability. The headstock may be angled back so the strings press firmly against the nut. The neck joins the body at a block, either with a traditional tapered dovetail joint or, increasingly, with bolts, which makes future repair and adjustment much easier. Guitars need their necks reset occasionally over their lifetimes as the wood shifts under tension, and a joint designed to come apart simplifies that job.
+
+On the face of the neck is the fingerboard, typically of ebony or rosewood, with slots cut across it for the frets. Fret positions follow a strict mathematical rule. Each fret shortens the vibrating length of the string by the amount needed to raise its pitch by a semitone, which works out to a constant ratio, and the twelfth fret falls exactly at the midpoint of the scale length, sounding an octave above the open string. Older makers used approximate rules for laying out frets; modern luthiers use calculated positions and precision slotting templates. Fret wire, with a T-shaped cross section and a barbed tang, is pressed or hammered into the slots, and its ends are filed smooth.
+
+## Setting Up the Sound
+
+The bridge, glued to the top, anchors the strings, and the saddle, a strip of bone or synthetic material set in a slot in the bridge, defines the end of each string's vibrating length. The saddle is not quite perpendicular to the strings. When a string is pressed down to a fret, it stretches slightly and its pitch rises a little more than the fret position alone would predict, and thicker strings are affected differently from thinner ones. So the saddle is set at a slight angle, and its top is often shaped so that each string ends at a slightly different point. This compensation lets the guitar play in tune up and down the neck.
+
+A finish protects the wood: nitrocellulose lacquer has long been common on steel-string guitars, while classical makers often use French polish, a shellac finish built up in many thin coats with a pad. Thinner finishes are generally thought to interfere less with the vibration of the top, though finish also protects the wood from sweat, scratches, and humidity changes.
+
+The last step is setup: adjusting the truss rod, filing the nut slots and shaping the saddle to get the string height right, and making sure every fret is level. A guitar that is beautifully built but badly set up will play poorly, and a modest guitar that is set up well can be a pleasure. The luthier strings it to pitch, plays it, and listens. Then, almost always, the instrument changes over its first months as the wood settles under tension and is played, so that the guitar handed to its owner is still, in a sense, not quite finished becoming what it will sound like.
