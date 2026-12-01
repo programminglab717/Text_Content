@@ -38,6 +38,14 @@ Small pastries complete the picture: fatayer, triangular pies filled with spinac
 
 The supporting cast matters as much as the stars. Pickles, kabees, include the bright magenta turnips colored with a slice of beetroot in the brine, along with cucumbers, peppers, and cauliflower. Olives come in many forms, cracked and marinated, green and black. The raw vegetable plate is not decoration. Crisp cucumber, sharp radish, bitter leaves, and fresh herbs are eaten between bites of richer dishes, cleansing the palate and keeping the meal from becoming heavy.
 
+## Variation Across the Region
+
+Although the core repertoire is shared, every part of the Levant tilts the table in its own direction. Aleppo, historically a great trading city on the routes between the Mediterranean and Mesopotamia, has a reputation as one of the region's most sophisticated kitchens, with a particular fondness for sour fruit, pomegranate molasses, and the mild, oily, crushed red pepper that takes its name from the city. Its large Armenian community, much of it descended from survivors of the genocide of the First World War, added cured meats such as basturma, air-dried beef coated in a paste of fenugreek and paprika, and spicy sujuk sausage, both of which appear on mezze tables in Aleppo and Beirut alike.
+
+Lebanese mezze leans heavily on raw vegetables, herbs, and lemon, and on the mountain traditions of kibbeh and cured lamb preserved in its own fat. Palestinian and Jordanian tables bring their own emphases: olive oil from family groves, often pressed locally and used lavishly; dishes built on freekeh, young green wheat that is roasted while still soft; and dips enriched with yogurt or tahini. Along the coast, fish appears more often, fried small and whole or served with a tahini and lemon sauce called tarator. Inland and in the villages, mezze can be closer to a farmhouse spread, with eggs fried in olive oil, fresh white cheese, and whatever greens are in season.
+
+Season matters more than restaurant menus suggest. In spring, mezze tables fill with green almonds eaten whole and dipped in salt, fresh fava beans, wild greens gathered from hillsides and cooked with onions and olive oil, and small, sour green plums. Summer brings the best tomatoes, cucumbers, and herbs. Autumn is the season for pressing olives and for preserving: drying, pickling, and making the pastes and molasses that carry flavor through the winter.
+
 ## The Logic of the Table
 
 What makes mezze satisfying is that it is built on contrast. A rich, oily dip is followed by a tart, herb-heavy salad. Something fried sits beside something raw. Smooth meets crunchy; hot meets cool. Because everyone eats from the same plates, the meal is also inherently social. There is no individual portion to finish, no fixed order, only a shared table that people work through at their own pace, with someone always nudging a plate toward a guest.
