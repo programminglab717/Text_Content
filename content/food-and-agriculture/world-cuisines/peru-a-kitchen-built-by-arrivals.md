@@ -1,0 +1,47 @@
+# Peru: A Kitchen Built by Arrivals
+
+The most Peruvian lunch in Lima might be a plate of lomo saltado. Strips of beef are seared in a smoking wok with red onion, tomato wedges, and slivers of yellow chili, splashed with soy sauce and vinegar, and finished with a scatter of cilantro. The juices run into a pile of French fries on one side of the plate and a mound of white rice on the other. Every element in the dish has a story. The potato is Andean, domesticated in the highlands thousands of years ago. The beef, onion, and vinegar arrived with the Spanish. The wok and the soy sauce came with Chinese laborers in the nineteenth century. The chili is native. The fries, cut and fried in the European manner, are a borrowing returned home. Nobody in Lima thinks of the dish as fusion. It is simply lunch.
+
+Peru's cuisine has become one of the most celebrated in the world over the last few decades, and part of the reason is that it tells a story of the country itself: a meeting of an ancient Andean agricultural civilization with waves of newcomers, some of whom came willingly and many of whom did not.
+
+## The Vertical Larder
+
+The foundation is geography. Peru stacks remarkably different environments on top of one another within short distances. There is a narrow desert coast, made habitable by rivers descending from the mountains and fed by one of the richest fishing grounds on Earth, where the cold Humboldt Current wells up nutrients along the shore. There are the high Andes, with their valleys, slopes, and cold plateaus, where agriculture reaches altitudes that would defeat most crops. And there is the Amazon basin to the east, warm, wet, and dense with fruit, fish, and game.
+
+Andean peoples learned to farm this vertical landscape over thousands of years, cultivating different crops at different elevations and building terraces to create flat ground on steep slopes. The potato was domesticated in the region around Lake Titicaca, and Andean farmers developed an enormous diversity of varieties, varying in color from white to yellow to deep purple and in texture from floury to waxy, each suited to particular conditions and uses. They also developed chuño, potatoes freeze-dried by leaving them out in the bitter cold of high-altitude nights, trampling them to squeeze out water, and drying them in the sun, a technique that allowed potatoes to be stored for years. Quinoa and other hardy grains, many kinds of maize including varieties with huge, chewy kernels, beans, squash, and the guinea pig, raised in household kitchens and eaten on special occasions, completed the highland larder.
+
+Chilies, known in Peru as ají, are central and distinctive. Ají amarillo, a fruity, golden-orange pepper, colors and flavors a large share of Peruvian dishes. Ají panca, dark red and dried, is smoky and mild. Rocoto, a fleshy, thick-walled pepper with black seeds, can be fiercely hot and is often stuffed and baked in Arequipa.
+
+## The Spanish and the African
+
+The Spanish conquest in the sixteenth century brought devastation to the Andean world, and it also brought new foods: cattle, pigs, sheep, and chickens; wheat, rice, onions, garlic, and citrus; olive oil, sugar cane, and grapes. Grapes grew well in the irrigated valleys of the southern coast, and from them came the clear grape brandy called pisco, now the base of the national cocktail.
+
+The Spanish also brought enslaved Africans, many of whom worked on coastal plantations and in the households of Lima, and their influence on coastal cooking was profound. Afro-Peruvian cooks are widely credited with dishes such as anticuchos, skewers of beef heart marinated in vinegar, ají panca, garlic, and cumin and grilled over charcoal, a way of making a cheap, discarded cut delicious. Tacu tacu, a fried cake of leftover rice and beans, and many stews of the southern coast carry the same heritage.
+
+Ceviche, the dish that has become Peru's emblem abroad, belongs to the coast and to this period of mixing. In its classic form, raw fish is cut into pieces and dressed with the juice of small, sharp Peruvian limes, salt, red onion, and chili, which together firm and whiten the flesh. Some historians argue for pre-Hispanic antecedents, fish prepared with salt, chili, and the juice of local fruits, but the limes and onions that define the modern dish came from the Old World. The milky, sharp, fishy marinade left in the bowl is called leche de tigre, tiger's milk, and is drunk on its own as a restorative. A plate of ceviche is typically served with boiled sweet potato and large-kerneled corn, both native, to soften the acidity.
+
+## The Chinese Arrival
+
+The next wave came in the middle of the nineteenth century, when Peru, hungry for labor as slavery was being abolished, recruited large numbers of indentured workers from southern China. Tens of thousands of Chinese men came under harsh contracts to work on sugar and cotton plantations, in the guano deposits of the offshore islands, and on railroads. Conditions were often brutal. Over time, many who survived their contracts settled in Lima and other towns, opened shops and eating houses, and became part of the fabric of urban life.
+
+They brought ginger, scallions, and soy sauce, and the technique of stir-frying in a wok over high flame. They also began growing Chinese vegetables locally. The result was a cooking style Peruvians call chifa, a word widely believed to derive from a Cantonese phrase for eating a meal. Chifa restaurants are now found throughout the country, from the capital's old Chinatown to small towns in the provinces, and some of their dishes have crossed entirely into the national mainstream. Arroz chaufa, Peruvian fried rice, is as common as anything on the table, and lomo saltado, though its exact origins are argued over, is the most famous example of wok technique applied to Peruvian ingredients.
+
+## The Japanese Arrival
+
+Japanese immigrants began arriving around the turn of the twentieth century, also initially to work on coastal plantations. Like the Chinese, many later moved into commerce and settled in Lima. Their community, known as Nikkei, developed its own cooking at the intersection of Japanese technique and Peruvian ingredients.
+
+Nikkei cooks brought a profound comfort with raw fish and a different set of knife skills. Tiradito, slices of raw fish cut thin in the manner of sashimi and dressed with a chili-citrus sauce rather than cubed and marinated, is often attributed to this influence. Many cooks also believe the Japanese preference for barely cured fish nudged ceviche toward its modern form, in which the fish spends only minutes in lime juice rather than hours, keeping its center tender and translucent. Whether or not that attribution is precisely right, Nikkei cooking has become recognized as a distinct branch of Peruvian cuisine, with its own restaurants and its own dishes that pair octopus with olive-based sauces or fish with soy, miso, and ají.
+
+Italian immigrants, too, left their mark. Tallarines verdes, noodles in a green sauce of basil and spinach blended with fresh cheese, is a Peruvian descendant of Genoese pesto, and the sweet bread panetón is a fixture of Peruvian Christmas.
+
+## The Creole Table
+
+Out of all this mixing came what Peruvians call cocina criolla, the creole cooking of the coast, which draws on every layer. Causa limeña is a cold terrine of mashed yellow potato seasoned with lime and ají amarillo, layered with chicken, tuna, or crab and avocado. Papa a la huancaína, named for the highland city of Huancayo, smothers boiled potatoes in a creamy sauce of fresh cheese, ají amarillo, and evaporated milk. Ají de gallina is shredded chicken in a thick, golden sauce of chili, bread, nuts, and cheese. Each combines native potatoes and chilies with European dairy, bread, or meat.
+
+The highlands keep their own traditions, including pachamanca, in which meats, potatoes, broad beans, and corn are cooked together in a pit lined with hot stones and covered with earth. The Amazon contributes juane, rice and chicken wrapped in a bijao leaf, and fish such as the enormous paiche.
+
+## A Boom and Its Meaning
+
+Peruvian food was long appreciated mostly by Peruvians. That began to change around the turn of the twenty-first century, when a generation of chefs, of whom Gastón Acurio became the most visible, set out to present the country's cooking as a source of national pride and to bring it to the attention of the world. Restaurants in Lima began appearing on international lists, food festivals drew large crowds, and gastronomy became something Peruvians talked about as a shared achievement in a country that had endured economic crisis and political violence in the preceding decades. Cooking schools multiplied, and young people who might once have aspired to more conventional professions trained as chefs.
+
+Critics have pointed out that the boom's benefits have not always reached the farmers and fishers who supply its ingredients, and that the celebration of indigenous products sometimes sits awkwardly beside the continuing marginalization of indigenous communities. Those are fair concerns. But the cuisine at the center of the boom is real, and what makes it remarkable is how it absorbed its arrivals. A plate of lomo saltado does not keep its Chinese, Spanish, and Andean parts separate. It cooks them together in a hot pan until they become a single thing.

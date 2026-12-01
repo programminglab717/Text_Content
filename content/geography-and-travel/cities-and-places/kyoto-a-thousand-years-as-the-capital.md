@@ -1,0 +1,47 @@
+# Kyoto: A Thousand Years as the Capital
+
+In the summer of 1945, the name Kyoto sat near the top of a short list of Japanese cities being considered as targets for the atomic bomb. It was large, it had industry, and it had been relatively untouched by conventional bombing, which made it useful for measuring the weapon's effects. It was removed from the list largely at the insistence of the American Secretary of War, Henry Stimson, who argued that destroying Japan's old imperial capital and the center of its cultural life would be a lasting wound. Nagasaki took its place. The decision is one of the strangest hinges in the history of any city, and it is the main reason that a visitor to Kyoto today can walk through neighborhoods of wooden houses whose basic pattern would be recognizable to someone from several centuries ago.
+
+But Kyoto's survival in 1945 was only the latest episode in a long story of destruction and rebuilding. The city has burned, been sacked, been abandoned in part, and been reinvented more than once. What persisted through all of it was a plan laid out at the end of the eighth century and a set of habits that grew up inside that plan.
+
+## A Grid in a Basin
+
+In 794 the Emperor Kammu moved his court to a new site in a basin in the hills of central Honshu and named it Heian-kyō, the capital of peace and tranquility. The court had moved frequently in the preceding decades, partly to escape the influence of powerful Buddhist monasteries around the old capital at Nara. The new site had advantages. Mountains closed it in on the north, east, and west, providing protection and, according to the geomantic principles borrowed from China, a favorable arrangement. Rivers ran down either side of the basin, the Kamo on the east and the Katsura on the west, supplying water.
+
+The city was laid out as a rectangle on a strict grid, modeled on the Tang dynasty capital of Chang'an. A broad central avenue ran north to south from the main gate to the palace enclosure at the top of the city, dividing it into a left capital and a right capital, named from the emperor's point of view looking south. Streets crossed at right angles, numbered from north to south, and the numbering survives in the modern city's major east-west avenues, such as Shijō and Gojō, the Fourth and Fifth Avenues.
+
+The plan was more ambitious than the ground. The western half of the city, the right capital, was low and marshy and never filled in as intended. Over the centuries it reverted in large part to farmland, and the city's center of gravity drifted east toward the Kamo River and the slopes of the eastern hills, where temples and aristocratic villas clustered. The imperial palace itself moved several times after fires. Kyoto was never quite the symmetrical city its founders drew, but the grid gave it a framework that every later rebuilding respected.
+
+## The Court and Its Culture
+
+For roughly four centuries the Heian court presided over one of the most refined aristocratic cultures in world history. Its literature, including Murasaki Shikibu's *Tale of Genji* and Sei Shōnagon's *Pillow Book*, describes a small world of poetry contests, carefully layered robes, moon-viewing, and exquisitely calibrated social judgments. Political power, meanwhile, slid away from the emperors toward regent families and, eventually, toward the military households of the provinces.
+
+When the first shogunate established itself at Kamakura in the late twelfth century, real government moved east, but Kyoto remained the imperial seat and a center of religion and craft. The Ashikaga shoguns returned the military government to Kyoto in the fourteenth century and built some of the city's most famous monuments, including the Golden Pavilion of Kinkaku-ji and, later, the more austere Silver Pavilion of Ginkaku-ji. Zen temples flourished, and with them the arts of the dry landscape garden, ink painting, and the tea ceremony.
+
+## Ruin and Reconstruction
+
+In 1467 a succession dispute within the Ashikaga house broke into open war in the streets of Kyoto. The Ōnin War lasted a decade, and it was fought largely inside the city. Armies camped in temple grounds and burned whole districts to deny them to the enemy. By the time the fighting ended, much of Kyoto lay in ashes, and the conflict had spread outward to inaugurate more than a century of civil war across Japan.
+
+The city's revival came in the late sixteenth century under the unifier Toyotomi Hideyoshi, who reorganized Kyoto with energy. He rearranged street blocks, inserting new north-south lanes to divide the large square blocks of the old grid into narrower rectangles, and gathered many temples into a district along the city's eastern edge. He also surrounded the city with an earthen rampart and moat, the Odoi, fragments of which can still be found. Under the Tokugawa shoguns, who ruled from Edo from the early seventeenth century, Kyoto settled into the role it would keep for more than two hundred and fifty years: the emperor's home, the center of luxury crafts, and the arbiter of taste, while political power and an increasing share of commercial life lay elsewhere.
+
+## The Merchant Town
+
+Much of what visitors now recognize as old Kyoto comes from this period of merchant prosperity. The machiya, the city's traditional townhouses, are long and narrow, with a shop or workroom at the street front and living quarters stretching back behind it, often around one or more small interior gardens that bring light and air into the depths of the building. Locals sometimes call them eel beds. Their shape reflects the way urban lots were assessed and divided, with street frontage at a premium. Their facades, with slatted wooden lattices that let residents see out without being seen, give Kyoto's older streets their characteristic rhythm.
+
+The crafts concentrated in particular quarters. The Nishijin district in the northwest became the center of luxurious silk weaving for kimono and obi. Potters produced Kyoto wares in the eastern hills below Kiyomizu-dera. Lacquerers, fan makers, doll makers, and makers of Buddhist altar fittings each had their streets. In Gion, near the Yasaka Shrine, teahouses grew up to serve pilgrims and pleasure-seekers, and the world of the geiko, as Kyoto calls its geisha, and their apprentices, the maiko, took shape there.
+
+The city's festivals anchored the year. The Gion Matsuri in July, whose origins go back to rituals against epidemic disease in the ninth century, fills the downtown streets with enormous wheeled floats belonging to individual neighborhoods, each maintained across generations. In August, fires lit on the mountainsides around the basin, including the great character for "large" on the eastern hills, send off the spirits of the dead at the end of the Obon season.
+
+## The Capital Leaves
+
+In 1868 the Meiji Restoration brought down the Tokugawa shogunate, and within a short time the young emperor moved to Edo, renamed Tokyo, the eastern capital. Kyoto lost its imperial court after more than a thousand years. Its population fell, and for a time it seemed possible that the city would simply decline into a provincial backwater.
+
+It responded with a burst of modernization. One of the boldest projects was a canal from Lake Biwa, across the mountains to the east, completed around 1890. The canal brought water for drinking, irrigation, and transport, and it powered one of the earliest commercial hydroelectric plants in Japan. That electricity ran the country's first electric streetcar line, which began operating in Kyoto in the mid-1890s. Part of the canal's route through the eastern hills survives as the tree-lined channel along which the Philosopher's Path now runs, a walk named for the scholar Nishida Kitarō, who used to stroll there.
+
+## Living Inside a Monument
+
+Today Kyoto is a modern city of well over a million people, with universities, electronics companies, and a central station of glass and steel. Its historic temples, shrines, and gardens, seventeen sites in and around the city, are inscribed together on the UNESCO World Heritage list. That combination creates constant tension. Many machiya have been demolished over the decades for apartment blocks and parking lots, and preservationists have worked to slow the loss through subsidies, restoration programs, and conversions of old houses into shops and guesthouses. The city has adopted height limits and rules on signage to protect views of the surrounding mountains, a recognition that the hills enclosing the basin are as much a part of Kyoto's identity as any building.
+
+Tourism has become the other pressure. In the years before and after the pandemic, crowds in Gion and around the most famous temples grew so dense that residents complained of being unable to board their own buses, and the city has experimented with measures to spread visitors out and restrict access to private lanes. The paradox is a familiar one in historic cities: the qualities that draw visitors are those most easily overwhelmed by them.
+
+Yet ordinary life persists. Early in the morning, before the tour groups arrive, an old woman sweeps the stone in front of her doorway and sprinkles it with water, as her neighbors on either side are doing. A monk in a straw hat walks his alms route. Delivery vans thread the narrow lanes laid down by Hideyoshi. The grid that Kammu's surveyors drew twelve centuries ago still tells people which way is north and which avenue is the Fourth.
