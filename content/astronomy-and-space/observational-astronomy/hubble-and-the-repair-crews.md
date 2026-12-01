@@ -1,0 +1,45 @@
+# Hubble and the Repair Crews
+
+The first images from the Hubble Space Telescope, released in 1990 a few weeks after launch, were supposed to be a triumph. Instead, engineers looking at test images of stars saw something deeply wrong. A star should have appeared as a sharp point with a tight core. What came back was a point surrounded by a broad, hazy halo, as though seen through a smudged window. The telescope that had been promised to show the universe with unprecedented clarity was, by the standards it had been built to meet, out of focus, and no amount of adjusting the focus fixed it.
+
+The story of how that flaw happened, and how it was repaired by astronauts working in orbit, is one of the strangest in the history of science. It is also the reason Hubble became the most famous telescope ever built. A space telescope that could be visited, repaired, and upgraded over nearly two decades turned out to be a very different kind of instrument from one launched and left alone.
+
+## An Old Idea, a Long Road
+
+The case for putting a large telescope above the atmosphere was made in detail by the astrophysicist Lyman Spitzer in the 1940s, more than a decade before the first satellite reached orbit. He pointed out that a telescope in space would escape the blurring of atmospheric turbulence and would be able to observe ultraviolet and infrared light that never reaches the ground. For years the idea seemed impractical. By the late 1960s and 1970s, with the space program maturing, it became a real project, and Spitzer spent much of his career lobbying for it.
+
+The road was long and expensive. The project faced repeated budget fights in Congress, the main mirror was reduced in size from early plans to about 2.4 meters, and the launch was delayed by years, most painfully by the loss of the space shuttle Challenger in 1986, which grounded the shuttle fleet. Through all of this, one design decision held: Hubble would be built to be serviced. It was placed in a low orbit the shuttle could reach, and many of its components were designed as modules that an astronaut in a pressurized suit and bulky gloves could unbolt and replace. That decision, made partly in anticipation of upgrades, would save the mission.
+
+## A Flaw Measured in Fractions of a Hair
+
+An investigation after launch traced the problem to the primary mirror. It had been ground and polished with extraordinary smoothness, but to the wrong shape. The error was tiny, a matter of a couple of millionths of a meter near the edge of the mirror, far less than the width of a human hair. For a telescope designed to work near the theoretical limit of its optics, it was catastrophic. The mirror suffered from spherical aberration: light striking the outer parts came to focus at a slightly different point from light striking the center, so no single focus position could bring the whole beam together.
+
+The cause was a testing instrument. During manufacturing, the shape of the mirror had been checked with a device called a null corrector, an arrangement of optical elements designed so that a perfectly shaped mirror would produce a simple, recognizable pattern. One element of that device had been positioned slightly wrong. The mirror had been polished, with great care, to match a flawed reference. Other, cruder tests had hinted at a discrepancy, but they were set aside in favor of the instrument believed to be more precise.
+
+The failure was a public embarrassment. Hubble became the subject of late-night comedy routines, and the agency that had spent years promoting it faced harsh questions. Yet the flaw had one redeeming feature: it had been made very precisely. Because the mirror's shape was wrong in a smooth, well-defined way, the exact error could be calculated from the images themselves and from the flawed test equipment, which was still in storage. And an error that can be measured exactly can, in principle, be corrected exactly, the same way eyeglasses correct the eye.
+
+## Eyeglasses for a Telescope
+
+The fix was installed during the first servicing mission, flown by the shuttle Endeavour in December 1993. Astronauts made a series of long spacewalks, working in the cargo bay with the telescope clamped in place. They replaced Hubble's main camera with a new one, the Wide Field and Planetary Camera 2, whose internal optics had been built with a compensating error designed to cancel the flaw in the primary mirror. They also installed a device called COSTAR, a set of small, precisely shaped mirrors on deployable arms that reached into the light path of the other instruments, giving each of them its own corrective optics. To make room, they removed one of the original instruments.
+
+They also replaced the solar arrays, which had been flexing as the telescope passed between sunlight and shadow and causing it to jitter, along with gyroscopes and electronics. The mission was rehearsed for months and carried a heavy weight of expectation. When the first corrected images came back early in 1994, the stars were sharp. The difference between before and after was visible at a glance, and the agency released the comparisons widely.
+
+## A Telescope That Kept Getting Better
+
+After the first mission, the servicing visits became something different: not repairs of a broken telescope but upgrades of a working one. Crews returned in 1997, 1999, and 2002, replacing worn gyroscopes and failed components, installing new science instruments with better detectors, and adding capabilities the original telescope never had, including a near-infrared camera. Each new instrument incorporated the correction for the primary mirror in its own optics, so COSTAR was eventually no longer needed.
+
+Hubble's most famous early images date from these years. In 1995 the director of the institute that ran its science operations, Robert Williams, used discretionary observing time to point the telescope at a tiny, apparently empty patch of sky near the Big Dipper for many days, collecting light through several filters. Some colleagues worried this would be a waste. The resulting Hubble Deep Field showed thousands of galaxies in a region of sky no bigger than a grain of sand held at arm's length, many of them seen as they were when the universe was young. It became one of the most reproduced scientific images ever made, and it was followed by deeper and wider fields in later years. The same year, an image of columns of gas and dust in the Eagle Nebula, often called the Pillars of Creation, gave the public an icon.
+
+## The Mission That Almost Did Not Fly
+
+After the loss of the shuttle Columbia in 2003, the agency's leadership decided that a further servicing mission was too risky. Unlike missions to the space station, a flight to Hubble's orbit offered no safe haven if the shuttle were damaged. The decision, which would have left Hubble to degrade and eventually fail, drew strong protest from astronomers and the public. A robotic servicing mission was studied and judged too difficult. A later administrator reversed course, and the final servicing mission flew in 2009 with a second shuttle prepared on another launch pad in case a rescue were needed.
+
+That last mission was perhaps the most ambitious. Besides replacing batteries and gyroscopes and installing two new instruments, astronauts repaired two existing instruments that had never been designed to be opened in space. Removing dozens of tiny screws from an electronics panel while wearing pressurized gloves required custom tools and careful planning, and at one point a stubborn bolt on a handrail nearly derailed the work until it was simply wrenched free. The repairs succeeded.
+
+## A Long Afternoon
+
+With the shuttle retired in 2011, no further visits have been possible, and Hubble has been running on what it received in 2009. Components have aged. Its gyroscopes, which it needs to point precisely, have failed one by one, and in 2024 the telescope was switched to a mode that uses a single gyroscope, sacrificing some scheduling flexibility to extend its life. Its orbit is slowly decaying from atmospheric drag, and without a boost it will eventually reenter.
+
+Yet it continues to produce science, often working alongside the James Webb Space Telescope, which observes mainly in the infrared and sits far beyond the reach of any repair crew. Hubble's ultraviolet and visible capabilities complement Webb's rather than duplicating them. Its long record also has value on its own: decades of observations of the same objects reveal changes no single snapshot could show.
+
+There is something unusual about how Hubble is remembered. Most scientific instruments are judged by their best results. Hubble is also remembered for its worst moment, the blurry stars of 1990, and for the sight of astronauts in the shuttle's cargo bay, tethered against a backdrop of Earth, swapping out its parts like mechanics. The telescope's reputation rests on both, because the flaw is what proved the value of being able to reach it.

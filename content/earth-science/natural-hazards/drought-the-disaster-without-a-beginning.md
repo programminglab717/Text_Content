@@ -1,0 +1,45 @@
+# Drought, the Disaster Without a Beginning
+
+An earthquake has a timestamp. So does a tornado, a tsunami, a dam failure. You can say where you were when it happened. Drought is different. No one remembers where they were when the drought started, because nothing happened. A spring came with a little less rain than usual, then a summer that seemed only somewhat dry. A reservoir drew down a bit further than in a normal year and did not quite refill over the winter. Wells had to be deepened. Then one day, many months in, someone notices that the cattle are being sold off at a loss, that the river has dropped to a trickle, that the town is talking about rationing, and it becomes clear that the disaster has been underway for a long time.
+
+This slowness is the defining fact of drought, and it shapes everything about how people experience it, measure it, and respond to it. Drought kills crops, livestock, forests, and sometimes people, and over long stretches of history it has toppled more societies than any sudden catastrophe. Yet it often fails to register as an emergency until the damage is done.
+
+## Not Enough of What, Compared to What
+
+The first difficulty is definitional. Drought is not the same as aridity. A desert receiving almost no rain is not in drought; it is a desert, and its plants, animals, and people are adapted to that. Drought is a shortfall relative to what is normal for a place and what the place has come to depend on. A month without rain is routine in a Mediterranean summer and would be extraordinary in the tropical rainforest.
+
+Hydrologists and planners usually distinguish several kinds. Meteorological drought is simply a period of below-normal precipitation. Agricultural drought begins when soil moisture falls short of what crops need during their growing season, which depends not just on rainfall but on its timing, on temperature, and on how fast water evaporates from soil and transpires through leaves. Hydrological drought shows up in rivers, lakes, reservoirs, and aquifers, and it lags the others, sometimes by many months, because these stores fill and drain slowly. And socioeconomic drought describes the point at which water shortages begin to affect people's livelihoods and the economy, which depends as much on how much water a society demands as on how much nature supplies.
+
+These stages do not always line up. A brief, intense dry spell during the weeks when corn is pollinating can wreck a harvest while reservoirs stay full. Conversely, a few wet months can green up pastures while groundwater levels continue to fall. Ending a drought is as murky as starting one; a heavy rain may relieve the soil while doing almost nothing for a depleted aquifer.
+
+## How Droughts Hold On
+
+Meteorologically, many droughts trace back to persistent patterns in the atmosphere. A large ridge of high pressure that settles over a region and refuses to move will steer storm systems around it, suppress the rising air needed to form rain clouds, and bring clear skies and heat. Such blocking patterns can lock in for weeks or months. Shifts in ocean temperatures, such as those associated with El Niño and La Niña in the Pacific, tilt the odds of drought in regions far away, which is why seasonal forecasters watch the tropical oceans closely.
+
+Once a drought begins, it tends to reinforce itself. When soils are moist, much of the sun's energy goes into evaporating water, which cools the surface and humidifies the air. When soils dry out, that energy goes instead into heating the ground and the air above it. Temperatures rise, the air becomes thirstier, the remaining moisture is drawn out faster, and the region's own contribution of water vapor to future rainfall shrinks. Heat and drought feed each other, which is why the two so often arrive together.
+
+Rising temperatures have added a new dimension. Even if rainfall in a region holds steady, warmer air draws more water from soils, plants, and reservoirs, so the same precipitation leaves less behind. Researchers increasingly describe some recent droughts as hot droughts, in which heat rather than a lack of rain does much of the damage. A related phenomenon, sometimes called flash drought, occurs when a stretch of intense heat, wind, and sun dries out soils within a few weeks, catching farmers who began the season with adequate moisture.
+
+## Plows, Dust, and Human Amplifiers
+
+The North American Dust Bowl of the 1930s is often told as a story of drought, and drought was certainly part of it: several years of low rainfall across the southern Great Plains. But the catastrophe was made by people as much as by weather. In the decades before, a wave of settlers and investors had plowed up millions of acres of native grassland to plant wheat, encouraged by high prices and a run of wetter years. The deep-rooted prairie grasses that had held the soil in place through earlier droughts were gone. When the rains failed, the bare fields dried out and the wind lifted the topsoil away in vast black clouds that rolled across the plains and, on some days, darkened the skies over eastern cities.
+
+The response reshaped American agriculture. The federal government created the Soil Conservation Service in the mid-1930s, and farmers were encouraged and paid to adopt contour plowing, crop rotation, strip cropping, and windbreaks of planted trees. Some of the most damaged land was bought back and returned to grass. When severe drought returned to the plains in the 1950s, the land held far better.
+
+The lesson recurs across many droughts. The physical shortfall of water is one thing. What turns it into disaster is usually some combination of how land is used, how much water a society has committed itself to consuming, and who bears the losses. The economist Amartya Sen argued, through careful study of famines, that mass starvation is often less a matter of absolute food shortage than of people losing the means to obtain food: their wages collapse, the price of grain soars, their livestock become worthless. Drought may start the chain, but social and economic arrangements decide where it ends.
+
+## The Long Memory of Trees
+
+The instrumental record of rainfall covers little more than a century in most places, which is too short to show the full range of what a region's climate can do. Tree rings extend that record far back. In many dry regions, trees grow wide rings in wet years and narrow ones in dry years, and by matching ring patterns across living trees, old timbers, and preserved wood, researchers have assembled year-by-year histories of moisture stretching back over a thousand years.
+
+These records have been sobering. They show that the American Southwest, for instance, experienced megadroughts in past centuries that lasted for decades and were more severe than anything in the period since European settlement. Some coincided with upheavals among the region's peoples, including the abandonment of cliff dwellings and farming communities in the late thirteenth century. Water allocations in the western United States were negotiated during the early twentieth century, in what the tree rings now suggest was an unusually wet stretch, so the legal promises made about how much water rivers would supply turned out to be more generous than the rivers could reliably deliver.
+
+## Living Through a Slow Emergency
+
+Responding to drought means acting before the crisis feels urgent, which runs against the grain of how institutions work. Monitoring helps. Agencies now combine rainfall, soil moisture, streamflow, satellite views of vegetation health, and reports from people on the ground into regularly updated maps that classify drought by severity. Those maps trigger relief payments, water restrictions, and emergency declarations, giving a creeping hazard something like the formal shape of an event.
+
+Cities have learned to plan for it. When Cape Town faced the prospect, during a multiyear drought late in the 2010s, of its taps running dry on a date officials publicly called Day Zero, residents cut their water use dramatically through restrictions, pricing, and a sense of shared emergency. The reservoirs held out until the rains returned. The episode showed both how vulnerable a modern city can be and how much demand can fall when people believe the threat is real.
+
+Groundwater is the great hidden buffer, and the great hidden cost. During drought, farmers and towns pump harder from aquifers to make up for failing surface supplies. That keeps crops alive in the short term but lowers water tables, sometimes permanently where aquifers recharge slowly over thousands of years. In some heavily pumped valleys, the land itself has sunk as the drained sediments compact, a scar that remains long after the rains come back.
+
+Drought ends the way it starts, without ceremony. A wet winter, a good monsoon, a run of storms. The rivers rise, the fields green, and the urgency fades well before the aquifers have recovered or the lessons have been written into practice. Then the cycle of forgetting begins again, and the next dry year arrives looking, at first, like nothing at all.

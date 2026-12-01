@@ -36,6 +36,14 @@ Beyond the solar system, start with bright star clusters. The Pleiades are best 
 
 Galaxies are the hardest category for beginners, because most appear as faint, featureless smudges unless the sky is dark. The Andromeda Galaxy is visible to the naked eye from reasonably dark sites, and a few others are within reach of modest telescopes. Seeing them is less about detail than about knowing what you are looking at: light that left those stars millions of years ago, arriving at last at your eye.
 
+## Picking Your Nights
+
+Not every clear night is equally good, and learning to read conditions saves a lot of disappointment. Two separate qualities matter. Transparency is how clear the air is, how free of haze, smoke, and humidity; it determines how faint an object you can see. Seeing is how steady the air is; it determines how sharp the planets and the Moon look at high magnification. The two do not always go together. The crisp, sparkling nights after a cold front passes often have superb transparency but turbulent air, while hazy, still summer evenings can deliver remarkably steady planetary views through a milky sky.
+
+The Moon is the other great variable. Around full moon, its glare brightens the whole sky and hides faint galaxies and nebulae, even far from city lights. Those nights are best spent on the Moon itself, the planets, and double stars. The week or so around new moon is the time to chase faint objects, and observers in clubs plan their dark-site trips around it.
+
+Dress for much colder weather than the thermometer suggests. Standing still for hours on a clear night, with heat radiating away into the sky, is colder than it sounds, and being uncomfortable cuts sessions short faster than anything else. Warm boots, a hat, and layers matter more than any accessory. Let the telescope cool too; carried out of a warm house, its optics will produce wavering images until they reach the outside temperature. On humid nights dew can form on exposed lenses and mirrors, and a simple shield extending the tube past the front lens slows it considerably.
+
 ## Finding Your Way Around
 
 The core skill of visual astronomy is star hopping: using a chart to move step by step from a bright, easily found star to a fainter target, following patterns of stars along the way. It is slow at first and becomes faster and more satisfying with practice. A good atlas at an appropriate scale and a finder scope or a simple non-magnifying pointing device make it much easier.

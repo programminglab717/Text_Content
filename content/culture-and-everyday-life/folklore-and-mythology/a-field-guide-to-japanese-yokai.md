@@ -28,6 +28,14 @@ The tanuki, an animal often called a raccoon dog in English, is the fox's jollie
 
 Cats, too, can become yokai. A cat that lives long enough may grow a forked tail and become a nekomata, capable of walking upright, reanimating corpses and speaking. The bakeneko, a broader category of supernatural cat, appears in tales of cats taking the place of murdered household members.
 
+## Oni
+
+The oni is the closest thing in Japanese folklore to an ogre or demon in the European sense, and it is the yokai most likely to be met by children, because every February it is driven out of homes across Japan. At Setsubun, the festival marking the turn of the seasons in the old calendar, families throw roasted soybeans out of the door and around the house, shouting a phrase that means "demons out, good fortune in." Often a parent wears an oni mask and plays the part of the target.
+
+The standard image of the oni is a large, muscular figure with red or blue skin, horns, fangs, wild hair, and a loincloth of tiger skin, frequently carrying an iron club studded with spikes. A commonly cited explanation for the horns and the tiger skin ties them to the northeast, the direction traditionally considered unlucky, the kimon or "demon gate." In the old system that labelled directions with animals of the zodiac, the northeast falls between the ox and the tiger, and so the demon from that direction has the horns of one and wears the skin of the other.
+
+Oni appear in medieval legend as man-eating raiders. The most famous, Shuten-dōji, was said to have lived on a mountain near Kyoto, abducting young women from the capital, until the warrior Minamoto no Raikō and his retainers, disguised as mountain ascetics, gained his trust, drugged his sake, and cut off his head. In the folktale of Momotarō, the peach boy sets out with a dog, a monkey and a pheasant to defeat the oni of a distant island and returns with their treasure. Yet even oni are not purely evil. In some regions they are protective figures, and in certain festivals people dressed as oni bless households rather than threaten them.
+
 ## Haunted Objects and Ominous Presences
 
 One of the most distinctive categories is tsukumogami, household objects that acquire a spirit after long use, often said to happen when an item reaches a hundred years of age. Umbrellas hop on one leg with a single eye and a lolling tongue. Paper lanterns split open into grinning mouths. Old sandals, teakettles and musical instruments come alive. Some scholars connect tsukumogami to anxieties about discarding things carelessly; in some stories, objects thrown away before their time come back to take revenge.

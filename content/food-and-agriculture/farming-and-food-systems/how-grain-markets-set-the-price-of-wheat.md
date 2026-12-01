@@ -1,0 +1,47 @@
+# How Grain Markets Set the Price of Wheat
+
+A farmer in central Kansas finishes harvesting a field of hard red winter wheat in late June and drives a truckload to the grain elevator in the nearest town, a tall concrete cluster visible for miles across the flat land. At the scale house, a technician probes the load, draws a sample, and tests it: moisture, test weight, protein, foreign material, damaged kernels. The truck is weighed full, dumped into a pit, and weighed again empty. The farmer receives a ticket and, if she chooses to sell that day, a price per bushel posted on a board in the office. That price looks local, a number set by one elevator in one small town. In fact it was set, to within a few cents, by trading in a market hundreds of miles away and by the decisions of buyers and sellers on several continents.
+
+Grain markets are among the oldest and most developed commodity markets in the world. They determine what farmers earn, what millers and livestock feeders pay, and ultimately, though with many steps in between, the price of bread, noodles, tortillas, and meat. They are also frequently misunderstood, partly because their central institution, the futures market, seems at first glance like an abstraction detached from actual grain.
+
+## From Sacks to Grades
+
+Before the mid-nineteenth century, grain moved in sacks, each one belonging to a particular farmer, and was bought and sold by inspection, sack by sack. That system worked when trade was local, but it could not handle the flood of grain that began moving from the American Midwest once railroads reached the prairies. Chicago, at the junction of rail lines and the Great Lakes, became the collecting point.
+
+Two innovations changed the business. The first was the steam-powered grain elevator, which lifted grain from railcars by mechanical conveyor and poured it into tall bins, then down into ships or other railcars by gravity. Elevators handled grain in bulk, as a flowing commodity, much faster than workers could carry sacks. The second, which made the first workable, was grading. If grain from many farms was going to be mixed in the same bin, there had to be a way to say that one bushel was equivalent to another. The Chicago Board of Trade, founded in 1848, began establishing standard grades, such as number two red winter wheat, defined by measurable characteristics. A farmer delivering grain received a receipt for a quantity of a given grade, not for his particular wheat, and that receipt could be bought and sold.
+
+Once grain had become a standardized, fungible commodity, it could be traded without anyone seeing it. That opened the way to the futures contract.
+
+## What a Futures Contract Is
+
+A futures contract is an agreement to buy or sell a set quantity of a standardized commodity, at a price agreed now, for delivery at a specified future time and place. A Chicago wheat futures contract, for example, specifies the quantity, the acceptable grades, the delivery months, and the delivery locations. Because every contract of a given month is identical, they can be traded freely on an exchange, and the price at which they trade reflects the market's collective judgment, at that moment, about what grain will be worth at delivery.
+
+Futures grew out of earlier forward contracts, sometimes called to-arrive contracts, in which a buyer and a seller agreed privately on a price for grain to be delivered later. Forward contracts were useful but risky, since either party might default if the price moved sharply against them, and each one was a private bargain that could not easily be transferred. Exchanges standardized the terms and introduced a clearinghouse that stands between buyers and sellers, guaranteeing performance, and margin requirements that obliged traders to post money to cover their potential losses every day.
+
+The overwhelming majority of futures contracts never result in grain changing hands. Traders close out their positions before the delivery period by making an offsetting trade. That surprises many people, but it is exactly what makes futures useful. Their purpose is not primarily to move grain. It is to transfer price risk and to discover a price.
+
+## Hedging and the Basis
+
+Consider the farmer in Kansas again, but back in the spring, before harvest. Her wheat is growing, and she is worried that prices might fall before she can sell it. She can sell wheat futures contracts now, for a July delivery month, at the current futures price. If prices fall by harvest, the wheat she sells to the elevator will fetch less, but she can buy back her futures contracts at a lower price than she sold them for, and the profit on the futures roughly offsets the loss on her grain. If prices rise, she gains on her grain and loses on her futures. Either way, she has largely locked in a price. That is a hedge.
+
+The flour miller does the reverse. Worried about rising wheat costs, he buys futures, so that if wheat prices rise, his gains on futures offset the higher cost of the wheat he must buy.
+
+The local cash price at the elevator and the futures price are linked through what traders call the basis, the difference between the two. In Kansas, the cash price for wheat is typically below the Chicago or Kansas City futures price, reflecting the cost of transporting grain from that town to the delivery point, plus storage, handling, and local supply and demand. The basis varies by location and by season; it tends to be weakest at harvest, when farmers are all selling at once and elevators are full, and stronger later in the year. Elevators post their cash bids as a basis relative to the futures price, so when the futures price moves, the board in the elevator office moves with it. That is the connection between the farmer's local price and the distant market.
+
+Because the basis is much more stable and predictable than the overall price level, hedging converts a large, unpredictable risk, the price of wheat, into a smaller and more manageable one, the basis. In practice many farmers do not trade futures directly but instead use forward contracts offered by their local elevator, which hedges in turn.
+
+## Who Else Is Trading
+
+Hedgers alone would not make a liquid market, because at any moment the farmers wanting to sell and the processors wanting to buy are unlikely to match in quantity or timing. Speculators fill the gap. They have no interest in wheat itself; they buy and sell futures hoping to profit from price changes. By taking the other side of hedgers' trades, they absorb risk, and they bring information and capital to the market. Their presence also makes prices more responsive to news. When a crop report shows lower than expected plantings, or drought spreads across a growing region, speculators react within seconds, and the price adjusts.
+
+Speculation has periodically been blamed for price spikes, especially during the sharp run-up in grain prices around 2007 and 2008, when large investment funds held substantial positions in agricultural futures. Economists have argued about how much financial investment actually moved prices, as opposed to underlying factors like low stocks, rising demand for biofuel feedstocks, high energy prices, poor harvests, and export restrictions. The debate has not been fully settled, but most analyses give substantial weight to the fundamentals.
+
+## The Global Picture
+
+Wheat, corn, rice, and soybeans are traded internationally, and prices on different exchanges are linked through shipping costs and exchange rates. A drought in Australia, a poor harvest in Russia, a bumper crop in Argentina, or a change in Chinese import demand ripples through prices everywhere. A relatively small number of large trading companies, along with state trading agencies in some countries, handle much of the physical grain that crosses borders, buying from elevators and farmers in exporting regions and shipping it to millers and feed compounders in importing ones.
+
+Analysts watch one number above all: the ratio of stocks to use, meaning how much grain is expected to remain in storage at the end of a season relative to how much is consumed. When stocks are ample, a poor harvest somewhere can be absorbed by drawing them down, and prices stay calm. When stocks are tight, even modest supply shocks can send prices sharply higher, because there is no buffer.
+
+Governments shape grain markets heavily. Some countries maintain strategic reserves. Many subsidize their farmers, set minimum support prices, or impose tariffs. In a crisis, exporting countries sometimes restrict or ban exports to keep domestic prices down, which can make world prices rise even further and hurt importing countries that depend on trade. Rice, which is traded in relatively small volumes compared with how much is grown, is especially prone to this; a few export restrictions can disrupt a thin international market quickly.
+
+The final price of bread contains surprisingly little of the price of wheat. Milling, baking, packaging, transport, retailing, and labor make up most of the cost of a loaf in wealthy countries, so even large swings in wheat prices move bread prices modestly there. In poorer countries, where people buy flour or grain directly and spend a large share of their income on it, the price set by the market reaches the household far more directly, which is why grain price spikes have historically been political events as much as economic ones.

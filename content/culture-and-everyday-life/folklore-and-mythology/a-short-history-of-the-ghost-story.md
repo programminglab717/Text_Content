@@ -1,0 +1,43 @@
+# A Short History of the Ghost Story
+
+The philosopher Athenodorus, so the story goes, rented a house in Athens that nobody else would touch. It was large and cheap, and it was cheap because at night the sound of rattling chains was heard in it, followed by the appearance of an old man, thin and filthy, with fetters on his legs and wrists. Athenodorus took the house anyway, set himself up with his writing tablets, and worked late into the night to keep his mind from imagining things. The spectre appeared and beckoned. Athenodorus gestured for it to wait while he finished writing. Eventually he followed it into the courtyard, where it vanished. He marked the spot, and the next day had it dug up. Bones were found, tangled in chains. They were given a proper burial, and the house was never troubled again.
+
+Pliny the Younger told this story in a letter written around the end of the first century CE, offering it to a friend as a case to think about: did such apparitions have any real existence? It is one of the oldest fully formed ghost stories in European literature, and it already has most of the elements the genre would keep for the next two thousand years: a haunted house, a rational investigator, a restless dead person with an unresolved grievance, a sign pointing to a hidden truth, and a resolution through proper burial. The ghost story, it turns out, has been remarkably stable in its bones.
+
+## The Restless Dead
+
+The idea that the dead might return is far older than Pliny and nearly universal. In ancient Mesopotamia, the spirits of those who had not been properly buried or who lacked descendants to make offerings could wander and cause harm. In Homer, the shade of Patroclus appears to Achilles in a dream, begging him to hurry the funeral so that he can pass through the gates of Hades. Throughout the ancient world, the central concern is the same: the dead need proper rites, and those denied them may linger.
+
+That concern runs through many traditions. In China, the belief that unhappy or neglected spirits, the hungry ghosts, roam the world gave rise to the Ghost Festival in the seventh lunar month, when offerings are made to feed and placate wandering spirits. In Japan, the related Obon festival welcomes ancestral spirits home each summer and sends them away again with fires and lanterns floated on rivers. In medieval Europe, ghosts were often understood within a Christian framework as souls from purgatory, returning to ask for prayers or masses to shorten their suffering, or to confess and right a wrong done in life.
+
+These ghosts are not usually horror figures. They are messengers, petitioners, and reminders of obligation. Many medieval ghost tales recorded by monks and clerics are essentially moral exempla, illustrating the importance of restitution, confession, and prayer for the dead.
+
+## Reformation and Doubt
+
+The Protestant Reformation upended this world. Reformers rejected purgatory, and with it the theological basis for most medieval ghosts. If the dead went straight to heaven or hell, what were these apparitions? Protestant writers offered several answers: deceptions of the devil, angels, illusions of a disordered mind, or outright fraud by Catholic clergy. The question of what ghosts were became a matter of real controversy.
+
+Shakespeare's Hamlet captures this uncertainty precisely. The ghost of Hamlet's father claims to come from a place of purging fire, which sounds like purgatory, and Hamlet worries throughout that "the spirit that I have seen may be a devil" assuming a pleasing shape to damn him. He stages a play to test the ghost's account. A modern audience reads the scene as drama; an Elizabethan one would have recognized a live theological dispute.
+
+The seventeenth century produced earnest attempts to prove the reality of spirits as a defence against atheism. The English clergyman Joseph Glanvill collected accounts of hauntings and witchcraft, including the case of the Drummer of Tedworth, a poltergeist disturbance in Wiltshire in the 1660s, as evidence that the spirit world existed. Collecting and documenting ghost stories had become a project of its own.
+
+## The Gothic and the Victorian Ghost
+
+In the late eighteenth century, the Gothic novel turned the supernatural into a literary sensation. Horace Walpole's The Castle of Otranto, published in 1764, launched a fashion for crumbling castles, ancestral curses and spectral apparitions. Ann Radcliffe's enormously popular novels built suspense from apparently supernatural events, which she usually explained away at the end as natural, a technique sometimes called the explained supernatural.
+
+The nineteenth century was the great age of the ghost story in English. Magazines and newspapers created a huge demand for short fiction, and ghost stories suited the format perfectly. Charles Dickens published A Christmas Carol in 1843, fixing the association between Christmas and ghosts in the English imagination, and his magazines regularly carried ghost stories in their Christmas numbers. The custom of telling ghost stories around the fire on winter evenings was much older, but Victorian print culture made it a seasonal institution. Writers like Sheridan Le Fanu, Elizabeth Gaskell, Margaret Oliphant, and Charlotte Riddell produced ghost fiction of real quality.
+
+Alongside the fiction came a wave of belief. Spiritualism, which took off after the Fox sisters of New York State reported rapping communications with a spirit in 1848, spread across America and Britain. Séances, mediums, table-turning, and spirit photography became popular, and also attracted fierce criticism and exposure of fraud. In 1882 the Society for Psychical Research was founded in London to investigate such phenomena scientifically. Its members gathered testimony about apparitions, especially of people seen at the moment of their death, and the result was a large body of case material that still interests historians of belief.
+
+## Turn of the Screw and the Antiquary
+
+The decades around 1900 produced some of the finest ghost stories in English. Henry James's The Turn of the Screw, published in 1898, tells of a governess who becomes convinced that two ghosts are trying to possess the children in her care. James left the reality of the ghosts deliberately uncertain, and readers have argued ever since about whether the governess is seeing true apparitions or projecting her own anxieties. The story moved the genre decisively inward, toward psychology and ambiguity.
+
+M. R. James, no relation, took the opposite course. A medieval scholar and provost of King's College, Cambridge, and later Eton, he wrote ghost stories to read aloud to friends at Christmas. His tales typically feature a bookish, rather fussy scholar who stumbles on an old object, a whistle, a manuscript, a print, and unleashes something malevolent and horribly physical: hairy, damp, groping, glimpsed at the edge of vision. James's ghosts are not sad petitioners. They are hostile, and his restraint in describing them made them more frightening. His stories, beginning with Ghost Stories of an Antiquary in 1904, set a model for English supernatural fiction that is still followed.
+
+## Ghosts in Other Literatures
+
+Every literature has its ghost tradition. China has a long history of tales of the strange, culminating in the seventeenth- and eighteenth-century collection by Pu Songling, Strange Tales from a Chinese Studio, whose fox spirits and ghosts are often sympathetic and erotic. In Japan, the kaidan or strange tale became a major genre in the Edo period, and the vengeful ghost, especially the female onryō with long black hair and white robes who returns to punish those who wronged her, became a defining figure, carried from kabuki theatre to woodblock prints to the films that made Japanese horror internationally famous at the turn of the twenty-first century.
+
+Latin America has La Llorona, the weeping woman who wanders by water crying for the children she drowned, a figure known across Mexico and well beyond. Southeast Asian traditions have their own malevolent female spirits, such as the pontianak of Malay and Indonesian folklore, tied to death in childbirth.
+
+What all these traditions share with Pliny's chained old man is a conviction that death does not always close an account. The dead return because something is unfinished: a burial, a crime, a love, an injustice, a debt of memory. The ghost story persists because people keep finding new things left unfinished, and keep needing a figure who will come back in the night and point to where the bones are buried.

@@ -1,0 +1,51 @@
+# How a Living Thing Becomes a Fossil
+
+A deer that dies at the edge of a woodland in autumn is usually gone by spring. Crows and foxes take the soft parts within days. Beetles, fly larvae, and bacteria finish what the larger animals leave. Rodents gnaw the bones for their minerals, frost splits them, and sunlight bleaches and cracks whatever remains on the surface. A few years later there may be nothing at all, or a scatter of fragments that a hiker would step over without noticing. This is the normal fate of a body, and it explains the central fact about fossils: they are rare exceptions, produced only when the ordinary machinery of decay is interrupted.
+
+The study of what happens between death and discovery has a name, taphonomy, coined in the twentieth century from the Greek words for burial and law. It is a less glamorous field than the description of new species, but every interpretation a paleontologist makes depends on it. Before you can say how an animal lived, you have to understand what the long process of preservation has done to the evidence.
+
+## Escaping the Recyclers
+
+The single most important requirement for fossilization is rapid burial. A carcass that lies exposed is a feast, and the feast is thorough. Bury it quickly under mud, sand, or volcanic ash, and most scavengers can no longer reach it. Burial also tends to reduce the oxygen supply, and without oxygen the most efficient decomposers slow down dramatically. Decay does not stop, since many bacteria thrive without oxygen, but it becomes slower and different in character.
+
+This is why the fossil record is so heavily weighted toward places where sediment accumulates: river floodplains, deltas, lake beds, lagoons, and above all the floors of shallow seas. A clam living on a muddy seabed is already halfway into the sediment, and a storm that churns up the bottom can bury a whole community in an afternoon. A mountain goat, by contrast, lives and dies in a landscape that is being eroded rather than built up. Its remains are carried downhill, broken, and dispersed. Mountain-dwelling animals of the past are almost invisible to us for this reason, and paleontologists have to keep in mind that the ancient world they reconstruct is mostly the world of the lowlands and the water.
+
+Hard parts help enormously. Shells, bones, and teeth are made of minerals, mostly calcium carbonate in shells and a calcium phosphate mineral in bones and teeth, and they resist decay far longer than skin or muscle. Teeth in particular are so durable that some extinct mammals are known almost entirely from their dentition. An organism with no mineralized skeleton, such as a jellyfish or a worm, needs exceptional circumstances to leave any trace at all.
+
+## What Happens Underground
+
+Once buried, a bone or shell enters a slow chemical conversation with the groundwater moving through the sediment around it. The outcome of that conversation determines what kind of fossil eventually forms.
+
+The most familiar process is permineralization. Bone is porous, threaded with tiny channels that once held blood vessels and cells. Mineral-laden water seeps into those spaces and deposits crystals, commonly of silica, calcite, or iron compounds. The original bone material may remain, now encased and stiffened by its new mineral filling, which is why a dinosaur bone is so much heavier than a fresh one of the same size. Petrified wood forms in a similar way: silica fills the cells of the wood, sometimes so faithfully that a thin slice under a microscope shows the individual cell walls and growth rings.
+
+In other cases the original material dissolves entirely and is replaced, particle by particle, with a different mineral. A shell originally made of aragonite, an unstable form of calcium carbonate, may recrystallize into calcite, or be replaced by silica or pyrite. Pyrite replacement can be spectacular. At a few sites, the fine details of small animals, including legs and antennae, are preserved as thin films of fool's gold.
+
+Sometimes the shell dissolves and nothing replaces it, leaving a hollow in the rock that records its exact shape. That hollow is a mold. If the space later fills with another mineral or with sediment, the filling becomes a cast, a three-dimensional replica of the original object. Many fossil snails and clams in ordinary limestone are internal casts: the sediment that filled the empty shell hardened, the shell itself dissolved away, and what you hold is the shape of the animal's living space rather than the shell that enclosed it.
+
+Plants and soft-bodied animals often survive as compressions. The weight of overlying sediment flattens the organism, heat and pressure drive off the volatile compounds, and what remains is a thin film of carbon tracing the outline of a leaf, a fern frond, or a fish. Coal is, in a sense, an enormous compression fossil of an entire ancient swamp forest, though one in which individual plants are usually unrecognizable.
+
+## Windows of Exceptional Preservation
+
+Most fossil sites yield bones and shells and little else. A small number of deposits preserve far more, including skin, feathers, stomach contents, muscle fibers, and the bodies of animals that had no hard parts at all. German geologists called these deposits Lagerstätten, a mining term for a rich seam, and the word has stuck.
+
+What these sites share is an environment hostile to decay and disturbance. The Burgess Shale in the Canadian Rockies preserves soft-bodied animals from the Cambrian because they were swept by underwater mudflows into deep, low-oxygen water where nothing could burrow through them or eat them. The Solnhofen limestone of Bavaria, which produced the first skeletons of *Archaeopteryx*, formed in quiet, hypersaline lagoons whose bottom waters were apparently too salty and stagnant for scavengers. The Messel pit near Frankfurt was once a deep volcanic lake whose lower waters were starved of oxygen, and animals that sank into them, including early horses no bigger than dogs, bats with their wing membranes intact, and birds with their feathers, were preserved with astonishing completeness.
+
+Some Lagerstätten owe their quality to unusual chemistry. Phosphate minerals can precipitate around soft tissues within days of death, locking in cellular detail before decay has much chance to begin. Certain Chinese deposits preserve microscopic embryos from before the Cambrian this way. Volcanic ash, falling fast and fine, can entomb whole communities in place. At Ashfall in Nebraska, rhinoceroses, horses, and camels that died from breathing ash after an eruption are preserved as complete skeletons, some with unborn young inside them.
+
+These sites are disproportionately important to paleontology. Nearly everything known about soft-bodied life in deep time comes from a few dozen such deposits scattered through the geological record, and their uneven distribution means that our picture of some intervals is far richer than of others, for reasons that have nothing to do with how much life existed.
+
+## The Long Wait and the Lucky Break
+
+Formation is only part of the story. A fossil must also survive. Sedimentary rock can be buried deep enough to be cooked and squeezed into metamorphic rock, and in that process most fossils are distorted beyond recognition or destroyed. Rocks can be subducted into the mantle with the ocean floor that carries them. And a fossil that survives all this is still useless to science unless erosion eventually brings it back to the surface, in a place where someone happens to be looking, before weathering destroys it again.
+
+That final window is often brief. Fossils eroding out of badlands in the American West or the Gobi Desert might be exposed for only a few seasons before rain and wind break them apart. Much of fossil collecting is a race against this erosion, and many important specimens were found by people walking the same outcrops year after year, checking what the latest storms have uncovered.
+
+Multiply all these filters together and the result is a severe bias. The record favors organisms that had hard parts, that lived in or near water, that were abundant, that existed for a long time, and that happened to live in regions whose rocks are now exposed on land. A widespread marine snail that persisted for millions of years may leave countless specimens. A rare forest-dwelling mammal that existed briefly may leave nothing. Estimates of how small a fraction of past species has been found vary widely, but every estimate agrees that it is a small one.
+
+## Reading Around the Gaps
+
+None of this makes the fossil record unreliable in the way that word might suggest. It makes it a sample with known biases, and a great deal of modern paleontology involves measuring and correcting for those biases. Researchers compare the amount of exposed rock of a given age with the number of species described from it, to see whether an apparent burst of diversity reflects real evolution or simply more rock to search. They conduct experiments, letting carcasses decay in tanks under controlled conditions and recording which features vanish first, so that they can recognize when a missing structure in a fossil reflects decay rather than genuine absence. A creature that seems to lack eyes or gills in the rock may simply have lost them in the weeks after death, before burial was complete.
+
+Taphonomy also turns the process of destruction into evidence. Tooth marks on a bone record what fed on it. The orientation of shells on a bedding plane reveals the direction of an ancient current. Bones that are sorted by size, with small ones missing, suggest that water carried the lighter elements away. A mass of skeletons all facing the same direction may record a single catastrophic flood. Even the absence of scavenging marks says something about how quickly a body was covered.
+
+So the fossil in a museum case is the product of two histories. One is the life of the organism, which is what most visitors come to see. The other is everything that happened afterward: the burial, the slow mineral exchange, the millions of years of compaction and uplift, and the erosion that finally set it loose. Reading a fossil well means attending to both.
