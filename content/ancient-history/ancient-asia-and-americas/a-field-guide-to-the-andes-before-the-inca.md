@@ -8,8 +8,7 @@ What follows is a guide to some of the major cultures that came before the Inca,
 
 ## Caral and the Norte Chico
 
-**Where:** a cluster of river valleys on the north-central coast of Peru, including the Supe valley.
-**When:** roughly the third and early second millennia BCE.
+**Where:** a cluster of river valleys on the north-central coast of Peru, including the Supe valley. **When:** roughly the third and early second millennia BCE.
 
 Caral is the best known of a group of sites that represent some of the earliest monumental architecture in the Americas. Excavations led by the Peruvian archaeologist Ruth Shady from the 1990s onward revealed platform mounds, sunken circular plazas, and residential areas at a scale that challenged assumptions about when complex society began in the region. These sites were built before pottery was in common use in the area.
 
@@ -17,8 +16,7 @@ The economy combined irrigated farming in the valleys, with cotton especially im
 
 ## Chavín de Huántar
 
-**Where:** a highland valley on the eastern side of the Cordillera Blanca in north-central Peru.
-**When:** roughly the first millennium BCE.
+**Where:** a highland valley on the eastern side of the Cordillera Blanca in north-central Peru. **When:** roughly the first millennium BCE.
 
 Chavín de Huántar was a ceremonial center whose religious imagery spread across a wide area of Peru, creating what archaeologists once called the Chavín horizon. Its temples are honeycombed with narrow, dark stone galleries, ventilation shafts, and water channels. At the heart of the oldest temple stands the Lanzón, a tall, carved granite shaft depicting a fanged deity with snake-like hair, reachable only through a cramped corridor.
 
@@ -28,8 +26,7 @@ The Raimondi Stela, a carved slab now in Lima, shows a staff-holding deity with 
 
 ## Paracas and Nasca
 
-**Where:** the south coast of Peru.
-**When:** Paracas in the later first millennium BCE; Nasca from roughly the beginning of the first millennium CE to its middle centuries.
+**Where:** the south coast of Peru. **When:** Paracas in the later first millennium BCE; Nasca from roughly the beginning of the first millennium CE to its middle centuries.
 
 The Paracas culture is famous for its textiles. In desert cemeteries on the Paracas peninsula, archaeologists in the 1920s found hundreds of mummy bundles, with bodies wrapped in many layers of cloth. The finest are embroidered mantles with dense, repeating figures of flying beings, warriors, and animals in brilliant colors, made from camelid fiber and cotton. The dry conditions preserved them remarkably well. Paracas people also practiced cranial modification, binding infants' heads to shape the skull, and trepanation, cutting openings in the skull, sometimes with evidence that the patient survived.
 
@@ -39,8 +36,7 @@ Nasca polychrome pottery, painted in as many as a dozen colors, is among the mos
 
 ## Moche
 
-**Where:** the river valleys of the north coast of Peru.
-**When:** roughly the first through eighth centuries CE.
+**Where:** the river valleys of the north coast of Peru. **When:** roughly the first through eighth centuries CE.
 
 The Moche built huge adobe platforms, including the Huaca del Sol and Huaca de la Luna near modern Trujillo. The Huaca del Sol, made of many millions of mold-made adobe bricks, was one of the largest structures in the ancient Americas, though much of it was destroyed in the colonial period when Spanish treasure hunters diverted a river to wash it away. The Huaca de la Luna preserves vivid painted reliefs of deities and processions.
 
@@ -50,8 +46,7 @@ That scene took on new meaning in 1987, when the Peruvian archaeologist Walter A
 
 ## Tiwanaku
 
-**Where:** the southern shore of Lake Titicaca, in present-day Bolivia.
-**When:** roughly the middle centuries of the first millennium CE to around 1000 CE.
+**Where:** the southern shore of Lake Titicaca, in present-day Bolivia. **When:** roughly the middle centuries of the first millennium CE to around 1000 CE.
 
 Tiwanaku was a major urban and ceremonial center on the high plateau, nearly four thousand meters above sea level. Its monuments include a large earthen platform called the Akapana, a sunken courtyard with carved stone heads projecting from its walls, and the Gateway of the Sun, a monolithic portal whose lintel is carved with a central staff-holding deity flanked by winged attendants. Tiwanaku stonework, with precisely cut blocks and metal clamps poured into carved sockets to hold them together, is famous for its precision.
 
@@ -59,8 +54,7 @@ The city was supported by an ingenious agricultural system of raised fields alon
 
 ## Wari
 
-**Where:** the central highlands of Peru, centered near modern Ayacucho.
-**When:** roughly the seventh through tenth centuries CE.
+**Where:** the central highlands of Peru, centered near modern Ayacucho. **When:** roughly the seventh through tenth centuries CE.
 
 Wari was contemporary with Tiwanaku and shared some of its religious imagery, including the staff god, but it developed differently. Many archaeologists consider it the first Andean state to resemble an empire, with a capital city and a network of administrative centers placed across the highlands. The most famous of these, Pikillacta near Cusco, is an enormous rectilinear compound of repetitive rooms and enclosures, apparently designed for storage and administration.
 
@@ -68,8 +62,7 @@ Wari also used knotted cord records. Wari-era khipus, often wrapped in colored t
 
 ## Chimú
 
-**Where:** the north coast of Peru.
-**When:** roughly the tenth through fifteenth centuries CE.
+**Where:** the north coast of Peru. **When:** roughly the tenth through fifteenth centuries CE.
 
 The last great power before the Inca on the north coast, the Chimú built their capital at Chan Chan near Trujillo, one of the largest adobe cities in the world. Its core consists of a series of vast walled compounds, often called ciudadelas, each with plazas, storerooms, audience chambers, and burial platforms, decorated with intricate relief friezes of fish, birds, and geometric patterns. Each compound may have been built for a successive ruler.
 
