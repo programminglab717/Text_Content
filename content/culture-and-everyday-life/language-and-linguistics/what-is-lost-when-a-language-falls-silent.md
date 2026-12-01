@@ -1,0 +1,51 @@
+# What Is Lost When a Language Falls Silent
+
+Somewhere at this moment there is a person who is the last fluent speaker of their language. They may have children and grandchildren who understand a few words, who remember songs, who can greet an elder properly. But nobody left alive can answer them in full sentences on any subject. They dream in a language that has no one else in it. When they die, a way of speaking that took thousands of years to form will survive, at best, as recordings, wordlists, and the partial memories of people who heard it as children.
+
+This scene is not hypothetical. Linguists who track the world's languages estimate that there are somewhere around seven thousand of them, and that a large proportion, by many estimates a third or more, are endangered, meaning that children are no longer learning them as their first language or that the number of speakers is dwindling toward zero. The distribution is extremely uneven. A small number of languages, Mandarin, Spanish, English, Hindi, Arabic and a few dozen more, account for the majority of the world's population. Thousands of languages have fewer than ten thousand speakers, and many have only a handful.
+
+Linguistic diversity is concentrated in particular places, and they are not usually the places with the most speakers. Papua New Guinea, a country of modest population, is home to several hundred distinct languages, more than any other nation, many of them belonging to families unrelated to each other. Nigeria, Indonesia, India, Cameroon, and Mexico each have hundreds as well. Mountainous terrain, islands, dense forest, and long histories of small, self-sufficient communities seem to encourage languages to multiply and stay distinct. These same regions are now among those where roads, schools, radio, and migration to cities are drawing young people toward a few dominant languages. The pressure is strongest exactly where the diversity is richest.
+
+Endangerment is not only a matter of remote places, either. The indigenous languages of North America and Australia are among the most severely threatened anywhere, with many reduced to a few elderly speakers. Europe has its own endangered languages, from Sámi varieties in the north to minority languages in France, Italy, and the Balkans, under pressure from national standards that were deliberately promoted through schooling over the past two centuries.
+
+## How Languages Die
+
+Languages rarely die because every speaker dies at once, though epidemics, wars, and massacres have sometimes done exactly that. More often a language dies through a quieter process called language shift. A community gradually stops passing its language to its children, usually because another language offers more: access to schooling, jobs, markets, government services, or simply to the respect of a powerful neighbor.
+
+The pattern tends to unfold over a few generations. Parents who were punished for speaking their language at school, as happened to indigenous children in the boarding and residential schools of the United States, Canada, and Australia, may decide their own children should be spared that experience. Parents who see that the dominant language is the route to economic security may speak it to their children even if their own command of it is imperfect. Each decision is understandable. Taken together, they produce a generation of children who understand the old language but do not speak it, and then a generation that neither speaks nor understands it.
+
+Linguists sometimes classify endangerment by who is still speaking. A language spoken by all generations is safe, even if its speakers are few. A language spoken by parents but not children is definitely endangered. A language spoken only by grandparents is severely endangered. A language remembered by only a few elderly people, used rarely and partially, is critically endangered. The crucial threshold is transmission to children: once a language stops being acquired in childhood, its survival depends on deliberate effort.
+
+## What Goes With a Language
+
+It is tempting to treat the loss of a language as the loss of a code, a set of labels for things that will continue to exist under other names. That view misses a good deal.
+
+A language carries knowledge in its vocabulary. Communities that have lived in one place for many generations often have detailed terminology for local plants, animals, soils, weather, and seasons, including distinctions that outsiders have not made. Some of this knowledge has practical value, for medicine, agriculture, or ecology. Much of it is not written down anywhere and exists only in the heads of speakers.
+
+A language also carries ways of structuring experience. Some languages require speakers to mark how they know what they are saying, whether they saw an event themselves, heard about it from someone else, or inferred it from evidence. Some organize spatial description around fixed compass directions rather than left and right. Some have counting systems built on bases other than ten, or no exact number words beyond a few. Some have sound systems, grammatical categories, or ways of building words that nobody would have predicted from studying the better-known languages. Each language that disappears before it is described takes with it a piece of evidence about what human language can be. Linguistic theories built only on widely spoken languages risk mistaking the habits of a few large families for universal features of the human mind.
+
+And a language carries a literature, even when it is unwritten: stories, songs, prayers, jokes, insults, place names, and the oral histories that tie a community to its land and its ancestors. Translations preserve something of these, but the puns, the meter, the allusions, and the sound do not survive the crossing well.
+
+For the speakers themselves, the loss is often felt as something more personal. People describe the experience of not being able to speak to their grandparents in the language their grandparents thought in, or of attending ceremonies conducted in words they cannot follow. A language is part of how a community recognizes itself.
+
+## Documentation
+
+Linguists' first response to endangerment is documentation: recording as much of the language as possible while there are still speakers to record. Modern documentation aims to go beyond grammars and dictionaries to capture the language in use, through video and audio recordings of conversations, stories, ceremonies, and everyday tasks, carefully transcribed and translated, and archived where they can be preserved and accessed.
+
+Documentation is not revival. A grammar on a shelf does not produce a speaker. But it can provide the materials for a later generation that wants to reclaim the language, and there are cases where it has done precisely that. The Myaamia language of the Miami people, which had no fluent speakers for decades, has been revived to a degree through careful work with historical documents, including missionary records and wordlists, by community members working alongside linguists. Without those records, nothing would have been possible.
+
+## Revitalization
+
+The best-known example of a language returning from the edge is Hebrew. For many centuries it had been a language of liturgy, scholarship, and writing, but it was not the everyday spoken language of any community. In the late nineteenth and early twentieth centuries, a movement associated with Eliezer Ben-Yehuda and others promoted Hebrew as a spoken language for Jewish settlers in Palestine. Families committed to raising children in it, schools adopted it, and new vocabulary was coined for modern life. Within a few generations it had native speakers in the millions. The case is unusual in many respects, including the enormous body of existing Hebrew text and the strong ideological motivation behind the project, and it cannot simply be copied. But it shows that the link between a language and its speakers can be rebuilt.
+
+Other revitalization efforts have focused on immersion for young children. In New Zealand, Māori communities in the early 1980s began *kōhanga reo*, "language nests," preschools where young children were surrounded by elders speaking Māori. The model spread to Hawaii, where Hawaiian-medium preschools called *Pūnana Leo* were established, followed by immersion schools through higher grades. In both places the number of children who can speak the language has grown substantially from a very low point, though neither language is yet secure.
+
+Welsh offers a different story. It was never close to extinction in the way many indigenous languages were, but it declined steeply under the pressure of English. Through the twentieth century, campaigners won Welsh-medium schools, bilingual road signs, a Welsh-language television channel, and official status. The share of the population speaking Welsh has stabilized and in some age groups grown, largely because of education.
+
+## The Limits of Rescue
+
+Not every language can be saved, and not every community wants to save its language. Revitalization requires resources, teachers, materials, and above all a group of people willing to make the effort of speaking a language that is not the easiest option. It works best when it is driven by the community rather than imposed from outside, and when it is connected to something people value: identity, ceremony, family, or a sense of continuity with the past.
+
+There is also the question of what counts as success. A revived language will rarely be exactly the language that was lost. Its new speakers may have learned it as a second language, carry the accent and grammar of the dominant language, and use it in a narrower range of settings. Purists sometimes dismiss such speech as inauthentic. But every language changes from generation to generation, and a language spoken imperfectly by children who choose to speak it is alive in a way that a perfectly recorded language spoken by nobody is not.
+
+The last speaker of a language can tell stories into a microphone, and the recordings may someday help a great-grandchild learn to say a sentence that has not been heard in fifty years. That possibility is fragile, and it depends on someone having been there to record.

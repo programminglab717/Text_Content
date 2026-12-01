@@ -1,0 +1,51 @@
+# Why There Are So Many Beetles
+
+As a student at Cambridge, Charles Darwin was a fanatical beetle collector. In his autobiography he recalled tearing bark off an old tree and finding two rare beetles, seizing one in each hand, and then spotting a third kind he could not bear to lose. He popped one of the beetles in his hand into his mouth to free his fingers. The beetle promptly ejected an acrid fluid that burned his tongue, he spat it out, and he lost that one and the third as well. The story is usually told as a comic anecdote, but it captures something about beetles that every collector learns quickly: there are always more of them than you have hands for.
+
+Roughly four hundred thousand beetle species have been formally described, and the true number is certainly much higher. That makes the order Coleoptera the largest order of animals by a wide margin, accounting for something like a quarter of all described animal species and a large share of all described insects. A remark usually attributed to the biologist J. B. S. Haldane, though its exact source is murky, has the Creator displaying "an inordinate fondness for beetles." The question that remark dodges is a real scientific one. Why should this one lineage have produced so many species, when other insect orders of comparable age have produced far fewer?
+
+There is no single answer, and the honest summary is that several features probably act together. But the candidates are worth examining one by one, because each says something about how diversity is generated in general.
+
+## The Armored Wing Case
+
+The most visible feature of a beetle is the one that gives the order its name. Coleoptera means "sheathed wings." In beetles, the front pair of wings has been transformed into hard, usually rigid covers called elytra, which meet in a straight line down the middle of the back and close over the folded hind wings like the lid of a box. The hind wings, which do the actual flying, are membranous and often much longer than the elytra, and they fold away beneath them by an intricate pattern of creases.
+
+This arrangement makes a beetle a compact, armored package. It can push into soil, burrow through wood, wedge itself under bark, squeeze into leaf litter or the narrow spaces inside seeds and fungi, all without shredding the delicate flight wings that will let it disperse when the time comes. Most flying insects face a trade-off between protection and mobility; the elytra soften that trade-off considerably. A beetle can live like a ground-dwelling armored animal for most of its life and still fly to a new habitat when its current one runs out.
+
+The elytra also reduce water loss, which helps beetles live in deserts, and in aquatic species they trap a bubble of air against the body that serves as an underwater oxygen supply. They have become platforms for color and pattern, for camouflage and warning, and in some groups for stridulating structures that produce sound. In many flightless beetles the elytra have fused together into a single shield over a body that no longer has hind wings at all.
+
+It is tempting to treat the elytra as the full explanation. They are certainly an important part of it. But other insects have hardened forewings, including earwigs and true bugs, without matching beetle diversity, so something more is needed.
+
+## Two Lives in One
+
+Beetles undergo complete metamorphosis, passing through larval and pupal stages before becoming adults, and this is shared with the other great insect radiations: flies, wasps and their relatives, and butterflies and moths. Complete metamorphosis lets the larva and adult specialize on different resources, and in beetles this is used to the full. A wood-boring beetle larva may spend years chewing tunnels through dead timber, while the adult lives for a few weeks visiting flowers. A ladybird larva and adult both eat aphids, but many leaf beetles have larvae that feed on roots underground and adults that eat leaves above it.
+
+Doubling the number of ecological roles available to a single species does not by itself double the number of species, but it means each species can be specialized in two directions at once, and specialization is a well-trodden route to speciation. When populations become adapted to different host plants, different microhabitats, or different seasonal schedules, they can drift apart into separate species even without geographic barriers.
+
+## The Flowering Plant Connection
+
+The single most cited explanation for beetle diversity is diet, specifically the eating of plants. A very large fraction of beetle species are herbivores, and the most species-rich beetle groups, notably the weevils and the leaf beetles, are overwhelmingly plant feeders. Weevils alone, the family of long-snouted beetles that bore into seeds, stems, and fruits, include tens of thousands of described species, making them one of the largest families of animals.
+
+Plant feeding encourages specialization because plants defend themselves chemically, and each plant lineage has its own arsenal of toxins. A beetle that evolves the biochemical tools to detoxify one family of plants gains access to a food source its competitors cannot use, and its descendants may then diversify across the related species of that family. Over time, a single beetle lineage can split into many species, each tied to a particular host. When those hosts themselves diversify, the beetles can follow along.
+
+Analyses of the beetle family tree suggest that several of the major bursts of beetle diversification coincided with, or followed, the spread of flowering plants during the Cretaceous. That fits the idea that the flowering plants opened up a vast new landscape of chemically distinct host plants, and the beetles that could exploit them speciated accordingly. The argument has nuances. Some plant-feeding beetle groups are older than the flowering plants, and some diverse beetle groups are not herbivores at all. But the overlap between the great angiosperm radiation and the great herbivorous beetle radiations is hard to dismiss.
+
+## Not Dying Out
+
+A different line of reasoning shifts the emphasis from how fast beetles generate species to how slowly they lose them. Diversity at any moment is the difference between speciation and extinction accumulated over time. A lineage that speciates at an ordinary rate but rarely goes extinct can end up enormously rich simply by holding on to what it has made.
+
+Large-scale studies of the beetle family tree have found that many beetle families are very old, with lineages stretching back to the Jurassic or earlier, and that relatively few of them appear to have died out. Beetles came through the mass extinction at the end of the Cretaceous with comparatively modest losses, and the fossil record of beetles is unusually rich, with many modern families recognizable early on. On this view, beetles are diverse less because they are spectacular innovators and more because they are durable: small, armored, generalist at the level of the whole order, and able to persist through upheavals that wiped out many other groups.
+
+The two explanations are not rivals. A lineage that both speciates readily, by specializing on plants and microhabitats, and resists extinction, by being tough and widely distributed, will accumulate species faster than one that does only one of those things.
+
+## Counting the Uncountable
+
+A further complication is that nobody knows how many beetle species there are. In the early 1980s the entomologist Terry Erwin fogged the canopies of a small number of trees of a single species in a Panamanian forest with insecticide and collected everything that fell out. He found on the order of a thousand beetle species, many of them apparently associated with that one tree species. Extrapolating from the fraction of those beetles that seemed host-specific, the number of tree species in the tropics, and the proportion of arthropods that beetles typically represent, he arrived at an estimate of some thirty million tropical arthropod species.
+
+That figure was far higher than anyone had seriously proposed, and it set off decades of argument. Later work, using different sampling and statistical methods, generally arrived at lower estimates, and the debate showed how sensitive such numbers are to assumptions about host specificity. But no one has seriously suggested that the four hundred thousand described species is anywhere close to the total. Whole regions of tropical canopy, soil, and leaf litter remain barely sampled, and many of the beetles found there belong to small, cryptic species that can be distinguished only by dissection or by genetic analysis.
+
+## A Catalog of Strategies
+
+What emerges from all this is a picture of an order that has occupied nearly every terrestrial and freshwater niche available to a small animal. Ground beetles run down prey on the forest floor at night. Diving beetles hunt tadpoles and small fish in ponds, carrying their air supply under their elytra. Whirligig beetles skate on the surface film with eyes divided into upper and lower halves, one pair looking into the air and the other into the water. Dung beetles break down the waste of large mammals, some rolling balls of it away from the pile and navigating by the sky. Burying beetles locate the carcasses of small animals, inter them, and raise their young on the remains, with both parents attending the brood. Bark beetles carry fungi with them into trees and farm them in their galleries. Fireflies, which are beetles, signal to mates with light. Blister beetles defend themselves with a toxic chemical that raises welts on human skin.
+
+That breadth is perhaps the strongest argument that no single trait explains beetle diversity. The elytra gave beetles a body that could go almost anywhere. Complete metamorphosis let them split each life in two. Plants, and especially flowering plants, offered an almost endless supply of chemically distinct niches. And the order's long, resilient history meant that species, once made, tended to stay made. Put a protected, adaptable body into a world full of specialized opportunities and give it a few hundred million years, and the arithmetic does the rest.

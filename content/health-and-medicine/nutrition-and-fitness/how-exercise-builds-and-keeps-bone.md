@@ -50,6 +50,4 @@ Exercise cannot fully prevent age-related bone loss, and gains in density among 
 
 Perhaps even more important for fracture prevention is that exercise reduces falls. Most hip fractures result from a fall, and balance training, strength training, and practices such as tai chi lower the likelihood of falling in older adults. Muscle strength also helps a person catch themselves or land with less force. A skeleton of modest density in a body that rarely falls may break less often than a denser skeleton in a body that falls frequently.
 
-## The Listening Skeleton
-
 What links the tennis player's arm, the astronaut's thinning hips, and the jumping schoolchild is a single principle: bone keeps what it is asked to carry. The skeleton is not merely the frame on which muscles pull; it is a structure continuously remodeled by their pulling and by the impacts of the ground. Every stride, jump, and lift is a small message to the osteocytes, and over the course of years those messages shape the frame a person will depend on for the rest of their life.

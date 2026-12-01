@@ -26,6 +26,14 @@ In China, red-cooking, or hong shao, braises pork belly or other cuts in soy sau
 
 Vegetables braise beautifully too. Leeks, fennel, endive, cabbage, and artichokes all soften and take on the flavors of their braising liquid. Beans cooked slowly in a covered pot with aromatics are, in a sense, braised. The principle extends beyond collagen.
 
+## Choosing the Cut, and the Pot
+
+Not every piece of meat rewards braising. A lean, tender cut such as a pork tenderloin or a chicken breast has little collagen to convert, so long cooking only dries it out with nothing gained in exchange; it ends up stringy and chalky no matter how much sauce surrounds it. The best candidates combine plenty of connective tissue with a fair amount of fat marbled through the muscle. Beef chuck, short ribs, brisket, and cheeks; pork shoulder and belly; lamb neck and shanks; chicken thighs and legs rather than breasts. Bone-in cuts add further gelatin from the joints and marrow, which is part of why braises made with shanks or oxtails produce such lip-sticking sauces.
+
+The question of doneness is answered by texture, not by a thermometer. A braise is ready when a fork or skewer slides into the thickest part with almost no resistance and the meat begins to separate along its grain. If it still resists, it needs more time, even if it has been in the oven for the length the recipe promised. Every animal and every cut is a little different.
+
+Modern appliances have taken up the braise in their own ways. Slow cookers hold food at a low, steady heat for many hours and are essentially automated braising pots, though their low temperatures and sealed lids mean sauces often come out thin and flavors less concentrated unless the meat is browned first and the liquid reduced afterward. Pressure cookers take the opposite approach: by raising the boiling point of water under pressure, they convert collagen far faster, turning a three-hour braise into something closer to an hour. The results are good, if sometimes a shade less nuanced, since there is less evaporation and gentler browning. Both tools work because the underlying chemistry is the same. Collagen needs heat, moisture, and time, and any vessel that provides those will eventually deliver.
+
 ## Why It Is Better Tomorrow
 
 Braises famously taste better the day after they are made, and the claim holds up. As the dish cools and rests, flavors continue to migrate between the meat and the liquid. The gelatin-rich sauce sets in the refrigerator into a jelly, and the fat rises and solidifies on top, where it can be lifted off neatly, leaving a cleaner sauce. Reheating gently melts the jelly back into a sauce that seems richer and more cohesive than it did on the first day. For a cook entertaining guests, this is a gift: the main course can be finished entirely before anyone arrives.
