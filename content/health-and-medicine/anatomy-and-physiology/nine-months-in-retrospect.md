@@ -1,0 +1,53 @@
+# Nine Months in Retrospect: How a Pregnancy Builds a Person
+
+A newborn baby, a few minutes old, takes a breath and cries, and in doing so carries out one of the most abrupt physiological transitions in a human life. Seconds earlier, its lungs were filled with fluid and received only a trickle of blood; its oxygen came through a cord from an organ that is about to be discarded. Now air rushes into millions of tiny sacs, blood is rerouted through the lungs, and two shortcuts in the circulation that have served it for months begin to close. To understand how that moment is possible, it helps to look back over the whole pregnancy that led to it, roughly forty weeks counted conventionally from the first day of the mother's last menstrual period, which in practice means about thirty-eight weeks from conception.
+
+Looking back is the right direction, because the newborn's capacities were assembled in a strict sequence, and each stage depended on the ones before it.
+
+## The First Two Weeks: Finding a Place to Stay
+
+Fertilization usually happens in the fallopian tube, within a day or so of ovulation, when a single sperm fuses with the egg. The resulting cell, the zygote, begins dividing as it drifts slowly toward the uterus, but it does not grow; it simply splits into smaller and smaller cells within its protective coat. By around the fifth day it has become a blastocyst, a hollow ball of cells with a small clump inside it. That clump, the inner cell mass, will form the embryo. The outer layer of cells, the trophoblast, will form most of the placenta.
+
+Around the end of the first week, the blastocyst hatches from its coat and burrows into the lining of the uterus, which has been prepared for it by progesterone. Implantation is not gentle. Trophoblast cells invade the uterine wall, eroding into small maternal blood vessels, and begin establishing the connection that will feed the pregnancy. Many early embryos fail at this step or shortly after, often because of chromosomal errors, frequently before anyone knew a pregnancy had begun.
+
+The trophoblast soon begins releasing a hormone, human chorionic gonadotropin, which signals the ovary to keep producing progesterone rather than letting its output collapse at the end of the cycle as it normally would. Without that signal, the uterine lining would be shed with the next period and the embryo with it. The same hormone, spilling into the mother's blood and urine, is what home pregnancy tests detect.
+
+## Weeks Three to Eight: The Plan Is Laid Down
+
+The next stretch, the embryonic period, is when the basic body plan is established and nearly every organ system begins to form. Early in the third week after conception, the flat disc of cells that will become the embryo undergoes gastrulation, a reorganization in which cells migrate inward through a groove along what will become the back, forming three layers. The outer layer will give rise to skin and the nervous system; the middle to muscle, bone, blood, the heart, and the kidneys; the inner to the lining of the gut and organs that grow from it, such as the liver and lungs.
+
+Soon after, a strip of the outer layer along the back folds up into a groove and then rolls into a tube. This neural tube is the beginning of the brain and spinal cord, and it closes over the course of a few days, roughly four weeks after conception, often before a woman realizes she is pregnant. If it fails to close fully, the result is a neural tube defect such as spina bifida. Adequate folic acid around the time of conception substantially reduces the risk, which is why it is recommended for anyone who might become pregnant and why some countries add it to flour.
+
+The heart is among the first organs to function. It begins as a simple tube that starts contracting around the fourth week after conception, then loops and divides itself into chambers over the following weeks. Limb buds appear, then paddle-shaped hands and feet with ridges where the digits will be; the tissue between the digits is removed by programmed cell death, sculpting separate fingers and toes. The face assembles from several swellings that grow toward each other and fuse, and incomplete fusion produces a cleft lip or palate.
+
+Because so much is being built at once, this is the period when the embryo is most vulnerable to harmful influences. The starkest lesson came from thalidomide, a sedative widely prescribed in several countries around the late 1950s and early 1960s, including for morning sickness. Babies whose mothers took it during a narrow window of early pregnancy were born with severely shortened or absent limbs, among other defects. The disaster led to major changes in how drugs are tested and regulated, and it established the principle that timing matters enormously: the same exposure can be harmless at one stage and catastrophic at another.
+
+By the end of the eighth week after conception, the embryo is only a few centimeters long but has recognizable versions of nearly all its major structures. From here on it is called a fetus.
+
+## The Placenta
+
+Much of what happens next depends on the placenta, which by the end of the first trimester has become a substantial organ. On the fetal side, it is a mass of branching, tree-like villi containing fetal capillaries. On the maternal side, the invading trophoblast has remodeled the small arteries of the uterine wall into wide, low-resistance channels that pour maternal blood into spaces surrounding the villi. Maternal blood bathes the villi directly, but the two circulations do not mix. Oxygen, glucose, amino acids, and other nutrients cross from mother to fetus through the thin layers of the villi; carbon dioxide and wastes cross in the other direction.
+
+Several features favor the fetus in this exchange. Fetal hemoglobin binds oxygen more tightly than adult hemoglobin, so it can extract oxygen from maternal blood even at the relatively low oxygen levels inside the placenta. The placenta actively transports certain nutrients against their gradients. It also passes certain maternal antibodies across into the fetal blood, particularly in the last trimester, so that a baby is born with borrowed protection against infections its mother has met, lasting for the first months of life.
+
+The placenta is also a hormone factory, producing large amounts of progesterone and estrogen once it takes over that role from the ovary, along with hormones that alter the mother's metabolism. It is not a perfect barrier. Alcohol, many drugs, some infections, and nicotine cross it, which is why advice during pregnancy focuses so much on what the mother takes in.
+
+## The Fetal Period: Growth and Rehearsal
+
+From the third month onward, the main business is growth and maturation. The fetus grows rapidly in length during the middle months and puts on most of its weight later. Bones begin to harden. The kidneys start producing urine, which becomes a major component of the amniotic fluid; the fetus swallows that fluid, and both processes help shape the developing gut and lungs. Movements begin early, but a mother typically first feels them, a fluttering called quickening, sometime around the middle of pregnancy, often earlier in second and later pregnancies.
+
+The fetus rehearses functions it will need later. It makes breathing movements, drawing amniotic fluid in and out of its lungs, which seems to be important for lung growth. It sucks its thumb and swallows. It responds to sound by the later months and can be startled by loud noises. Toward the end of pregnancy it lays down a layer of fat under the skin, which gives a full-term baby its rounded look and will help keep it warm after birth, along with deposits of brown fat around the neck, back, and kidneys.
+
+One of the last systems to mature is the lungs. Their branching airways are formed early, but the thin-walled air sacs and the surfactant that keeps them from collapsing come late. This is the main reason why babies born very early struggle to breathe, and why doctors sometimes give steroids to a mother expecting a premature delivery: the drug crosses the placenta and speeds up lung maturation in the fetus.
+
+## The Mother's Side
+
+A pregnancy also remodels the mother. Her blood volume rises by a large fraction, enough to supply the placenta and to provide a margin against blood loss at delivery. Her heart pumps more each minute. Progesterone acts on her breathing centers, so she breathes more deeply and blows off more carbon dioxide, which helps carbon dioxide pass from fetus to mother. Her kidneys filter blood at a much higher rate. In the second half of pregnancy, placental hormones make her tissues somewhat resistant to insulin, ensuring that more glucose remains available for the fetus; in some women the pancreas cannot keep up with the extra demand, and gestational diabetes results. Hormones loosen the ligaments of the pelvis in preparation for birth, which also contributes to the back pain many women experience.
+
+## Birth and the Great Rerouting
+
+Before birth, the fetal circulation is arranged around the fact that the lungs are not yet doing anything. Oxygen-rich blood arriving from the placenta through the umbilical vein mostly bypasses the liver through a channel called the ductus venosus. In the heart, much of it passes directly from the right atrium to the left through an opening called the foramen ovale, skipping the lungs. Much of the blood that does enter the pulmonary artery is diverted into the aorta through another channel, the ductus arteriosus. The lungs receive only enough blood to keep them growing.
+
+Labor is driven by a combination of signals from fetus, placenta, and mother, culminating in strong uterine contractions intensified by oxytocin. Then comes the moment the whole sequence has led to. With the first breaths, the lungs inflate, the resistance in their blood vessels drops sharply, and blood floods into them. Pressure in the left side of the heart rises above that of the right, pushing a flap closed over the foramen ovale. The ductus arteriosus constricts within hours to days in response to the rise in oxygen, and the umbilical vessels clamp down. Over the following weeks the shortcuts seal permanently. In some babies one of them stays open, and the condition may need treatment, which itself shows how much depends on this rerouting happening on schedule.
+
+The cry that follows birth is, in a sense, the last step of fetal development and the first of independent life. The lungs that were filled with fluid an hour before are now the body's only source of oxygen, and every structure that was built over the preceding nine months is suddenly required to work on its own.
