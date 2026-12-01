@@ -1,0 +1,45 @@
+# The Prose Poem, a Form Against Form
+
+A short paragraph sits on the page, justified to both margins, with no line breaks and nothing to mark it as verse. It describes, let us say, a man who wakes to find that his shoes have walked off without him and are standing at the end of the road, waiting. The sentences are ordinary sentences. The punctuation is ordinary punctuation. And yet a reader who comes to the end of it does not feel they have read a short story, or an anecdote, or a news item. Something in the compression, the strangeness, the way each sentence seems to carry more weight than a sentence in a story would, signals that this is a poem. It is a prose poem, a form whose very name sounds like a contradiction, and which has spent most of its existence being accused of not really existing.
+
+## The Paradox in the Name
+
+For most of literary history, the line was the defining feature of verse. Prose ran on to the edge of the page; poetry stopped and started again at the poet's discretion. Meter and rhyme were optional extras in some traditions, but the line break was close to universal in written poetry. The prose poem gives up the line entirely. What is left?
+
+That question has never had a fully satisfying answer, and the people who write prose poems often seem to like it that way. The form lives on the border between categories, and part of its energy comes from refusing to settle on either side. Some critics have defined it by what it retains from poetry: intensity, compression, attention to sound and image, a resistance to narrative explanation. Others have defined it by its relationship to the paragraph, treating the prose block as a kind of container, a box in which strange things can be held. Either way, the prose poem is defined largely by tension with expectations, which makes it, in a sense, a form against form.
+
+## The French Origins
+
+The prose poem as a deliberate literary form is generally traced to nineteenth-century France, where the rules of verse were unusually strict. French poetry had been governed for centuries by codified rules about syllable counts, the caesura, and rhyme, and the alexandrine carried enormous cultural authority. For a French writer, abandoning verse altogether was a more radical gesture than it would have been in English.
+
+The pioneer was Aloysius Bertrand, whose collection *Gaspard de la Nuit* was published in 1842, shortly after his death in poverty. It is a series of short, highly crafted prose pieces evoking medieval and Renaissance scenes, gothic fantasies, and the atmosphere of old Dijon, divided into small paragraphs that function almost like stanzas. Bertrand's work found few readers at first, but it found the right ones. The composer Maurice Ravel later set three of its pieces as a famously difficult suite for piano.
+
+Charles Baudelaire, already the author of the scandalous verse collection *Les Fleurs du mal*, acknowledged Bertrand as his model when he began writing prose poems in the 1850s and 1860s. In a dedicatory letter to the editor Arsène Houssaye, he described his ambition as the dream of a poetic prose, musical without rhythm or rhyme, supple enough to follow the movements of the soul, the undulations of reverie, and the jolts of consciousness. He tied that ambition specifically to the experience of the modern city, with its crowds, noise, and endless intersecting lives. The collection, published after his death and usually known as *Le Spleen de Paris* or *Petits poèmes en prose*, contains pieces that range from philosophical fables to vignettes of street life and moments of bitter comedy. In one, the speaker calls a street glazier up several flights of stairs, berates him for carrying no colored glass that would make life look beautiful, sends him away, and then drops a flowerpot from the balcony onto his pack, shattering the whole load.
+
+Arthur Rimbaud pushed the form further in the 1870s. His *Une saison en enfer*, "A Season in Hell," is a sequence of prose sections combining confession, hallucination, and violent self-accusation. His *Illuminations*, mostly in prose, are visionary fragments: cities and landscapes that dissolve and reform, images piling on images without narrative logic. These works suggested that prose could be not only a medium for reverie and observation but a vehicle for the most radical kinds of poetic disruption.
+
+## Spreading Out
+
+The prose poem traveled. Ivan Turgenev wrote a series of short lyrical prose pieces late in his life, sometimes published under the title *Senilia* and sometimes as *Poems in Prose*. Oscar Wilde published a handful of *Poems in Prose*, parable-like pieces with biblical cadences. In the early twentieth century, Max Jacob's *Le Cornet à dés*, "The Dice Cup," brought a playful, dreamlike, often absurd quality to the form, and the Surrealists embraced the prose poem as a way of capturing unconscious associations without the interference of meter.
+
+Gertrude Stein's *Tender Buttons*, published in 1914, is one of the strangest prose poem collections in English. It is divided into sections on objects, food, and rooms, and each piece takes a title such as a carafe or a box and then follows it with prose that seems to describe the thing while making very little conventional sense. Stein was interested in what happens when words are freed from their usual job of reference and arranged for rhythm, sound, and surprising association. Readers were puzzled then and many still are, but *Tender Buttons* has been enormously influential on later experimental writing.
+
+Franz Kafka never called anything he wrote a prose poem, but many of his shortest pieces, a paragraph or two long, parables and fragments, have been read as belonging to the same family. They share the form's characteristic qualities: compression, dream logic, an image or situation presented without explanation, and an ending that stops rather than resolves.
+
+The French poet Francis Ponge, in the mid-twentieth century, devoted much of his work to prose pieces about ordinary objects: a pebble, an oyster, a piece of soap, a crate. These are close, patient, often witty attempts to describe things precisely, in language that takes on the qualities of what it describes. They are a long way from the visionary excesses of Rimbaud, and they show the range of the form.
+
+## The American Prose Poem
+
+In the United States, prose poetry for a long time occupied an uncertain position. It was practiced by a number of significant writers, but it was often regarded as marginal or suspect, a French import that had not fully naturalized. That began to change in the second half of the twentieth century. Russell Edson developed a distinctive kind of prose poem, the absurd fable, in which ordinary domestic situations turn grotesque and comic with deadpan logic. Robert Bly and others associated with what was sometimes called the deep image wrote prose poems that sought access to dreamlike or unconscious material.
+
+A turning point in the form's respectability came in 1990, when Charles Simic was awarded the Pulitzer Prize for Poetry for *The World Doesn't End*, a collection of prose poems. Some observers grumbled that prose could not win a poetry prize. The controversy itself was a measure of how unsettled the category still was. Since then, prose poetry has become a widely practiced and widely anthologized form, with dedicated journals and a growing body of criticism.
+
+## What the Prose Poem Can Do
+
+Why would a poet choose to give up the line? One answer is that the line can become a habit, and its effects can grow predictable. Removing it forces the poet to find other ways to create pace, emphasis, and surprise. Sentence length, syntax, repetition, and the sudden turn become the main tools. The prose poem relies on the sentence the way verse relies on the line.
+
+Another answer concerns tone. The paragraph is the shape of everyday prose, of reports, letters, and stories, and a prose poem can exploit that familiarity. It can begin in the flat voice of an anecdote and then veer into the fantastic, and the contrast between the ordinary form and the extraordinary content can be startling. Many prose poems play this game, presenting impossible events in the calm tone of a news report.
+
+A third answer is that the prose poem allows a particular kind of density. Without line breaks to slow the reader, the eye moves across the block quickly, and yet the writing demands to be read slowly. That friction produces a peculiar intensity. A good prose poem can feel like a box packed so tightly that it is about to burst.
+
+The prose poem's identity crisis is likely to remain unresolved. Is it poetry that happens to be in prose, or prose that behaves like poetry, or a third thing altogether? Its practitioners have mostly declined to answer. The form persists precisely in that uncertainty, a paragraph that refuses to behave like a paragraph, a poem that refuses to look like a poem, and a standing challenge to anyone who thinks the categories of literature are fixed.

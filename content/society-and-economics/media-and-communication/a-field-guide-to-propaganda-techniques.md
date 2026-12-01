@@ -52,6 +52,22 @@ A more recent pattern, sometimes called the **firehose of falsehood**, abandons 
 
 **False dilemma** presents two options as the only possibilities, one of which is clearly unacceptable. Either you support this measure or you support the enemy. Real situations nearly always have more than two choices, and the technique works by hiding them.
 
+## Who Is Speaking: White, Gray and Black
+
+Students of wartime propaganda often classify it not by technique but by how honestly it identifies its source. **White propaganda** comes openly from its real author: a government broadcast announced as such, a poster signed by a ministry, a leaflet bearing the name of the army that dropped it. Its claims may be slanted, but the audience knows who is talking and can discount accordingly.
+
+**Gray propaganda** leaves its source unclear. A news item placed in a friendly foreign paper without attribution, a front organization whose funding is never mentioned, or a radio station whose ownership is vague all fall into this zone. The audience cannot easily judge the message because it cannot easily judge the messenger.
+
+**Black propaganda** pretends to come from someone else, usually the enemy or a dissident group within the enemy's population. During the Second World War, both sides operated radio stations that claimed to be run by disaffected soldiers or underground resisters inside the opposing country, mixing accurate news, gossip and carefully placed falsehoods to sow distrust. Forged documents attributed to an opponent belong in the same category. Black propaganda is powerful because it borrows the credibility of a voice the audience trusts or at least does not suspect, and it is dangerous for its user because exposure can discredit everything else they say.
+
+The distinction matters for ordinary readers because the online world is full of gray and black material. A post that appears to come from a concerned local parent, a veteran or a member of some community may come from anywhere. Asking who is actually speaking, and how one could know, is often more revealing than examining what is being said.
+
+## Spectacle and Ritual
+
+Not all propaganda is verbal. Some of the most effective has worked through the senses and through collective experience. Mass rallies with banners, uniforms, torchlight and synchronized movement, such as the Nazi party rallies at Nuremberg in the 1930s, were staged to make participants and spectators feel part of an overwhelming, unified force. Leni Riefenstahl's film of the 1934 rally, released the following year, turned that staging into cinema, with camera angles and editing designed to make the leader seem monumental and the crowd seem a single body.
+
+Spectacle works by making a political idea into an emotional experience that people share in person. Parades, anthems, uniforms, monuments, and carefully choreographed public ceremonies all belong to this tradition, and many are harmless expressions of civic life. The propaganda function appears when the spectacle is designed to replace deliberation: when the feeling of unity is offered in place of an argument about what the unity is for.
+
 ## Using the Guide
 
 A few cautions apply to any list like this. First, almost every technique also appears in ordinary, legitimate persuasion. A public health campaign might use fear, testimonials and repetition to get people vaccinated or to stop smoking. Advertising uses transfer and plain folks constantly. Identifying a technique does not by itself prove that a message is false or malicious; it tells you to look harder at the evidence.

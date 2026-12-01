@@ -85,6 +85,24 @@ make of car, the architectural style. A character without that knowledge will
 describe the same things more generally or through comparison. The narration's
 precision, or lack of it, tells the reader about the mind doing the noticing.
 
+## Describing People
+
+Physical description of characters raises the same problems in sharper form.
+The inventory approach, listing height, build, hair, and eye color, is
+especially tempting here, and especially ineffective. Readers do not remember
+eye color. They remember the detail that suggests a life: the farmer's hands
+too large for the teacup, the bitten fingernails of a man who otherwise
+dresses with care, the way a woman tilts her head when she is about to
+disagree.
+
+Many writers find that a character's appearance registers most strongly when
+it is described in motion or in relation to something else, rather than as a
+static portrait. How someone walks, how they occupy a chair, how they look
+when they think no one is watching: these convey more than a still image. And
+like all description, a character's appearance is filtered through whoever is
+looking. A mother describing her grown son, a stranger noticing him on a train,
+and a rival sizing him up will each see a different man.
+
 ## Figurative Language
 
 Similes and metaphors are among the oldest tools of description, and among the
