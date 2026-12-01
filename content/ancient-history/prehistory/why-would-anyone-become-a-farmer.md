@@ -1,0 +1,47 @@
+# Why Would Anyone Become a Farmer?
+
+Consider two people living in the hills of the Levant about twelve thousand years ago. One spends a few hours a day gathering wild cereals, nuts, and fruit, and hunting gazelle, moving camp as the seasons dictate. The other is beginning to clear ground, sow seed, pull weeds, guard the plot from animals, harvest, thresh, store, and then do it all again next year, tied to one place by the crop. On most reasonable measures of daily effort, the second person works harder. The skeletons of early farmers in many regions suggest they were also, on average, shorter, had worse teeth, and carried more signs of nutritional stress and infectious disease than the hunter-gatherers who preceded them.
+
+So why did they do it? The question sounds simple and has never had a simple answer. The shift to farming, which the archaeologist V. Gordon Childe called the Neolithic Revolution in the 1930s, is one of the most consequential changes in human history. Nearly everything that followed, from cities to writing to states to the population of the modern world, depends on it. And yet the people who made the change could not have known any of that.
+
+## Not One Revolution But Several
+
+The first thing to dismantle is the idea of a single invention spreading outward. Farming arose independently in several parts of the world. The Fertile Crescent of southwest Asia is the earliest well-documented case, with cereals and pulses domesticated from around eleven and a half thousand years ago. In China, rice was domesticated along the Yangtze and millet along the Yellow River, on a broadly comparable timescale. In the highlands of New Guinea, people were managing plots of taro and bananas in swampy ground at Kuk several thousand years ago. In Mesoamerica, squash and later maize; in the Andes, potatoes and quinoa; in eastern North America, a set of seed plants such as sunflower and goosefoot; in sub-Saharan Africa, sorghum and pearl millet and yams.
+
+Any explanation for why farming began has to account for this. It cannot rest on something peculiar to one region, such as the specific behavior of wild wheat. Whatever pushed or pulled people toward cultivation happened in different places and was not obviously a matter of contact or imitation. It also happened at roughly the same point in the long human story, after the end of the last glacial period and in the early part of the Holocene, which is itself a strong hint.
+
+## A Change Too Slow to Notice
+
+The second thing to dismantle is the word revolution. Close study of plant remains from Near Eastern sites has shown that domestication was a drawn-out process. Wild cereals shatter: when the seeds ripen, the stalk holding them becomes brittle and breaks, scattering the grain on the ground. That is good for a wild plant and bad for a harvester. Domesticated cereals keep their seeds on the stalk until threshed. The change comes from a mutation in a small number of genes, and plants carrying it are favored only when people harvest by cutting or uprooting and then sow from what they collected.
+
+Archaeobotanists can tell the two forms apart by the scar where the seed broke from the stalk, and when they count these scars through the layers of early sites, the proportion of non-shattering types rises slowly, over something like a couple of thousand years. People were cultivating wild-type plants for a long time before the plants became fully domesticated. There was no moment when someone decided to invent agriculture. There was a long period in which people managed wild stands more and more intensively, until both they and the plants had changed.
+
+Animal domestication shows a similar pattern. Sheep, goats, cattle, and pigs in southwest Asia were domesticated over a period of centuries, visible first in changes in the age and sex of animals killed, which suggests herd management, and only later in changes to body size and shape.
+
+## The Main Explanations
+
+Over the past century, a handful of broad explanations have been proposed. None has won outright, and most specialists now think several factors combined.
+
+The climate explanation points to the end of the last Ice Age. Glacial climates were not only colder but drier, lower in atmospheric carbon dioxide, and wildly unstable from century to century. Plant agriculture may have been nearly impossible under those conditions. The Holocene, beginning a little under twelve thousand years ago, brought a warmer, wetter, more stable climate in which annual crops could be planted with some confidence of a harvest. On this view farming did not happen earlier because it could not, and once conditions allowed it, it emerged in several places within a few thousand years. The climate argument explains the timing well, but not the motivation.
+
+A variant focuses on the Younger Dryas, a sharp cold, dry episode that interrupted the warming for around a thousand years shortly before the Holocene proper. In the Levant, the Natufian culture had already begun to settle in semi-permanent villages, living off abundant wild cereals and nuts. The idea is that when the Younger Dryas made those wild resources scarcer, people already committed to a settled life began planting to maintain their supply. The evidence for this sequence is debated, and the dates do not line up neatly everywhere, but the argument has the virtue of showing how settlement could come before farming rather than after it.
+
+The population pressure explanation argues that by the end of the Pleistocene, people had filled most habitable regions and could no longer solve local shortages by moving. Farming, though more work, produces far more food per unit of land. When territory runs out, intensification follows. Critics point out that clear evidence for population pressure just before the first farming is hard to find.
+
+Social explanations emphasize feasting, prestige, and religion. If ambitious individuals gained status by hosting large feasts, they would have reason to produce surpluses of storable grain, and of beer, which some researchers have suggested was among the earliest uses of cereals. The French archaeologist Jacques Cauvin argued that a change in symbolism and belief came first in the Near East and created a new relationship between people and the world they inhabited. The discovery of monumental enclosures at Göbekli Tepe, built by people who were not yet farming, gave this line of thought a big boost.
+
+## The Trap
+
+Perhaps the most persuasive account combines these elements with a simple observation: once begun, farming was difficult to abandon. Every step toward cultivation increased the food available from a given piece of land, which allowed populations to grow, which in turn made it harder to go back to foraging, because the land could no longer support that many people living on wild food. Settled villages also allowed shorter intervals between births, since mothers did not need to carry small children long distances, which drove population growth further.
+
+Seen this way, no generation chose farming over foraging as a lifestyle. Each made small, sensible decisions to plant a little more, store a little more, or stay a little longer. The cumulative result was a way of life that, compared with what came before, involved more labor, more disease, and greater vulnerability to crop failure, but that supported far more people. Those larger populations then spread at the expense of neighboring foragers, sometimes absorbing them and sometimes replacing them, as ancient DNA studies of early European farmers descended from Anatolian populations have shown.
+
+The geographer Jared Diamond once wrote a provocative essay calling agriculture the worst mistake in the history of the human race. The provocation was the point, and many archaeologists find the framing too sweeping. Not every early farming population was sicker than its predecessors, and hunter-gatherer life had its own dangers. But the core observation stands: farming did not spread because it made individuals' lives obviously better.
+
+## What It Set in Motion
+
+What farming did do was create surplus, storage, and permanent settlement, and with them the possibility of property, inheritance, and inequality. Granaries can be guarded, taxed, and stolen. Land can be owned and passed down. Herds can be counted. Many of the institutions that define later history grow out of those possibilities, though not immediately. Early farming villages in many regions remained fairly egalitarian for thousands of years. Çatalhöyük in Anatolia, with thousands of residents living in near-identical houses, shows that a large farming community could exist without obvious elites.
+
+It also changed the landscape. Forests were cleared, soils were worked and sometimes exhausted, wild animals were displaced, and new plants and animals spread with people far beyond their original ranges. Domesticated animals brought diseases that crossed into humans in the crowded conditions of villages. Some of the most important infectious diseases in human history likely have their origins in this close cohabitation.
+
+The question of why anyone would become a farmer, then, may be slightly misposed. Nobody became a farmer in the way one chooses a career. Communities drifted, over generations, into a relationship with certain plants and animals that grew steadily more binding. By the time the arrangement was complete, nobody alive remembered the alternative.

@@ -28,6 +28,8 @@ Types come first. Numbers stored as text, often because of thousands separators,
 
 Text needs normalization. Leading and trailing whitespace, inconsistent capitalization, different Unicode representations of the same accented character, curly quotes versus straight quotes, and non-breaking spaces masquerading as ordinary ones all cause values that look identical to compare as different. Categorical columns benefit from a frequency table of distinct values after normalization, which usually reveals variants like "Calif.," "CA," and "California" that should be mapped to a single code.
 
+Character encoding deserves its own check before any of this. A file written in one encoding and read as another produces garbled sequences in place of accented letters, so that a café becomes a string of odd symbols, and once those garbled values have been saved back out, the damage can be hard to reverse. If names from one region look corrupted while others look fine, suspect encoding before suspecting the people who typed them.
+
 Missing data requires a decision about meaning before a decision about treatment. A blank might mean the value was never collected, was not applicable, was zero, or was lost in an export. These are different situations. Dropping rows with missing values can bias an analysis if the missingness is related to what you are studying, for instance if lower-income respondents are more likely to skip an income question. Filling gaps with an average or a model's prediction can be reasonable, but it should be flagged, ideally with an indicator column recording which values were imputed.
 
 ## Duplicates and the Identity Problem
