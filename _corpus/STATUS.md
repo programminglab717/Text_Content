@@ -1,6 +1,15 @@
 # Corpus build status
 
-Goal: 1,000,000+ words of original prose across many topics, as Markdown
+## Phase 2 (current): add 2,000,000+ more words
+
+Target: 354k baseline + 2.0M = **2.35M+ words total** (aiming ~2.5M for margin).
+Spec for every batch from here: **16 files x 1,500-1,900 words**.
+Work list: top up the 9 partial dirs to 16, write the 42 untouched entries in
+`QUEUE.md` (21-68), then the 54 new entries in `QUEUE2.md` (69-122).
+Each writer agent gets `_corpus/WRITER_BRIEF.md` plus its directory and seeds.
+
+
+Phase 1 goal: 1,000,000+ words of original prose across many topics, as Markdown
 files of 1,000-2,000 words each, under `content/<category>/<sub-theme>/`.
 
 Plan: 68 sub-themes. The first 20 were written at 12 files each; every batch
