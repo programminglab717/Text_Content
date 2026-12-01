@@ -1,0 +1,49 @@
+# Paying for Beauty: How Renaissance Patronage Worked
+
+Fifteenth-century contracts for altarpieces make surprisingly dry reading. A patron and a painter agree on the subject, the size of the panel, the date of delivery, and the price, payable in installments. Then come the details that mattered most to the patron: how much gold leaf was to be used, and where; whether the Virgin's robe was to be painted in ultramarine, the costly blue made from ground lapis lazuli imported from Afghanistan, and if so, what grade of ultramarine, priced by the ounce; whether the master himself would paint the figures or leave them to assistants. Some contracts specified that the work should be at least as good as a named painting the patron had seen elsewhere.
+
+These documents are a useful corrective to the romantic picture of the Renaissance artist as a solitary genius following his inspiration. For most of the period, art in Italy was commissioned, specified, priced, and paid for by people who had their own purposes: piety, civic pride, family glory, political advantage, and sometimes plain enjoyment. Understanding those purposes is the best way into understanding why Renaissance art looks the way it does.
+
+## Many Patrons, Not One
+
+It is easy to think of Renaissance patronage as a matter of great princes and popes. Those patrons mattered, but much of the art of fifteenth-century Florence, the city most associated with the early Renaissance, was paid for by corporate bodies. Guilds, the associations of merchants and craftsmen that dominated the city's economy and government, took responsibility for major public buildings and decorations. The wool merchants' guild oversaw the cathedral works, including Filippo Brunelleschi's great dome. The guild of cloth importers oversaw the baptistery, and it was this guild that ran the famous competition, early in the century, for a new set of bronze doors, won by Lorenzo Ghiberti.
+
+On the outside of Orsanmichele, a building that served as both a grain store and a church, each major guild was assigned a niche to fill with a statue of its patron saint. The guilds competed with one another to commission the finest sculptors, and the result was a kind of open-air gallery featuring works by Donatello, Ghiberti, and others. The motive was partly devotion and partly corporate prestige, displayed in the heart of the city where everyone would see it.
+
+Religious confraternities, lay brotherhoods devoted to charitable work and devotion, commissioned altarpieces and decorated their meeting places. Convents and monasteries commissioned frescoes for their walls. Wealthy families endowed chapels in parish churches, which they decorated with altarpieces and frescoes and used as their burial places. The Brancacci Chapel in the church of Santa Maria del Carmine, with its frescoes by Masaccio and Masolino, was commissioned by a merchant family.
+
+## The Medici Model
+
+The family that has come to symbolize Renaissance patronage, the Medici, built their fortune on banking. Giovanni di Bicci de' Medici established a bank in Florence at the end of the fourteenth century, and it grew into one of the most important financial houses in Europe, with branches in Rome, Venice, Geneva, Bruges, London, and elsewhere. A large part of its profits came from handling the finances of the papacy.
+
+Banking carried a moral problem. The Church condemned usury, the charging of interest on loans, and bankers who profited from lending had reason to worry about their souls. Bankers used various devices, such as currency exchange transactions, to disguise interest, but the anxiety remained, and giving money to religious causes was one way of addressing it. Cosimo de' Medici, Giovanni's son, who became the effective ruler of Florence from 1434 without holding any formal title, spent lavishly on churches and convents. He paid for the rebuilding of the Dominican convent of San Marco by the architect Michelozzo, where Fra Angelico painted frescoes in the friars' cells, and he funded the rebuilding of the church of San Lorenzo near the family's home.
+
+Cosimo also understood that patronage was politics. His position in Florence depended on networks of friends, clients, and allies, and spending on public works and religious foundations built goodwill while displaying the family's wealth in ways that were acceptable in a republic suspicious of open displays of power. The palace he built on the Via Larga, designed by Michelozzo, was imposing but relatively restrained on the outside. Inside, the family chapel was covered with frescoes by Benozzo Gozzoli showing a procession of the Magi in which members of the Medici family and their associates appear among the travelers.
+
+Beyond art, Cosimo supported scholarship. He collected manuscripts and paid for the young scholar Marsilio Ficino to translate the works of Plato from Greek into Latin, a project that made Plato's complete dialogues available to Western readers and fed a widespread revival of Platonic philosophy.
+
+## Lorenzo and the Shift to Collecting
+
+Cosimo's grandson Lorenzo, called the Magnificent, led the family from 1469 until his death in 1492. His reputation as the greatest of Renaissance patrons is partly deserved and partly a later legend. The bank declined under his leadership, and he commissioned fewer large public buildings than his grandfather had. But he was a poet himself, a collector of ancient gems, coins, and sculpture, and a central figure in a circle of humanists, philosophers, and artists.
+
+His patronage was often less a matter of commissioning particular works than of acting as a broker, recommending artists to other patrons, including foreign rulers, and using artistic exchanges as instruments of diplomacy. He is said to have taken the young Michelangelo into his household after seeing his talent in a sculpture garden where ancient works were displayed, and Michelangelo lived for a time in the Medici palace, eating at the family table. The details come largely from biographies written later, but the general picture is credible.
+
+In 1478 Lorenzo survived an assassination attempt, the Pazzi conspiracy, organized by a rival banking family with the support of Pope Sixtus IV. The attackers struck during Mass in the cathedral. Lorenzo's brother Giuliano was killed, and Lorenzo escaped wounded. The reprisals were savage, and the conspirators' bodies were painted on the walls of a public building as a warning, a reminder that art in Renaissance cities served political messages of every kind.
+
+## Rome and the Papal Patrons
+
+In the late fifteenth and early sixteenth centuries, the center of artistic patronage shifted to Rome. Popes, who were both spiritual leaders and secular princes ruling the Papal States, sought to restore the city's grandeur after the long decline of the Middle Ages and the disruption of the papacy's period in Avignon.
+
+Julius II, elected in 1503, was the most ambitious of these patrons. He began the rebuilding of St. Peter's Basilica on a colossal scale, to designs by Donato Bramante. He commissioned Michelangelo to paint the ceiling of the Sistine Chapel, a project Michelangelo carried out between 1508 and 1512, and Raphael to decorate a series of rooms in the papal apartments. He also commissioned a monumental tomb from Michelangelo, a project that dragged on for decades through contract after contract and was eventually completed on a much reduced scale.
+
+The relationship between Julius and Michelangelo was notoriously stormy. Michelangelo at one point left Rome in anger after the pope refused to see him, and he complained bitterly about the work on the ceiling. But the patron's ambition and willingness to spend created the conditions for work on an unprecedented scale.
+
+Two Medici popes followed later: Leo X, Lorenzo's son, and Clement VII, his nephew. Leo continued the rebuilding of St. Peter's, financed in part through the sale of indulgences, a campaign that provoked Martin Luther's protest in Germany in 1517. The expense of patronage on the grand scale, in other words, had consequences far beyond the world of art.
+
+## The Changing Status of the Artist
+
+At the beginning of the fifteenth century, painters and sculptors were artisans, members of guilds alongside other craftsmen, working in shops that took on all kinds of jobs, from altarpieces to painted chests to banners for festivals. A master employed assistants and apprentices who did much of the work. Patrons paid for materials and labor, and the price reflected those costs.
+
+Over the following century, the status of the most celebrated artists rose dramatically. Leonardo, Michelangelo, Raphael, and Titian were sought after by kings and popes, treated as honored guests, and paid not only for their labor but for their reputation. Contracts placed less emphasis on gold and ultramarine and more on the master's own hand. Some patrons began to want works simply because a famous artist had made them, regardless of subject, which marks the beginning of art collecting in something like the modern sense. Isabella d'Este, marchioness of Mantua, pursued Leonardo and Giovanni Bellini for years, trying to obtain works for her private study, and her letters show both the eagerness of a collector and the frustrations of dealing with artists who did not always deliver.
+
+Giorgio Vasari, a painter and architect working for the Medici dukes in the mid-sixteenth century, published his Lives of the Most Excellent Painters, Sculptors, and Architects in 1550, presenting art history as a story of progress toward perfection culminating in Michelangelo. His book did much to create the image of the artist as inspired genius. That image would have puzzled the guild officials and merchant patrons who, a century earlier, had specified in writing exactly how much ultramarine they expected for their money.

@@ -6,16 +6,11 @@ What follows is a practical walkthrough: what you are listening for, how to mark
 
 ## Stress Comes First
 
-English is a stress-timed language. Every word of more than one syllable carries a fixed stress somewhere: *ap-PLE*, no, *AP-ple*; *be-LOW*; *ca-THE-dral*. A dictionary will tell you where it falls, and it does not change with context. One-syllable words are more flexible. Nouns, main verbs, adjectives, and adverbs tend to take stress in speech, while articles, prepositions, conjunctions, auxiliary verbs, and most pronouns tend not to, unless the sense calls for emphasis. "I didn't say *she* took it" moves the weight onto a pronoun because the meaning demands it.
+English is a stress-timed language. Every word of more than one syllable carries a fixed stress somewhere: *AP-ple*; *be-LOW*; *ca-THE-dral*. A dictionary will tell you where it falls, and it does not change with context. One-syllable words are more flexible. Nouns, main verbs, adjectives, and adverbs tend to take stress in speech, while articles, prepositions, conjunctions, auxiliary verbs, and most pronouns tend not to, unless the sense calls for emphasis. "I didn't say *she* took it" moves the weight onto a pronoun because the meaning demands it.
 
 So the first step in scanning any line is mundane. Go through it word by word and mark the stressed syllables of the polysyllables, which are not negotiable. Then decide on the monosyllables, using ordinary speech as your guide. The most common mark for a stressed syllable is a slash or an acute accent above it; an unstressed syllable gets a small cup-shaped mark called a breve, or simply an x. Many teachers prefer x and / because they can be typed.
 
-Applied to the Shakespeare line, the result looks like this:
-
-x / x / x / x / x /
-Shall I com-pare thee to a sum-mer's day?
-
-Ten syllables, alternating light and heavy, beginning light. That alternation is the most common pattern in English poetry, and it has a name.
+Applied to the Shakespeare line, the polysyllables are easy: com-PARE, SUM-mer's. *Day* is a noun at the end of a question and plainly heavy. That leaves *Shall*, *I*, *thee*, *to*, and *a*. Read against the pattern the rest of the line sets up, the line comes out as light-heavy five times over, with the beats falling on *I*, *-pare*, *to*, *sum-*, and *day*. *I* and *to* take only a light, metrical stress, promoted by their position rather than by their meaning. Written with marks, that is x / x / x / x / x /. Ten syllables, alternating light and heavy, beginning light. That alternation is the most common pattern in English poetry, and it has a name.
 
 ## Feet and Line Lengths
 
