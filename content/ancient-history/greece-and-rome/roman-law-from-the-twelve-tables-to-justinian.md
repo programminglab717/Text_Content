@@ -1,0 +1,51 @@
+# Roman Law from the Twelve Tables to Justinian
+
+In 1070 or thereabouts, according to a story that is probably too neat to be entirely true, a manuscript surfaced in Italy containing the Digest, a huge sixth-century anthology of Roman legal writings that had been almost entirely forgotten in the West for five hundred years. Whatever the exact circumstances of its rediscovery, a manuscript of the Digest, now kept in Florence, did become the basis for a revival of legal study at Bologna toward the end of the eleventh century. Students came from across Europe to hear teachers lecture on texts that had been compiled under a Byzantine emperor from the works of jurists who had died centuries before that. From Bologna, Roman law spread through the universities and courts of Europe and eventually, by way of codifications like the French Civil Code, into the legal systems of much of the modern world.
+
+That long afterlife is why Roman law deserves a retrospective. It is one of the most consequential intellectual achievements of the ancient world, more influential in practical terms than any Greek philosophy, and it developed over roughly a thousand years from the rules of a small agrarian city-state into a sophisticated body of reasoning about property, obligation, family, and the state.
+
+## The Twelve Tables
+
+Roman tradition dated the first written Roman law to the middle of the fifth century BC. According to the story, the plebeians, frustrated that the laws were known only to patrician priests and magistrates who could interpret them as they liked, demanded that they be written down and published. A board of ten men, the decemviri, was appointed to draw up a code, and the result was inscribed on twelve tablets and displayed in the Forum. Roman schoolboys centuries later still memorized them.
+
+The original tablets do not survive, and the text is known only from quotations and paraphrases in later writers, often in modernized language. What remains suggests a code concerned with the practical problems of a farming community: procedure for summoning someone to court, debt and its enforcement, inheritance, boundaries between neighbors' land, damage to crops, injuries, and family authority. Some provisions are harsh. A debtor who could not pay could be seized and, after a period, sold abroad or, in a provision whose meaning is still debated, cut into pieces by multiple creditors. Others are surprisingly specific about matters like trees overhanging a neighbor's property.
+
+The Twelve Tables were not a comprehensive code in the modern sense. They were a set of rules addressing particular disputes, and much of Roman law continued to develop through other means. But they established a principle that mattered: law was public, written, and in theory equally applicable to all citizens.
+
+## Praetors and the Growth of Law
+
+The most important engine of legal development in the Republic was not legislation but the work of the magistrates who administered justice, the praetors. A Roman lawsuit typically had two stages. In the first, the parties appeared before the praetor, who determined the legal issue and, in the developed system, issued a written formula instructing a private judge, a iudex, to find for the plaintiff if certain facts were proved and otherwise to absolve the defendant. In the second stage, the iudex heard the evidence and gave judgment.
+
+Each praetor, on taking office, published an edict setting out the circumstances in which he would grant legal remedies. Because praetors tended to carry over most of their predecessors' edicts while adding new remedies, the edict accumulated into a large body of law that could adapt to new circumstances without formal legislation. When commercial life grew more complex, praetors developed remedies for situations the old law did not cover, such as fraud, duress, or obligations created by informal agreements. A separate praetor, the praetor peregrinus, handled disputes involving foreigners, and his work helped develop a body of law that was applied to people regardless of citizenship.
+
+## The Jurists
+
+The most distinctive feature of Roman law was the role of the jurists, the iuris prudentes. These were men, usually from the senatorial or equestrian elite, who studied law, gave opinions to magistrates, judges, and private parties, and wrote treatises and commentaries. They held no official position as jurists and were not paid for their advice; legal expertise was a form of aristocratic service and a source of prestige.
+
+Their method was case-based. Jurists took a concrete problem, often hypothetical, and reasoned through the solution, drawing distinctions and identifying principles. A typical juristic text might ask what happens if a slave who has been sold escapes before delivery, or whether a person who borrowed a horse is liable if it dies on a journey, and then discuss how the answer changes depending on the circumstances. Over generations, this produced a detailed and highly refined body of law, especially on property, contracts, and delicts, or civil wrongs.
+
+Under the early empire, Augustus gave certain jurists the right to give opinions with the emperor's authority, and the most eminent jurists became close advisers to the emperors. The period from roughly the late first to the early third century AD is often called the classical period of Roman law. Its leading figures included Gaius, whose introductory textbook, the Institutes, is the only classical legal work to survive almost complete, discovered in a palimpsest manuscript at Verona in the nineteenth century, and the great Severan jurists Papinian, Ulpian, and Paul, who held high office under the emperors. Ulpian, in particular, became one of the most quoted authorities in later compilations.
+
+## Emperors as Lawmakers
+
+As the empire matured, the emperor became the main source of new law. Emperors issued edicts, gave rulings on cases, and answered petitions from officials and private individuals with written responses called rescripts. These imperial constitutions accumulated in enormous numbers, and the classical jurists treated them as having the force of law.
+
+The emperor's position in relation to law raised questions the jurists addressed. One famous formulation held that the emperor was released from the laws, while another expressed the principle that what pleased the emperor had the force of law. Yet emperors often presented themselves as bound by law in practice and emphasized their role as dispensers of justice. Many rescripts preserved in later collections are responses to quite ordinary people with ordinary problems, such as disputes over inheritances or debts, and they show the imperial government operating as a court of appeal for the whole empire.
+
+Over time, the formulary procedure gave way to a different system, in which officials of the state heard cases from start to finish. Litigation became more bureaucratic, and access to justice increasingly depended on social status. Roman law had always distinguished between categories of people, but in the later empire, the distinction between the honestiores, the more respectable classes, and the humiliores, the lower classes, became formalized in criminal law, with harsher punishments for the latter.
+
+## Justinian's Compilation
+
+By the sixth century the body of Roman law was vast and unwieldy, scattered across thousands of imperial constitutions and the writings of jurists, many of whose works were hard to obtain. Earlier efforts at compilation, including the Theodosian Code of the fifth century, had collected imperial constitutions, but the juristic writings remained a confusing mass.
+
+The emperor Justinian, ruling from Constantinople, undertook a comprehensive reform. A commission under the jurist and official Tribonian produced several works in a remarkably short time in the late 520s and early 530s. The Code collected and updated imperial constitutions. The Digest, or Pandects, collected excerpts from the writings of classical jurists, organized by subject into fifty books. It drew on a very large number of works and reduced them to a fraction of their original length, and the compilers had authority to edit the texts to remove contradictions and bring them up to date. The Institutes, modeled on the work of Gaius, served as an introductory textbook for law students. Justinian's own later legislation, the Novels, was collected separately. Together, these works were later called the Corpus Iuris Civilis, the body of civil law.
+
+Justinian's compilation preserved much of what we know about classical Roman law. Most of the original juristic works were lost, and the Digest's excerpts are often the only surviving fragments. Scholars have long worked to detect where the compilers altered the texts, a pursuit that occupied generations of specialists.
+
+## After Rome
+
+In the Byzantine Empire, Roman law continued in use, translated, summarized, and adapted into Greek. In the West, after the fall of the western empire, Roman law survived in simplified forms in the kingdoms that succeeded it and in the law of the church, which drew heavily on Roman concepts. The rediscovery of the Digest and the teaching at Bologna launched a new phase. Medieval scholars called glossators wrote explanatory notes in the margins of the texts, and their successors adapted Roman principles to contemporary problems.
+
+Roman law, as reinterpreted by medieval and early modern scholars, became the foundation of what is now called the civil law tradition, which dominates continental Europe, Latin America, and much of the world. English common law developed along a different path, but it also borrowed Roman concepts and terminology. Ideas such as the distinction between property and possession, the classification of contracts, the concept of legal personality, and many of the basic categories of private law trace their lineage to Roman jurists.
+
+What carried Roman law across so many centuries was not the authority of any one emperor or code but its method: the patient, case-by-case reasoning of jurists who treated law as a body of knowledge that could be studied, debated, and refined. That method traveled better than any empire.
