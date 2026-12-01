@@ -1,0 +1,51 @@
+# Bone Is Never Finished
+
+A skeleton hanging in a classroom is a misleading object. It is dry, pale, and inert, and it encourages the idea that bone is a kind of scaffolding, a frame of mineral struts that the living body hangs its soft parts on. Bone in a living person is nothing like that. It is wet, pinkish, threaded with blood vessels and nerves, and full of cells that are constantly tearing it down and building it back up. The skeleton you have now is not the one you had a decade ago. Much of it has been dismantled and rebuilt in the meantime, quietly and in small patches, while you went about your business.
+
+That constant rebuilding is the most interesting thing about bone, and it explains a great deal: why astronauts come home with weaker hips, why a tennis player's racket arm has thicker bones than the other, why a broken bone can heal without a scar, and why old age so often brings fractures from falls that a younger person would shrug off.
+
+## A Composite Material
+
+Start with what bone is made of. About a third of its dry weight is organic, mostly the protein collagen, laid down in long fibers. The rest is mineral, chiefly a crystalline form of calcium phosphate called hydroxyapatite, deposited in and around the collagen fibers as tiny plates. Each component on its own would make a poor skeleton. Collagen is tough and flexible but floppy. Pure mineral is hard and stiff but brittle, prone to shatter when struck. Together they make a composite that is both stiff and resistant to cracking, in the same way that steel bars give concrete the tensile strength it lacks on its own.
+
+A familiar kitchen demonstration shows the division of labor. Soak a chicken bone in vinegar for several days, and the acid dissolves the mineral, leaving the collagen behind. The bone keeps its shape but becomes rubbery enough to tie in a loose knot. Bake a bone at high heat instead, and the collagen burns away, leaving a mineral shell that crumbles under modest pressure. The living bone is neither of these; it is the partnership between them.
+
+Bone also comes in two architectures. Cortical bone, forming the dense outer walls of long bones like the femur, is solid to the eye and built from cylindrical units called osteons, each a set of concentric layers wrapped around a central canal that carries blood vessels. Trabecular bone, found inside the ends of long bones, in vertebrae, and in the pelvis, is a lattice of thin struts and plates, like a sponge or a honeycomb. The struts are oriented along the lines of stress the bone experiences, so the lattice carries load efficiently with little material. Trabecular bone has far more surface area relative to its volume, which makes it more metabolically active and, as it turns out, more vulnerable.
+
+## Three Kinds of Cells
+
+Three cell types do the work. Osteoblasts build bone. They line the surfaces where new bone is being formed, secreting collagen and other proteins and then helping to mineralize them. Osteoclasts destroy bone. They are large cells with many nuclei, formed by the fusion of precursors from the same lineage that gives rise to the immune system's macrophages. An osteoclast seals itself against a bone surface, pumps acid into the sealed space to dissolve the mineral, and secretes enzymes that digest the collagen, excavating a small pit as it goes.
+
+The third type, the osteocyte, is an osteoblast that has walled itself in. As osteoblasts lay down new bone, some of them become trapped in small cavities within it. Instead of dying, they extend long, thin processes through microscopic channels, linking with neighboring osteocytes and with cells on the bone surface. The result is a network of living cells spread through the whole hard matrix, in contact with each other like a buried telephone system. Osteocytes are by far the most numerous cells in bone, and for a long time their job was unclear. It now appears that they are the skeleton's sensors. They detect the tiny deformations and fluid movements that occur when bone is loaded, and they send signals that help decide where bone should be added and where it can be removed.
+
+## The Remodeling Cycle
+
+Remodeling happens in discrete packets. At a given site, a signal recruits osteoclasts, which begin to resorb bone, digging a tunnel through cortical bone or a shallow trench on the surface of a trabecula. After a few weeks of excavation, the osteoclasts withdraw and osteoblasts move in to fill the cavity with new bone, a process that takes considerably longer. When it is finished, a small volume of old bone has been replaced with new. At any moment, many such sites are active throughout the skeleton, each at a different stage.
+
+The communication between the two camps is tightly controlled. Osteoblasts and related cells produce a signaling molecule, known by the abbreviation RANKL, that encourages osteoclast precursors to mature and go to work. They also produce a decoy molecule that soaks up that signal and restrains them. The balance between these two helps set the pace of resorption, and some modern drugs for osteoporosis act by mimicking the decoy and suppressing osteoclast formation.
+
+Why bother replacing bone at all? Part of the answer is repair. Every day of ordinary use produces microscopic cracks, and if they were left alone they would accumulate and grow, like fatigue cracks in an aircraft wing. Remodeling removes damaged bone and replaces it before the damage spreads. Part of the answer is adaptation. The skeleton reshapes itself to the loads it actually carries, adding bone where stress is high and removing it where stress is low. This principle was described by the German surgeon Julius Wolff in the nineteenth century and is still known as Wolff's law, though the mechanism, involving osteocytes sensing strain, was worked out much later.
+
+## Use It or Lose It
+
+The adaptive side of remodeling shows up in striking ways. Professional tennis players, who load one arm far more than the other, develop measurably thicker and denser bones in the arm that swings the racket. Weight-bearing exercise in childhood and adolescence, when the skeleton is still accumulating mass, seems especially effective at building bone that lasts.
+
+The reverse is equally real. People confined to bed for long periods lose bone. Astronauts living in near weightlessness lose it faster still, particularly in the hips, spine, and legs, the bones that on Earth carry the body's weight. Space agencies have their crews exercise for long stretches each day on treadmills, cycles, and resistance machines designed to simulate loading, which reduces but does not entirely prevent the loss. To the skeleton, a bone that is not being stressed looks like a bone that is not needed, and it is dismantled accordingly.
+
+## The Calcium Bank
+
+Remodeling serves a second master besides mechanics. The skeleton holds nearly all of the body's calcium, and calcium in the blood must be kept within a narrow range, because nerves, muscles, the heart, and blood clotting all depend on it. If blood calcium drops, the parathyroid glands, four small glands tucked behind the thyroid in the neck, release parathyroid hormone. It increases calcium reabsorption by the kidneys, boosts the kidneys' activation of vitamin D, which in turn increases calcium absorption from the gut, and stimulates bone resorption, releasing calcium from the skeleton into the blood.
+
+This means that bone is, among other things, a bank account. When dietary calcium is short or demand is high, as during pregnancy and breastfeeding, the body withdraws from it. Over a short period the withdrawal is harmless and is repaid later. Over years, a chronic imbalance between resorption and formation leaves the skeleton thinner.
+
+## When the Balance Tips
+
+In young adults, formation and resorption are roughly matched, and bone mass reaches its peak sometime around the late twenties or early thirties. After that, each remodeling cycle tends to replace slightly less bone than it removed. The deficit per cycle is small, but it adds up across countless cycles and many years. Trabecular bone, with its large surface area, loses material fastest. Thin struts become thinner and some are severed entirely, and once a strut is cut through, there is no surface left for osteoblasts to rebuild on. The lattice loses connections it cannot regain.
+
+Estrogen restrains osteoclast activity, and when it falls sharply at menopause, resorption accelerates for several years. This is a major reason osteoporosis is more common in women, alongside the fact that women generally reach a lower peak bone mass. Men lose bone too, more gradually. The result in both is a skeleton that may look normal from the outside but has lost much of its internal architecture. Vertebrae compress under ordinary loads, producing loss of height and a curved upper back, and a fall from standing height can fracture a hip or wrist.
+
+## Healing Without a Scar
+
+Bone has one more remarkable capacity. When most tissues are seriously injured, they heal with scar tissue, which restores continuity but not the original structure. A broken bone, if properly aligned and held still, heals with bone. A blood clot forms between the broken ends, and cells move in to produce a soft callus of cartilage and fibrous tissue, which is gradually converted into woven bone, a disorganized but serviceable form laid down quickly. Over the following months and years, the same remodeling machinery that renews the healthy skeleton goes to work on the repair, replacing woven bone with orderly cortical and trabecular bone and trimming away the excess bulge of the callus. In a child, whose bones are still growing and remodeling quickly, even a noticeably crooked healing can straighten out over time.
+
+Archaeologists who study ancient skeletons rely on this living character of bone. A healed fracture, the thickened shaft of a laborer's arm, the faint lines left in a long bone by a period of childhood illness or starvation, all are records of what the body went through while it was alive. The bone in the museum case is fixed now. But it was laying down that record, and erasing parts of it, for as long as its owner was breathing.

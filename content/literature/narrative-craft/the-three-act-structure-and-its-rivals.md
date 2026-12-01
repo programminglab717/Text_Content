@@ -125,6 +125,27 @@ connected adventures, as in Don Quixote. The circular structure, which ends
 where it began. The braided structure, which interweaves multiple storylines.
 Each offers different possibilities, and many great works combine several.
 
+## Novels Are Not Films
+
+Much of the current vocabulary of structure was developed for screenplays, and
+it transfers to novels only imperfectly. A feature film runs about two hours
+and is watched in one sitting; its audience cannot pause to reread or skip
+ahead. Its structure must therefore deliver clear turns at intervals the
+audience can feel. A novel is read over days or weeks, in sessions of varying
+length, and its reader can linger, return, and reflect. It can afford longer
+digressions, slower middles, and more subplots than a film could sustain.
+
+Novels also have structural units that films lack, above all the chapter.
+Chapter breaks create their own rhythm of suspense and rest, and many
+novelists think more in terms of chapters and parts than in acts. A long
+novel might have dozens of significant turns, distributed across several
+interwoven storylines, which do not map neatly onto three acts at all. Writers
+who force such books into the screenplay template sometimes find that it fits
+the main plot while ignoring everything that makes the book a novel. The
+template is most helpful for tightly plotted genre fiction with a single
+protagonist and a clear external goal, and least helpful for the sprawling,
+multi-voiced, or interior novel.
+
 ## What Models Are For
 
 Structural models are descriptions that became prescriptions. Aristotle looked

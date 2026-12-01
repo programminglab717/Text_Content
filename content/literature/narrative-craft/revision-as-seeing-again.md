@@ -140,6 +140,27 @@ certainly has a problem, even if their explanations differ. When a single
 reader dislikes something everyone else enjoys, the writer has more room to
 decide.
 
+## Rewriting Versus Editing
+
+There is a distinction, easily overlooked, between editing a draft and
+rewriting it. Editing works on the existing text, changing words, cutting
+passages, rearranging paragraphs. Rewriting starts over, producing new text
+that may cover the same events but is composed afresh. Many writers find that
+some scenes can be fixed by editing and others can only be fixed by rewriting
+from a blank page, with the old version set aside.
+
+The reason is that a flawed draft exerts a gravitational pull. When a writer
+edits a weak scene, the existing sentences constrain what can be done, and the
+revision tends to remain close to the original. When the writer rewrites,
+knowing now what the scene needs to accomplish, the new version can find a
+different shape entirely. Some novelists retype their entire manuscript for
+each new draft, not because they lack software that would let them edit, but
+because retyping forces them to reconsider every sentence instead of letting
+it stand by default. That practice is laborious, and it is not for everyone,
+but the principle behind it is sound: the existing text should have to earn
+its place in the next version, rather than being kept because it is already
+there.
+
 ## Knowing When to Stop
 
 Revision can continue indefinitely, and some writers never stop tinkering.

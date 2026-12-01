@@ -30,6 +30,12 @@ Reciprocity is the norm that we should repay what others give us. It is why free
 
 Cialdini later added a seventh, unity, describing the persuasive pull of shared identity. Each principle works because it is usually a good heuristic. Repaying favors sustains cooperation; following the crowd is often sensible when you lack information; experts usually do know more. The techniques exploit these shortcuts by triggering them in situations where they no longer serve the person being persuaded.
 
+## Repetition and Story
+
+Two further routes to belief deserve mention because they operate so quietly. The first is repetition. People tend to rate statements they have encountered before as more likely to be true than statements they are seeing for the first time, even when they were told on first exposure that the statement was doubtful. Researchers call this the illusory truth effect. Its likely basis is that familiar statements are processed more fluently, and the feeling of ease is mistaken for a signal of truth. The effect has been found even for claims that contradict what participants already know, though prior knowledge does offer some protection. It helps explain why slogans are repeated, and why simply restating a false claim in order to deny it can be a risky move.
+
+The second is narrative. Stories persuade differently from arguments. When people become absorbed in a story, transported into its world, they tend to scrutinize its implicit claims less and to come away with attitudes that shift toward those the story embodies. Melanie Green and Timothy Brock studied this transportation effect around the turn of the century, and later work suggested that labeling a story as fiction does not always prevent it from shaping beliefs about the real world. A well-told anecdote about a single person can move an audience more than a table of figures describing thousands, which is why charities lead with one child's face rather than with totals.
+
 ## When Messages Backfire
 
 Persuasion attempts can fail or reverse. When people feel that their freedom to choose is being threatened, they may react by strengthening their original position or doing the opposite of what is urged, a response psychologists call reactance. Heavy-handed messages, especially those that seem to dictate rather than inform, are prone to triggering it.

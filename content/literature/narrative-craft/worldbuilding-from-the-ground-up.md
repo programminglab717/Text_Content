@@ -138,6 +138,27 @@ at a pump, counting her tokens, and watching a guard turn away someone with
 too few. The reader learns the system through experience, and the scene does
 narrative work at the same time.
 
+## History and Change
+
+A world that has no past feels like a stage set, and a world that never changes
+feels like a museum. Convincing invented worlds carry evidence of time: old
+wars that shaped present borders, religious schisms that explain current
+rivalries, technologies that replaced older ones and left traces behind. A
+city built on the ruins of an earlier city, a language with loanwords from a
+conquering people, a family name that once belonged to nobility and now
+belongs to tavern keepers, each of these implies a history without narrating
+it.
+
+Change also matters within the story. Many of the strongest works of
+speculative fiction are set at moments of transition, when a world's
+established order is breaking down or being challenged. The transition gives
+the story its pressure and lets the reader see the world's structures by
+watching them strain. A stable world reveals itself slowly; a world under
+stress reveals itself all at once, as institutions fail, loyalties shift, and
+assumptions that everyone took for granted are suddenly questioned. For a
+writer building a world, asking what is changing in it right now is often
+more productive than asking how it has always been.
+
 ## When the World Becomes the Point
 
 For some readers and writers, the world is not merely a setting but a central

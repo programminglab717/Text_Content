@@ -40,6 +40,12 @@ A recurring dispute concerns what rights require of others. Negative rights requ
 
 Others reply that the distinction is less sharp than it looks. Protecting even a negative right against assault requires police, courts, and prisons, all of which cost money and are funded through taxation. Henry Shue argued that every basic right generates several kinds of duty: to avoid depriving people, to protect them from deprivation, and to aid those who have been deprived. On this view, the difference between negative and positive rights is a matter of emphasis rather than kind. The disagreement persists in debates over whether social and economic rights belong in constitutions and how courts should enforce them.
 
+## Who Can Hold a Right
+
+The debate between will and interest theories has practical consequences for a contested question: which beings can be right-holders at all. On a strict will theory, only beings capable of exercising choice qualify, which excludes animals and perhaps young children. On an interest theory, any being with interests of sufficient weight could have rights, opening the door to animals with the capacity to suffer. Tom Regan argued in *The Case for Animal Rights* that many animals are subjects of a life, with beliefs, desires, memory, and a welfare that matters to them, and that they therefore have rights not to be treated as mere resources. Critics reply that rights belong to a moral community of beings who can recognize and reciprocate obligations, and that animals, whatever protections they deserve, cannot be members of it.
+
+Similar questions arise about future generations, who do not yet exist and cannot claim anything, and about groups. Some philosophers defend collective rights, such as a people's right to self-determination or a minority's right to preserve its language, holding that certain goods can only be enjoyed in common. Others worry that group rights can be used to suppress dissenting individuals within the group, and prefer to treat apparent group rights as bundles of individual ones.
+
 ## Rights as Trumps
 
 Finally, what happens when rights collide with other considerations, such as the general welfare? Ronald Dworkin described rights as trumps: they override ordinary arguments about collective benefit. If someone has a right to free speech, the government cannot silence him merely by showing that the community would be somewhat happier if he were quiet. Robert Nozick, from a different perspective, described rights as side constraints that limit what may be done in pursuit of any goal.
