@@ -32,6 +32,14 @@ Other risk factors include living alone, poverty, unemployment, poor health, dis
 
 The relationship between loneliness and technology is widely debated. Social media and messaging can help people maintain connections across distance, and for some isolated people online communities provide genuine support. Some research has found associations between heavy social media use and loneliness, particularly among young people, but disentangling cause and effect is difficult: lonely people may turn to social media rather than social media causing loneliness, and the effects likely depend on how it is used, whether to deepen existing relationships or as a substitute for them.
 
+## The Other Side of Being Alone
+
+If loneliness is painful disconnection, solitude chosen freely can be something else entirely. Many people actively seek time alone and find it restorative. Writers, monks, naturalists, and ordinary people taking a quiet walk have described solitude as a condition for reflection, creativity, and rest. The pediatrician and psychoanalyst Donald Winnicott wrote about the capacity to be alone as a developmental achievement, arguing that it grows out of the early experience of being alone in the presence of a reliable caregiver: a child absorbed in play while a parent sits nearby learns that solitude does not mean abandonment.
+
+Research on solitude has tended to find that its effects depend heavily on why a person is alone. Time alone that is chosen, and that is motivated by a desire for its own benefits rather than by a wish to avoid others, is generally associated with relaxation, reduced arousal, and sometimes a greater sense of autonomy. Solitude that is imposed, or chosen out of social anxiety or a sense of rejection, is more likely to be associated with loneliness and distress. Studies in which people spent short periods alone without devices found that solitude tended to calm intense emotions, both negative and positive, leaving people quieter rather than happier or sadder.
+
+This helps explain the widow in her garden. Her solitude is a choice embedded in a web of reliable connections. She knows her daughter will come on Sunday and her neighbor will wave in the morning, and so time alone is restful rather than threatening. For a person whose connections feel fragile or absent, the same hours alone can carry a very different charge.
+
 ## What Helps
 
 Efforts to reduce loneliness have taken several forms. Some aim to increase opportunities for social contact, through clubs, community programs, befriending schemes, or shared activities. Some aim to improve social skills. Some provide social support, such as regular visits or phone calls. And some, drawing directly on Cacioppo's account, aim to change the patterns of social cognition that keep lonely people stuck, helping them notice and challenge their tendency to expect rejection and interpret others' behavior negatively.
